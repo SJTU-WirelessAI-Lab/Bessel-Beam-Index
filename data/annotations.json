@@ -1440,5 +1440,1960 @@
     "affiliation": "School of Electrical and Computer Engineering, Universidade Estadual de Campinas (UNICAMP), Brazil",
     "contribution_en": "Constructs high-order Frozen Waves with topological charge by continuously superposing Bessel beams, providing exact analytic solutions for arbitrarily prescribed longitudinal intensity patterns at micrometer scales for optical tweezers, particle trapping and atom guidance.",
     "highlight_en": "Exact high-order Frozen Wave solutions; micrometre-scale shaping"
+  },
+  "I2CTQKGU": {
+    "track": "generation",
+    "relevance": "context",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "axicon"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "首次提出并命名“轴锥”（axicon）光学元件，阐释锥透镜把点源成像为连续焦线的原理及其在望远镜、自准直仪中的应用，为后来轴锥产生贝塞尔光束奠定器件基础。",
+    "highlight": "轴锥元件的发明（贝塞尔光束产生的器件前身）",
+    "date": "1954-08",
+    "venue": "Journal of the Optical Society of America",
+    "venue_short": "J. Opt. Soc. Am.",
+    "venue_type": "journal",
+    "org": "柯达公司",
+    "country": "美国",
+    "affiliation": "Eastman Kodak Company, Hawk-Eye Works, Rochester, New York",
+    "volume": "44",
+    "issue": "8",
+    "pages": "592",
+    "doi": "10.1364/josa.44.000592",
+    "url": "https://doi.org/10.1364/josa.44.000592",
+    "contribution_en": "Introduces and names the axicon, explains how a conical lens maps a point source into a continuous focal line, and describes its use in telescopes and autocollimators—laying the device foundation for later axicon-based Bessel-beam generation.",
+    "highlight_en": "Invention of the axicon"
+  },
+  "ZMYW2IJF": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "提出贝塞尔-高斯光束模型：用高斯包络调制零阶贝塞尔光束，得到能量有限、可在实验室实现且在一段距离内近似无衍射的傍轴光束族。",
+    "highlight": "贝塞尔-高斯光束的原始提出（被引 1100+）",
+    "date": "1987-12",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Dipartimento di Fisica, Università di Roma “La Sapienza”, P. le A. Moro, 2, 00185 Roma, Italy",
+    "volume": "64",
+    "issue": "6",
+    "pages": "491–495",
+    "doi": "10.1016/0030-4018(87)90276-8",
+    "url": "https://doi.org/10.1016/0030-4018(87)90276-8",
+    "contribution_en": "Introduces Bessel–Gauss beams, in which a Gaussian envelope modulates a zero-order Bessel beam to yield a finite-energy, experimentally realizable paraxial family that remains approximately nondiffracting over a finite range.",
+    "highlight_en": "Original proposal of Bessel–Gauss beams (1,100+ citations)"
+  },
+  "KGKNXUHX": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出用全息光学元件产生无衍射光束，给出理论分析与实验演示，开创了全息/空间光调制器产生贝塞尔光束的技术路线。",
+    "highlight": "全息产生无衍射光束的开创性工作",
+    "date": "1988-10",
+    "venue": "Applied Optics",
+    "venue_short": "Appl. Opt.",
+    "venue_type": "journal",
+    "org": "赫尔辛基理工大学",
+    "country": "芬兰",
+    "affiliation": "The other authors are with Helsinki University of Technology, Department of Technical Physics, SF-02150 Espoo, Finland",
+    "volume": "27",
+    "issue": "19",
+    "pages": "3959",
+    "doi": "10.1364/ao.27.003959",
+    "url": "https://doi.org/10.1364/ao.27.003959",
+    "contribution_en": "Proposes holographic optical elements for generating diffraction-free beams, with theoretical analysis and experimental demonstration, pioneering the hologram/SLM route to Bessel-beam generation.",
+    "highlight_en": "Pioneering holographic generation of diffraction-free beams"
+  },
+  "KBZ8YLY6": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "借助 McCutchen 衍射理论从空间频谱角度重新诠释无衍射光束，导出产生无衍射场的必要条件，并讨论合成方法与实际限制。",
+    "highlight": "空间频谱解释与合成条件",
+    "date": "1989-01",
+    "venue": "Journal of the Optical Society of America A",
+    "venue_short": "J. Opt. Soc. Am. A",
+    "venue_type": "journal",
+    "org": "弗吉尼亚理工大学",
+    "country": "美国",
+    "affiliation": "Virginia Polytechnic Institute and State University, Blacksburg, Virginia 24061",
+    "volume": "6",
+    "issue": "1",
+    "pages": "150",
+    "doi": "10.1364/josaa.6.000150",
+    "url": "https://doi.org/10.1364/josaa.6.000150",
+    "contribution_en": "Reinterprets nondiffracting beams through McCutchen's diffraction theory in the spatial-frequency domain, derives the necessary conditions for nondiffracting fields, and discusses synthesis methods and practical limitations.",
+    "highlight_en": "Spectral interpretation and synthesis conditions"
+  },
+  "2NA68SCY": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用稳相法证明任意无衍射光束都可用单张计算全息图近似产生，并用二值振幅和四电平相位全息图实验生成任意阶贝塞尔光束及旋转非对称无衍射场。",
+    "highlight": "单张计算全息图生成任意无衍射光束",
+    "date": "1989-11",
+    "venue": "Journal of the Optical Society of America A",
+    "venue_short": "J. Opt. Soc. Am. A",
+    "venue_type": "journal",
+    "org": "赫尔辛基理工大学",
+    "country": "芬兰",
+    "affiliation": "Department of Technical Physics, Helsinki University of Technology, Espoo, Finland",
+    "volume": "6",
+    "issue": "11",
+    "pages": "1748",
+    "doi": "10.1364/josaa.6.001748",
+    "url": "https://doi.org/10.1364/josaa.6.001748",
+    "contribution_en": "Shows by stationary-phase analysis that any nondiffracting field can be approximated with a single computer-generated hologram, and experimentally realizes arbitrary-order Bessel beams and rotationally nonsymmetric fields using binary-amplitude and four-level phase holograms.",
+    "highlight_en": "Single-CGH synthesis of arbitrary nondiffracting beams"
+  },
+  "NJHXS7VK": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "对贝塞尔光束进行矢量波动分析，给出电场各分量的严格解，指出标量近似在强聚焦或亚波长情形下的局限。",
+    "highlight": "贝塞尔光束的矢量电磁表述",
+    "date": "1991-09",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "拉贾·拉曼纳先进技术中心",
+    "country": "印度",
+    "affiliation": "Laser Programme, Centre for Advanced Technology, Indore 452013, India",
+    "volume": "85",
+    "issue": "2-3",
+    "pages": "159–161",
+    "doi": "10.1016/0030-4018(91)90386-r",
+    "url": "https://doi.org/10.1016/0030-4018(91)90386-r",
+    "contribution_en": "Presents a vector-wave analysis of the Bessel beam, giving rigorous field-component solutions and highlighting the limits of the scalar approximation under tight focusing or subwavelength conditions.",
+    "highlight_en": "Vector electromagnetic formulation of Bessel beams"
+  },
+  "D8WGXFLR": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用 ZnSe 轴锥在 10.6 μm 波长高效产生近无衍射贝塞尔光束，中心光斑半径约 170 μm 且维持达 11 cm，并演示对有机玻璃的激光打孔。",
+    "highlight": "轴锥高效产生近无衍射光束（焦深 11 cm）",
+    "date": "1992-12",
+    "venue": "Optical Engineering",
+    "venue_short": "Opt. Eng.",
+    "venue_type": "journal",
+    "org": "英国宇航公司",
+    "country": "英国",
+    "affiliation": "British Aerospace plc",
+    "volume": "31",
+    "issue": "12",
+    "pages": "2640–2643",
+    "doi": "10.1117/12.60017",
+    "url": "https://doi.org/10.1117/12.60017",
+    "contribution_en": "Uses a ZnSe axicon to efficiently generate nearly diffraction-free Bessel beams at 10.6 μm, keeping a ~170 μm central spot over 11 cm and demonstrating laser drilling of plexiglass.",
+    "highlight_en": "Efficient axicon-based generation with 11 cm depth of field"
+  },
+  "VEG9AR68": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "optical"
+    ],
+    "contribution": "研究零阶贝塞尔光束的倍频特性，在 KDP 晶体中观察到通常相位匹配条件不支持的相位匹配二次谐波产生，说明贝塞尔光束可视为波长可调的光束。",
+    "highlight": "贝塞尔光束的相位匹配二次谐波产生",
+    "date": "1993-03",
+    "venue": "Physical Review Letters",
+    "venue_short": "Phys. Rev. Lett.",
+    "venue_type": "journal",
+    "org": "康斯坦茨大学",
+    "country": "德国",
+    "affiliation": "Fakultät für Physik, Universität Konstanz, D-7750 Konstanz, Federal Republic of Germany",
+    "volume": "70",
+    "issue": "10",
+    "pages": "1401–1404",
+    "doi": "10.1103/physrevlett.70.1401",
+    "url": "https://doi.org/10.1103/physrevlett.70.1401",
+    "contribution_en": "Investigates frequency doubling of zero-order Bessel beams, observing phase-matched second-harmonic generation in a KDP crystal at angles usually unsuited for phase matching and showing that Bessel beams can act as wavelength-tunable light beams.",
+    "highlight_en": "Phase-matched second-harmonic generation with Bessel beams"
+  },
+  "S4N4L5EM": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "steering",
+      "tunable"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用可编程磁光空间光调制器写入衍射光学元件产生无衍射光束，通过改变写入图案使光束轴横向平移或旋转。",
+    "highlight": "可编程 SLM 灵活控制无衍射光束",
+    "date": "1993-11",
+    "venue": "Applied Optics",
+    "venue_short": "Appl. Opt.",
+    "venue_type": "journal",
+    "org": "圣地亚哥州立大学",
+    "country": "美国",
+    "affiliation": "The authors are with the Department of Physics, San Diego State University, San Diego, California 92182",
+    "volume": "32",
+    "issue": "31",
+    "pages": "6368",
+    "doi": "10.1364/ao.32.006368",
+    "url": "https://doi.org/10.1364/ao.32.006368",
+    "contribution_en": "Generates diffraction-free beams with diffractive optical elements written on a programmable magneto-optic spatial light modulator, laterally shifting and rotating the beam axis by changing the pattern.",
+    "highlight_en": "Reconfigurable SLM generation of diffraction-free beams"
+  },
+  "PJPWZK5N": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar",
+      "highorder"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "把任意阶矢量贝塞尔光束作为矢量亥姆霍兹方程的精确解及角谱叠加来研究，分析径向、方位、圆与线偏振下的横向和纵向分量。",
+    "highlight": "任意阶矢量贝塞尔光束的偏振结构",
+    "date": "1995-08",
+    "venue": "Journal of Modern Optics",
+    "venue_short": "J. Mod. Opt.",
+    "venue_type": "journal",
+    "org": "帕拉茨基大学",
+    "country": "捷克",
+    "affiliation": "Department of Optics, Palacký University, 17. listopadu 50, 772 07, Olomouc, Czech Republic",
+    "volume": "42",
+    "issue": "8",
+    "pages": "1555–1566",
+    "doi": "10.1080/09500349514551361",
+    "url": "https://doi.org/10.1080/09500349514551361",
+    "contribution_en": "Studies arbitrary-order vector Bessel beams both as exact solutions of the vector Helmholtz equation and as superpositions of angular-spectrum components, analyzing transverse and longitudinal fields for radial, azimuthal, circular and linear polarizations.",
+    "highlight_en": "Polarization structure of arbitrary-order vector Bessel beams"
+  },
+  "T8MHQB4R": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出用轴锥型计算全息图产生高阶贝塞尔波，把锥形相位与方位相位结合，实现高阶贝塞尔光束的全息产生。",
+    "highlight": "轴锥型计算全息图产生高阶贝塞尔波",
+    "date": "1996-02",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "帝国理工学院",
+    "country": "英国",
+    "affiliation": "Applied Optics, The Blackett Laboratory, Imperial College, London, SW7 2BZ., UK",
+    "volume": "124",
+    "issue": "1-2",
+    "pages": "121–130",
+    "doi": "10.1016/0030-4018(95)00637-0",
+    "url": "https://doi.org/10.1016/0030-4018(95)00637-0",
+    "contribution_en": "Introduces axicon-type computer-generated holograms that combine conical and azimuthal phases to produce higher-order Bessel waves.",
+    "highlight_en": "Axicon-type CGH for higher-order Bessel waves"
+  },
+  "5MHD3YC3": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "建立包含高阶项的贝塞尔-高斯光束叠加模型，并引入修正贝塞尔-高斯光束，得到统一的广义贝塞尔-高斯光束族，解析与数值研究其传播特性。",
+    "highlight": "广义贝塞尔-高斯光束族",
+    "date": "1996-06",
+    "venue": "Journal of Modern Optics",
+    "venue_short": "J. Mod. Opt.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Dipartimento di Fisica, Università ‘La Sapienza’, Piazzale Aldo Moro, 5-00185, Roma, Italy",
+    "volume": "43",
+    "issue": "6",
+    "pages": "1155–1166",
+    "doi": "10.1080/09500349608232794",
+    "url": "https://doi.org/10.1080/09500349608232794",
+    "contribution_en": "Develops a superposition model for Bessel–Gauss beams including higher orders, introduces modified Bessel–Gauss beams, and unifies them into a generalized family whose propagation is studied analytically and numerically.",
+    "highlight_en": "Generalized Bessel–Gauss beam family"
+  },
+  "LGNAGFAI": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "实验证明轴锥可高效产生任意高阶贝塞尔光束，并分析轴锥与透镜组合对光束阶数、尺寸和传播的控制，为高阶贝塞尔光镊提供实用光源。",
+    "highlight": "轴锥产生任意高阶贝塞尔光束",
+    "date": "2000-04",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "School of Physics & Astronomy, University of St. Andrews, North Haugh, St. Andrews, Fife KY16 9SS, Scotland, UK",
+    "volume": "177",
+    "issue": "1-6",
+    "pages": "297–301",
+    "doi": "10.1016/s0030-4018(00)00572-1",
+    "url": "https://doi.org/10.1016/s0030-4018(00)00572-1",
+    "contribution_en": "Demonstrates that axicons efficiently generate high-order Bessel beams of arbitrary order and analyzes how axicon–lens combinations control order, size and propagation, providing practical sources for high-order Bessel tweezers.",
+    "highlight_en": "Axicon generation of high-order Bessel beams"
+  },
+  "TR4PQYX6": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "optical"
+    ],
+    "contribution": "展示用轴锥产生的贝塞尔光束进行光学微操控，实现对微粒的俘获与导引，是贝塞尔光镊早期的代表性工作。",
+    "highlight": "贝塞尔光束光学微操控的早期代表工作",
+    "date": "2001-10",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "School of Physics and Astronomy, University of St. Andrews, North Haugh, St. Andrews, Fife KY16 9SS, UK",
+    "volume": "197",
+    "issue": "4-6",
+    "pages": "239–245",
+    "doi": "10.1016/s0030-4018(01)01479-1",
+    "url": "https://doi.org/10.1016/s0030-4018(01)01479-1",
+    "contribution_en": "Demonstrates optical micromanipulation with an axicon-generated Bessel beam, trapping and guiding microparticles—an early landmark of Bessel optical tweezers.",
+    "highlight_en": "Early landmark of Bessel-beam optical micromanipulation"
+  },
+  "TFYYBBCH": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "在严格矢量理论下推导高阶贝塞尔光束的轨道角动量密度，并实验演示高阶贝塞尔光镊中角动量向微粒的传递与旋转方向反转。",
+    "highlight": "高阶贝塞尔光束的轨道角动量",
+    "date": "2002-03",
+    "venue": "Journal of Optics B: Quantum and Semiclassical Optics",
+    "venue_short": "J. Opt. B: Quantum Semiclass. Opt.",
+    "venue_type": "journal",
+    "org": "墨西哥国家天体物理、光学与电子研究所",
+    "country": "墨西哥",
+    "affiliation": "Instituto Nacional de Astrofisica, Optica y Electronica, Apdo. Postal 51/216, Puebla, Pue., México 72000",
+    "volume": "4",
+    "issue": "2",
+    "pages": "S82–S89",
+    "doi": "10.1088/1464-4266/4/2/373",
+    "url": "https://doi.org/10.1088/1464-4266/4/2/373",
+    "contribution_en": "Calculates the orbital angular momentum density of high-order Bessel beams within a rigorous vectorial treatment and experimentally demonstrates angular-momentum transfer to trapped particles with reversible rotation.",
+    "highlight_en": "Orbital angular momentum of high-order Bessel beams"
+  },
+  "2XEVTTVY": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment",
+      "axicon"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "optical"
+    ],
+    "contribution": "利用贝塞尔光束的自重构特性，在多个平面同时俘获并操控微粒，展示自重构光场在光操控中区别于高斯光束的独特能力。",
+    "highlight": "自重构贝塞尔光束多平面同时光操控",
+    "date": "2002-09",
+    "venue": "Nature",
+    "venue_short": "Nature",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "School of Physics and Astronomy, University of St Andrews, North Haugh, St Andrews, Fife KY16 9SS, UK",
+    "volume": "419",
+    "issue": "6903",
+    "pages": "145–147",
+    "doi": "10.1038/nature01007",
+    "url": "https://doi.org/10.1038/nature01007",
+    "contribution_en": "Exploits the self-reconstruction of a Bessel beam to trap and manipulate microparticles simultaneously in multiple planes, revealing capabilities beyond Gaussian tweezers.",
+    "highlight_en": "Simultaneous multi-plane manipulation with self-reconstructing Bessel beams"
+  },
+  "Y86DP5BN": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "综述无衍射光束的物理性质、实验产生与代表性应用，覆盖贝塞尔光束的传播不变性、自重构及在光镊、非线性光学和原子光学中的用途。",
+    "highlight": "无衍射光束性质与应用的系统综述",
+    "date": "2003-07",
+    "venue": "Czechoslovak Journal of Physics",
+    "venue_short": "Czech. J. Phys.",
+    "venue_type": "journal",
+    "org": "帕拉茨基大学",
+    "country": "捷克",
+    "affiliation": "Department of Optics, Palacký University, 17. listopadu 50, 772 07, Olomouc, Czech Republic",
+    "volume": "53",
+    "issue": "7",
+    "pages": "537–578",
+    "doi": "10.1023/a:1024802801048",
+    "url": "https://doi.org/10.1023/a:1024802801048",
+    "contribution_en": "Reviews the physical properties, experimental generation and representative applications of nondiffracting beams, covering propagation invariance, self-reconstruction and uses in optical tweezers, nonlinear optics and atom optics.",
+    "highlight_en": "Systematic review of nondiffracting beam properties and applications"
+  },
+  "TVFKBUK4": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder",
+      "tunable"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "利用 64 级相位全息的可编程空间光调制器实验产生带相位奇点的无衍射贝塞尔光束，相比二值光栅显著提高衍射效率，并实时控制光斑尺寸与偏转角度。",
+    "highlight": "可编程 SLM 实时调控贝塞尔光束",
+    "date": "2003-11",
+    "venue": "Optics Letters",
+    "venue_short": "Opt. Lett.",
+    "venue_type": "journal",
+    "org": "马里兰大学",
+    "country": "美国",
+    "affiliation": "Department of Physics, Institute for Physical Science and Technology, University of Maryland, College Park, Maryland 20742, USA",
+    "volume": "28",
+    "issue": "22",
+    "pages": "2183",
+    "doi": "10.1364/ol.28.002183",
+    "url": "https://doi.org/10.1364/ol.28.002183",
+    "contribution_en": "Uses a programmable spatial light modulator with 64-level phase holograms to generate nondiffracting Bessel beams carrying phase singularities, greatly improving diffraction efficiency over binary gratings while controlling spot size and deflection in real time.",
+    "highlight_en": "Real-time SLM control of Bessel beams"
+  },
+  "XXKQZQ39": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "frozen",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "提出“冻结波”：叠加同频贝塞尔光束，在传播轴上构造纵向强度包络任意可控、横向高度局域的静态波场，包络不随传播移动。",
+    "highlight": "冻结波（Frozen Waves）概念的提出",
+    "date": "2004",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "坎皮纳斯州立大学",
+    "country": "巴西",
+    "affiliation": "Department of Microwaves and Optics, Faculty of Electrical Engineering, State University of Campinas, Campinas, SP, Brazil",
+    "volume": "12",
+    "issue": "17",
+    "pages": "4001",
+    "doi": "10.1364/opex.12.004001",
+    "url": "https://doi.org/10.1364/opex.12.004001",
+    "contribution_en": "Introduces frozen waves: superpositions of equal-frequency Bessel beams that create a stationary, highly localized wave field whose longitudinal intensity pattern can be arbitrarily shaped over a chosen range.",
+    "highlight_en": "Original frozen-wave concept"
+  },
+  "T2Q4A67T": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "系统综述贝塞尔光束的波动光学基础与实验产生方式（环缝、轴锥、全息等），并梳理其在非线性光学、超短脉冲、原子导引与光操控中的应用。",
+    "highlight": "贝塞尔光束领域的经典入门综述（被引 1500+）",
+    "date": "2005-01",
+    "venue": "Contemporary Physics",
+    "venue_short": "Contemp. Phys.",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "School of Physics and Astronomy, University of St. Andrews, North Haugh, St. Andrews, Fife, KY16 9SS, UK",
+    "volume": "46",
+    "issue": "1",
+    "pages": "15–28",
+    "doi": "10.1080/0010751042000275259",
+    "url": "https://doi.org/10.1080/0010751042000275259",
+    "contribution_en": "A comprehensive review of the wave-optical foundations and experimental generation of Bessel beams (annular slits, axicons, holograms) and their uses in nonlinear optics, ultrashort pulses, atom guiding and optical manipulation.",
+    "highlight_en": "Classic tutorial review with 1,500+ citations"
+  },
+  "BNPQ3MRR": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "frozen",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "系统建立冻结波理论，给出通过同频贝塞尔光束叠加定制任意纵向强度分布的解析方法与实验验证框架，载波在静态包络内传播。",
+    "highlight": "冻结波的完整理论体系",
+    "date": "2005-11",
+    "venue": "Journal of the Optical Society of America A",
+    "venue_short": "J. Opt. Soc. Am. A",
+    "venue_type": "journal",
+    "org": "坎皮纳斯州立大学",
+    "country": "巴西",
+    "affiliation": "Department of Microwaves and Optics, Faculty of Electrical Engineering, State University at Campinas, 13083-970 Campinas, SP, Brazil. mzamboni@dmo.fee.unicamp.br",
+    "volume": "22",
+    "issue": "11",
+    "pages": "2465",
+    "doi": "10.1364/josaa.22.002465",
+    "url": "https://doi.org/10.1364/josaa.22.002465",
+    "contribution_en": "Establishes the theory of frozen waves, providing an analytical and experimental framework to tailor arbitrary longitudinal intensity patterns through equal-frequency Bessel-beam superpositions, with only the carrier propagating inside the static envelope.",
+    "highlight_en": "Complete theoretical framework for frozen waves"
+  },
+  "37RAT7C7": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "quasi",
+    "methods": [
+      "axicon",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "uniform"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "理论与实验研究圆顶轴锥产生的零阶准贝塞尔光束，指出尖端折射引起的强度调制会破坏光斑均匀性，并提出在傅里叶面做空间滤波消除该调制。",
+    "highlight": "圆顶轴锥的强度调制与空间滤波校正",
+    "date": "2008-08",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "捷克科学院仪器科学研究所",
+    "country": "捷克",
+    "affiliation": "Institute of Scientific Instruments of the ASCR, vvi, Academy of Sciences of the Czech Republic Brno, Czech Republic",
+    "volume": "16",
+    "issue": "17",
+    "pages": "12688",
+    "doi": "10.1364/oe.16.012688",
+    "url": "https://doi.org/10.1364/oe.16.012688",
+    "contribution_en": "Theoretically and experimentally studies the zero-order quasi-Bessel beam formed by a round-tip axicon, shows that tip refraction causes unwanted intensity modulation, and removes it by spatial filtering in the Fourier plane.",
+    "highlight_en": "Round-tip axicon modulation and Fourier-plane filtering"
+  },
+  "PKDX7A8J": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "tunable",
+      "uniform",
+      "shaping"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出对贝塞尔光束轴向强度分布进行工程调控的方法，可产生轴向强度恒定或传播常数沿轴渐变的可调贝塞尔光模，从而按需缩放横向截面。",
+    "highlight": "轴向强度与截面可调的贝塞尔光模",
+    "date": "2009-08",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "SUPA, School of Physics & Astronomy, University of St Andrews, North Haugh, St Andrews, Fife KY169SS, Scotland. tc51@st-andrews.ac.uk",
+    "volume": "17",
+    "issue": "18",
+    "pages": "15558",
+    "doi": "10.1364/oe.17.015558",
+    "url": "https://doi.org/10.1364/oe.17.015558",
+    "contribution_en": "Introduces a technique to engineer the axial intensity of Bessel beams, producing modes with constant on-axis intensity or a varying propagation constant that scales the transverse cross-section along the propagation direction.",
+    "highlight_en": "Bessel modes with engineered axial intensity"
+  },
+  "7ESAAPMV": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用空间光调制器与环形缝首次实验产生多个高阶贝塞尔光束的叠加，即使总轨道角动量为零，光强图样仍随传播发生旋转。",
+    "highlight": "高阶贝塞尔光束叠加产生旋转光场",
+    "date": "2009-12",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "白俄罗斯科学院斯特帕诺夫物理研究所",
+    "country": "白俄罗斯",
+    "affiliation": "B.I. Stepanov Institute of Physics of NAS of Belarus, Nezalezhnasti Ave., 68, 220072 Minsk, Belarus",
+    "volume": "17",
+    "issue": "26",
+    "pages": "23389",
+    "doi": "10.1364/oe.17.023389",
+    "url": "https://doi.org/10.1364/oe.17.023389",
+    "contribution_en": "First experimental generation of superpositions of higher-order Bessel beams using an SLM and a ring-slit aperture; the intensity pattern rotates on propagation even when the net orbital angular momentum is zero.",
+    "highlight_en": "Rotating fields from superposed higher-order Bessel beams"
+  },
+  "L8I8NVWX": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory",
+      "optical",
+      "imaging"
+    ],
+    "contribution": "综述包括贝塞尔、马蒂厄与艾里光束在内的“无衍射”光束理论、产生方法与性质，并介绍其在成像、微操控、非线性光学与光转染中的应用。",
+    "highlight": "从贝塞尔到艾里：无衍射光束家族综述",
+    "date": "2010-06",
+    "venue": "Laser & Photonics Reviews",
+    "venue_short": "Laser Photonics Rev.",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "University of St Andrews",
+    "volume": "4",
+    "issue": "4",
+    "pages": "529–547",
+    "doi": "10.1002/lpor.200910019",
+    "url": "https://doi.org/10.1002/lpor.200910019",
+    "contribution_en": "Reviews the theory, generation and properties of “non-diffracting” beams including Bessel, Mathieu and Airy beams, together with applications in imaging, micromanipulation, nonlinear optics and optical transfection.",
+    "highlight_en": "Review spanning Bessel, Mathieu and Airy nondiffracting beams"
+  },
+  "DS6AD97H": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "optical"
+    ],
+    "contribution": "用单脉冲飞秒贝塞尔光束（脉冲能量低于 3 μJ）在玻璃中加工高深宽比纳米通道，直径 200–800 nm、深宽比超过 100，并演示 230 nm 周期阵列与 43 μm 厚膜贯通孔。",
+    "highlight": "飞秒贝塞尔光束单脉冲加工深宽比>100 的纳米通道",
+    "date": "2010-08",
+    "venue": "Applied Physics Letters",
+    "venue_short": "Appl. Phys. Lett.",
+    "venue_type": "journal",
+    "org": "弗朗什-孔泰大学",
+    "country": "法国",
+    "affiliation": "CNRS–Université de Franche-Comté Département d’Optique P. M. Duffieux, Institut FEMTO-ST, UMR 6174, , 16 route de Gray, 25030 Besançon Cedex, France",
+    "volume": "97",
+    "issue": "8",
+    "pages": "081102",
+    "doi": "10.1063/1.3479419",
+    "url": "https://doi.org/10.1063/1.3479419",
+    "contribution_en": "Uses single-shot femtosecond Bessel beams (sub-3 μJ) to machine high-aspect-ratio nanochannels in glass with diameters of 200–800 nm and aspect ratios exceeding 100, demonstrating 230 nm periodic arrays and a through-channel in a 43 μm membrane.",
+    "highlight_en": "Single-shot femtosecond Bessel machining with aspect ratio > 100"
+  },
+  "SB438ZXB": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging",
+      "optical"
+    ],
+    "contribution": "将自重构贝塞尔光束用于光片显微，利用其自修复与薄光片特性实现深层生物组织的高对比度成像。",
+    "highlight": "自重构光束用于光片显微成像",
+    "date": "2010-09",
+    "venue": "Nature Photonics",
+    "venue_short": "Nat. Photonics",
+    "venue_type": "journal",
+    "org": "弗莱堡大学",
+    "country": "德国",
+    "affiliation": "Centre for Biological Signalling Studies (bioss), University of Freiburg, Germany",
+    "volume": "4",
+    "issue": "11",
+    "pages": "780–785",
+    "doi": "10.1038/nphoton.2010.204",
+    "url": "https://doi.org/10.1038/nphoton.2010.204",
+    "contribution_en": "Applies self-reconstructing Bessel beams to light-sheet microscopy, exploiting their self-healing and thin-sheet properties for high-contrast imaging deep in biological tissue.",
+    "highlight_en": "Self-reconstructing beams for light-sheet microscopy"
+  },
+  "BB3BVJSC": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging"
+    ],
+    "contribution": "提出贝塞尔光束平面照明显微术，利用扫描形成的超薄光片实现活细胞快速三维各向同性成像。",
+    "highlight": "贝塞尔光束平面照明显微术",
+    "date": "2011-03",
+    "venue": "Nature Methods",
+    "venue_short": "Nat. Methods",
+    "venue_type": "journal",
+    "org": "霍华德·休斯医学研究所珍妮莉亚园区",
+    "country": "美国",
+    "affiliation": "Janelia Farm Research Campus, Howard Hughes Medical Institute, Ashburn, Virginia, USA",
+    "volume": "8",
+    "issue": "5",
+    "pages": "417–423",
+    "doi": "10.1038/nmeth.1586",
+    "url": "https://doi.org/10.1038/nmeth.1586",
+    "contribution_en": "Introduces Bessel-beam plane illumination microscopy, using scanned ultrathin light sheets for rapid three-dimensional isotropic imaging of living cells.",
+    "highlight_en": "Bessel-beam plane illumination microscopy"
+  },
+  "RPEYRJFD": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出在微波频段用金属波导的多个导模叠加产生贝塞尔光束的方法，由模场正交关系求展开系数并用同轴环天线激励。",
+    "highlight": "波导导模叠加产生微波贝塞尔光束",
+    "date": "2011-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "阿卜杜拉国王科技大学",
+    "country": "沙特阿拉伯",
+    "affiliation": "Division of Physical Sciences and Engineering, King Abdullah University for Science and Technology, Thuwal, Saudi Arabia",
+    "volume": "59",
+    "issue": "6",
+    "pages": "2241–2247",
+    "doi": "10.1109/tap.2011.2143683",
+    "url": "https://doi.org/10.1109/tap.2011.2143683",
+    "contribution_en": "Devises a microwave Bessel-beam generation method based on superposing guided TE modes of a metallic waveguide, computing modal coefficients by power orthogonality and exciting them with coaxial loop antennas.",
+    "highlight_en": "Guided-mode superposition for microwave Bessel beams"
+  },
+  "IZWIBQPD": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "quasi",
+    "methods": [
+      "array",
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "uniform"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用全息设计的径向线缝隙阵（RLSA）在微波/毫米波频段产生传播距离达数百波长的伪贝塞尔光束，并用于掩埋地雷的非接触探测。",
+    "highlight": "RLSA 产生数百波长焦深的伪贝塞尔光束",
+    "date": "2014-08",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "佛罗伦萨大学",
+    "country": "意大利",
+    "affiliation": "DINFO, University of Florence, Florence, Italy",
+    "volume": "62",
+    "issue": "8",
+    "pages": "3911–3919",
+    "doi": "10.1109/tap.2014.2324557",
+    "url": "https://doi.org/10.1109/tap.2014.2324557",
+    "contribution_en": "Uses a holographically designed radial-line slot array to generate a pseudo-Bessel beam with a propagation distance of several hundred wavelengths in the microwave/millimeter-wave band, demonstrated for non-contact buried-mine detection.",
+    "highlight_en": "RLSA pseudo-Bessel beam over hundreds of wavelengths"
+  },
+  "EEB7DKJI": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "metasurface",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "设计超表面把普通高斯光束转换为矢量贝塞尔光束，可在横向同时调控相位与偏振分布，面向微粒俘获、近场探针与激光加工。",
+    "highlight": "超表面产生矢量贝塞尔光束",
+    "date": "2014-10",
+    "venue": "Physical Review Applied",
+    "venue_short": "Phys. Rev. Applied",
+    "venue_type": "journal",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, Michigan 48109-2122, USA",
+    "volume": "2",
+    "issue": "4",
+    "pages": "044012",
+    "doi": "10.1103/physrevapplied.2.044012",
+    "url": "https://doi.org/10.1103/physrevapplied.2.044012",
+    "contribution_en": "Designs metasurfaces that convert an ordinary Gaussian beam into a vector Bessel beam with tailored transverse phase and polarization profiles, targeting particle trapping, near-field probes and laser machining.",
+    "highlight_en": "Metasurface-based vector Bessel beams"
+  },
+  "IPX3TAIP": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "devices",
+      "wpt"
+    ],
+    "contribution": "利用全息超表面支持的漏波反向辐射在微波频段产生空间贝塞尔光束，通过改变金属贴片尺寸调制表面阻抗，从而调控漏波辐射特性。",
+    "highlight": "全息超表面漏波产生空间贝塞尔光束",
+    "date": "2015-03",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Department of Radio Engineering, Southeast University, Nanjing 210096 China",
+    "volume": "23",
+    "issue": "6",
+    "pages": "7593",
+    "doi": "10.1364/oe.23.007593",
+    "url": "https://doi.org/10.1364/oe.23.007593",
+    "contribution_en": "Uses backward leaky-wave radiation from a holographic metasurface to produce spatial Bessel beams in the microwave regime, tailoring surface impedance via patch sizes to control the radiated field.",
+    "highlight_en": "Holographic metasurface leaky-wave Bessel beams"
+  },
+  "Q5PT5KA5": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "uniform"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "实验验证利用内向柱面行波孔径分布产生无衍射贝塞尔光束：12.5 GHz 径向线缝隙阵（RLSA）在大于 12 个波长范围内保持约 20 mm 的稳定半功率波束宽度。",
+    "highlight": "内向汉克尔孔径 RLSA 实验验证",
+    "date": "2015-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "雷恩第一大学",
+    "country": "法国",
+    "affiliation": "[Institut d'Electronique et de Télécommunications de Rennes (IETR), UMR CNRS 6164, Université de Rennes 1, Rennes, Cedex, France]",
+    "volume": "63",
+    "issue": "6",
+    "pages": "2539–2544",
+    "doi": "10.1109/tap.2015.2419261",
+    "url": "https://doi.org/10.1109/tap.2015.2419261",
+    "contribution_en": "Experimentally validates nondiffractive Bessel-beam generation from an inward cylindrical traveling-wave aperture distribution: a 12.5 GHz RLSA maintains a stable ~20 mm half-power beamwidth over more than 12 wavelengths.",
+    "highlight_en": "Experimental RLSA validation of inward Hankel apertures"
+  },
+  "6UH4QK4X": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel_high",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "用硅二元衍射光学元件把自由电子激光高斯束（λ=141 μm）转换为 l=±1、±2 的 THz 贝塞尔涡旋光束，并发现表面等离激元激发效率依赖于入射光坡印廷矢量的方位分量。",
+    "highlight": "141 μm 贝塞尔涡旋光束激发 THz 表面等离激元",
+    "date": "2015-10",
+    "venue": "Physical Review Letters",
+    "venue_short": "Phys. Rev. Lett.",
+    "venue_type": "journal",
+    "org": "布德克尔核物理研究所",
+    "country": "俄罗斯",
+    "affiliation": "Budker Institute of Nuclear Physics SB RAS, 630090 Novosibirsk, Russia",
+    "volume": "115",
+    "issue": "16",
+    "pages": "163901",
+    "doi": "10.1103/physrevlett.115.163901",
+    "url": "https://doi.org/10.1103/physrevlett.115.163901",
+    "contribution_en": "Converts a free-electron-laser Gaussian beam (λ = 141 μm) into THz Bessel vortex beams with l = ±1, ±2 using silicon binary diffractive optics, revealing that surface-plasmon generation efficiency depends on the azimuthal component of the incident Poynting vector.",
+    "highlight_en": "THz Bessel vortex beams (141 μm) exciting surface plasmons"
+  },
+  "498CARR2": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel_high",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "用 3D 打印螺旋轴锥在 0.3 THz 产生任意阶贝塞尔光束，借助三维场扫描与叉形干涉图验证其拓扑电荷，面向太赫兹成像与 OAM 通信。",
+    "highlight": "3D 打印轴锥在 0.3 THz 产生任意阶贝塞尔光束",
+    "date": "2015-12",
+    "venue": "Applied Optics",
+    "venue_short": "Appl. Opt.",
+    "venue_type": "journal",
+    "org": "华中科技大学",
+    "country": "中国",
+    "affiliation": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science & Technology, Wuhan 430074, China",
+    "volume": "54",
+    "issue": "36",
+    "pages": "10641",
+    "doi": "10.1364/ao.54.010641",
+    "url": "https://doi.org/10.1364/ao.54.010641",
+    "contribution_en": "Generates arbitrary-order Bessel beams at 0.3 THz with 3D-printed helical axicons, characterizing the fields by 3D scanning and verifying topological charges with fork-like interferograms for THz imaging and OAM communications.",
+    "highlight_en": "3D-printed axicons producing arbitrary-order THz Bessel beams"
+  },
+  "ZPKSI87Z": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出基于高次漏模的贝塞尔光束发射器：在接地面上覆盖电容性贴片构成漏波径向波导，避免薄介质层，38–39.5 GHz 实测光斑稳定在约 4.3 mm。",
+    "highlight": "高次漏模贝塞尔发射器（38–39.5 GHz）",
+    "date": "2016-03",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics, and Telecommunications, Sapienza University of Rome, Rome, Italy",
+    "volume": "64",
+    "issue": "3",
+    "pages": "904–913",
+    "doi": "10.1109/tap.2015.2513076",
+    "url": "https://doi.org/10.1109/tap.2015.2513076",
+    "contribution_en": "Presents a higher-order leaky-mode Bessel-beam launcher formed by a capacitive sheet over a ground plane, avoiding thin dielectric layers and keeping a stable ~4.3 mm spot at 38–39.5 GHz.",
+    "highlight_en": "Higher-order leaky-mode launcher at 38–39.5 GHz"
+  },
+  "JK55SS9U": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "提出在辐射近场利用贝塞尔光束实现无线能量传输，分析可产生贝塞尔光束的耦合天线对的独特性质，为这种传能模式奠定理论与实验基础。",
+    "highlight": "辐射近场贝塞尔光束无线传能的开创性分析",
+    "date": "2016-09",
+    "venue": "Physical Review Applied",
+    "venue_short": "Phys. Rev. Applied",
+    "venue_type": "journal",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Radiation Laboratory, Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, Michigan 48109-2122, USA",
+    "volume": "6",
+    "issue": "3",
+    "pages": "034018",
+    "doi": "10.1103/physrevapplied.6.034018",
+    "url": "https://doi.org/10.1103/physrevapplied.6.034018",
+    "contribution_en": "Proposes wireless power transfer in the radiative near field using Bessel beams and analyzes coupled antenna pairs that generate them, laying theoretical and experimental foundations for this transfer mode.",
+    "highlight_en": "Foundational analysis of radiative near-field Bessel-beam WPT"
+  },
+  "VTNF7DNJ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "broadband",
+      "highorder"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用介质超表面实现高数值孔径（NA≈0.9）的超薄“超轴锥”，产生半高宽约 λ/3 的亚波长贝塞尔光束，且横向光强分布与波长无关。",
+    "highlight": "NA 0.9 超表面轴锥，光斑约 λ/3",
+    "date": "2016-12",
+    "venue": "Light: Science & Applications",
+    "venue_short": "Light Sci. Appl.",
+    "venue_type": "journal",
+    "org": "哈佛大学",
+    "country": "美国",
+    "affiliation": "Harvard John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138, USA",
+    "volume": "6",
+    "issue": "5",
+    "pages": "e16259",
+    "doi": "10.1038/lsa.2016.259",
+    "url": "https://doi.org/10.1038/lsa.2016.259",
+    "contribution_en": "Realizes ultrathin dielectric meta-axicons with numerical aperture up to 0.9 that generate subwavelength Bessel beams with FWHM down to ~λ/3 and wavelength-independent transverse intensity profiles.",
+    "highlight_en": "NA 0.9 meta-axicon with ~λ/3 spot"
+  },
+  "EBX94NTR": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "experiment",
+      "optimization"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting",
+      "highorder"
+    ],
+    "apps": [
+      "comm",
+      "optical"
+    ],
+    "contribution": "结合自修复贝塞尔光束与自适应补偿技术，实现抗遮挡、抗湍流的自由空间 OAM 复用链路，有效降低多路 16-QAM 信号的串扰并改善误码率。",
+    "highlight": "自修复贝塞尔光束 + 自适应补偿的 OAM 复用",
+    "date": "2017-02",
+    "venue": "Scientific Reports",
+    "venue_short": "Sci. Rep.",
+    "venue_type": "journal",
+    "org": "华中科技大学",
+    "country": "中国",
+    "affiliation": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, Hubei, China",
+    "volume": "7",
+    "issue": "1",
+    "pages": "43233",
+    "doi": "10.1038/srep43233",
+    "url": "https://doi.org/10.1038/srep43233",
+    "contribution_en": "Combines self-healing Bessel beams with adaptive compensation to realize obstruction- and turbulence-tolerant free-space OAM multiplexing, reducing crosstalk among multiple 16-QAM channels and improving BER performance.",
+    "highlight_en": "Self-healing Bessel OAM multiplexing with adaptive compensation"
+  },
+  "S8CALMH2": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "array",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "在有限孔径上合成内向柱面行波分布，用径向线缝隙阵在辐射近场产生一阶贝塞尔涡旋，即具有方位相位变化的高阶无衍射光束。",
+    "highlight": "RLSA 近场产生高阶贝塞尔涡旋",
+    "date": "2017-04",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Rome, Italy",
+    "volume": "65",
+    "issue": "4",
+    "pages": "2123–2128",
+    "doi": "10.1109/tap.2017.2670503",
+    "url": "https://doi.org/10.1109/tap.2017.2670503",
+    "contribution_en": "Synthesizes an inward cylindrical traveling-wave distribution over a finite aperture to generate, with an RLSA, a first-order Bessel vortex (a higher-order nondiffracting beam with azimuthal phase variation) in the radiative near field.",
+    "highlight_en": "RLSA-generated higher-order Bessel vortex in the near field"
+  },
+  "26CZ6JHH": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "experiment",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "设计并实验测试极亚波长倏逝贝塞尔光束发射器：由若干同心线圈构成的孔径经正交匹配追踪优化，在 13.66/13.86 MHz 下产生的场分布与目标分布相关系数超过 0.9。",
+    "highlight": "极亚波长同心线圈倏逝贝塞尔发射器",
+    "date": "2017-10",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "犹他大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake City, UT, USA",
+    "volume": "65",
+    "issue": "10",
+    "pages": "5228–5237",
+    "doi": "10.1109/tap.2017.2734160",
+    "url": "https://doi.org/10.1109/tap.2017.2734160",
+    "contribution_en": "Designs and experimentally tests extremely subwavelength evanescent Bessel-beam launchers whose concentric-coil apertures are optimized by orthogonal matching pursuit, achieving field correlations above 0.9 at 13.66/13.86 MHz.",
+    "highlight_en": "Deeply subwavelength concentric-coil evanescent Bessel launchers"
+  },
+  "YHPDN8U9": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "theory",
+      "optical",
+      "imaging"
+    ],
+    "contribution": "全面评述贝塞尔光束的产生方法、无衍射与自重构等特性，以及其在光镊、材料加工、光学相干层析、超分辨、紧聚焦与自由空间光通信中的应用。",
+    "highlight": "面向应用的贝塞尔光束进展综述",
+    "date": "2020-11",
+    "venue": "Micromachines",
+    "venue_short": "Micromachines",
+    "venue_type": "journal",
+    "org": "萨马拉国立研究大学",
+    "country": "俄罗斯",
+    "affiliation": "Department of Technical Cybernetics, Samara National Research University, 443086 Samara, Russia",
+    "volume": "11",
+    "issue": "11",
+    "pages": "997",
+    "doi": "10.3390/mi11110997",
+    "url": "https://doi.org/10.3390/mi11110997",
+    "contribution_en": "Presents a broad review of Bessel-beam generation, properties such as diffraction resistance and self-reconstruction, and applications in optical trapping, material processing, OCT, super-resolution, tight focusing and free-space optical communications.",
+    "highlight_en": "Application-oriented review of Bessel-beam progress"
+  },
+  "VH4M5MGC": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "研究贝塞尔-高斯光束发射器在辐射近场无线传能中的效率：基于谱域格林函数导出共轭匹配下的功率传输效率，证明贝塞尔-高斯分布因频谱有限、衍射更弱而优于纯贝塞尔分布，合成发射器在大于 30λ 距离上效率超过 50%。",
+    "highlight": "贝塞尔-高斯发射器在 >30λ 距离效率超 50%",
+    "date": "2021",
+    "venue": "IEEE Open Journal of Antennas and Propagation",
+    "venue_short": "IEEE Open J. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "雷恩第一大学",
+    "country": "法国",
+    "affiliation": "Univ Rennes, CNRS, Institut d’Électronique et des Technologies du numéRique, UMR 6164, Rennes, France",
+    "volume": "2",
+    "issue": "",
+    "pages": "654–663",
+    "doi": "10.1109/ojap.2021.3078234",
+    "url": "https://doi.org/10.1109/ojap.2021.3078234",
+    "contribution_en": "Analyzes wireless power transfer between radiating apertures in the radiative near field using a spectral Green's function approach, showing that Bessel–Gauss distributions outperform pure Bessel beams thanks to their limited spectrum and reduced diffraction; a synthesized launcher exceeds 50% efficiency beyond 30λ.",
+    "highlight_en": "Bessel–Gauss launchers with >50% efficiency beyond 30λ"
+  },
+  "7WGPFE8Z": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "推导菲涅尔区两圆孔径间的广义耦合系数，给出高斯、贝塞尔-高斯与拉盖尔-高斯光束的闭式耦合表达式，证明贝塞尔光束耦合效率高于高斯光束且柱对称变迹的贝塞尔照明接近最优。",
+    "highlight": "贝塞尔光束耦合效率优于高斯光束",
+    "date": "2021-03",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Electrical Engineering and Computer Science Department, University of Michigan, Ann Arbor, MI, USA",
+    "volume": "69",
+    "issue": "3",
+    "pages": "1716–1727",
+    "doi": "10.1109/tap.2020.3026428",
+    "url": "https://doi.org/10.1109/tap.2020.3026428",
+    "contribution_en": "Derives a generalized coupling coefficient between two circular apertures in the Fresnel zone, obtains closed-form couplings for Gaussian, Bessel–Gauss and Laguerre–Gauss beams, and shows that Bessel beams couple more efficiently than Gaussian beams and that a cylindrically apodized Bessel aperture is near-optimal.",
+    "highlight_en": "Bessel beams outperform Gaussian beams in Fresnel-zone coupling"
+  },
+  "UV4UM3AI": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel_high",
+    "methods": [
+      "lens_pss",
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder",
+      "lowcost"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "提出 3D 打印离散介质透镜，在 300 GHz 将双曲透镜、螺旋相位板与轴锥的功能合为一体，产生携带轨道角动量的无衍射贝塞尔涡旋波束。",
+    "highlight": "3D 打印介质透镜产生 OAM 贝塞尔涡旋波束（300 GHz）",
+    "date": "2021-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "香港城市大学",
+    "country": "中国香港",
+    "affiliation": "Department of Electrical Engineering, CityU, Hong Kong, SAR, China",
+    "volume": "69",
+    "issue": "6",
+    "pages": "3399–3408",
+    "doi": "10.1109/tap.2020.3030915",
+    "url": "https://doi.org/10.1109/tap.2020.3030915",
+    "contribution_en": "Proposes 3D-printed discrete dielectric lenses that merge hyperbolic, spiral-phase and axicon functions to generate nondiffractive Bessel vortex beams carrying OAM at 300 GHz.",
+    "highlight_en": "3D-printed lens for OAM Bessel vortex beams at 300 GHz"
+  },
+  "BUAH6MY5": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment",
+      "axicon"
+    ],
+    "features": [
+      "nondiffracting",
+      "tunable",
+      "selfhealing"
+    ],
+    "apps": [
+      "comm",
+      "optical"
+    ],
+    "contribution": "提出基于可调零阶贝塞尔光束的抗湍流自由空间光通信方案，相比高斯光束可提供 2–3 dB 功率补偿，并在水雾导致高斯链路中断时仍能维持链路稳定。",
+    "highlight": "可调贝塞尔光束抗大气湍流与雾气，功率补偿 2–3 dB",
+    "date": "2022-08",
+    "venue": "Journal of Lightwave Technology",
+    "venue_short": "J. Lightwave Technol.",
+    "venue_type": "journal",
+    "org": "南开大学",
+    "country": "中国",
+    "affiliation": "Institute of Modern Optics, Nankai University, Tianjin, China",
+    "volume": "40",
+    "issue": "15",
+    "pages": "5097–5106",
+    "doi": "10.1109/jlt.2022.3172134",
+    "url": "https://doi.org/10.1109/jlt.2022.3172134",
+    "contribution_en": "Proposes an anti-turbulence free-space optical communication scheme using tunable zero-order Bessel beams that provides 2–3 dB power compensation over Gaussian beams and keeps the link stable under water fog where Gaussian links fail.",
+    "highlight_en": "Tunable Bessel beams with 2–3 dB turbulence/fog compensation"
+  },
+  "9NNBQR9U": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "分析（亚）太赫兹大规模阵列近场通信中贝塞尔光束的性能，数值结果表明在近场场景下贝塞尔波束可优于传统波束赋形，为 6G 候选波前提供依据。",
+    "highlight": "贝塞尔光束用于 6G 近场通信的早期性能评估",
+    "date": "2022-10",
+    "venue": "2022 56th Asilomar Conference on Signals, Systems, and Computers",
+    "venue_short": "Asilomar CSSC 2022",
+    "venue_type": "conference",
+    "org": "纽约州立大学理工学院",
+    "country": "美国",
+    "affiliation": "SUNY Polytechnic Institute,Department of Engineering,Utica,NY,USA",
+    "volume": "",
+    "issue": "",
+    "pages": "658–664",
+    "doi": "10.1109/ieeeconf56349.2022.10052090",
+    "url": "https://doi.org/10.1109/ieeeconf56349.2022.10052090",
+    "contribution_en": "Analyzes the performance of Bessel beams for near-field (sub-)THz communications with large arrays, with numerical results showing advantages over conventional beamforming and motivating Bessel wavefronts as a 6G candidate.",
+    "highlight_en": "Early performance assessment of Bessel beams for 6G near-field links"
+  },
+  "N3VFMGIM": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices",
+      "wpt"
+    ],
+    "contribution": "从漏波理论统一分析谐振型贝塞尔光束发射器，归纳适用于各种馈电方式、偏振与工艺实现的设计准则，并给出微波/毫米波频段的实例与潜在应用。",
+    "highlight": "谐振型贝塞尔发射器的统一漏波设计准则",
+    "date": "2022-12",
+    "venue": "Micromachines",
+    "venue_short": "Micromachines",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, 00184 Rome, Italy",
+    "volume": "13",
+    "issue": "12",
+    "pages": "2230",
+    "doi": "10.3390/mi13122230",
+    "url": "https://doi.org/10.3390/mi13122230",
+    "contribution_en": "Provides a unified leaky-wave analysis of resonant Bessel-beam launchers, distills design rules valid across feeding schemes, polarizations and fabrication technologies, and presents microwave/millimeter-wave examples and applications.",
+    "highlight_en": "Unified leaky-wave design rules for resonant Bessel launchers"
+  },
+  "SBKI3ESN": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing"
+    ],
+    "apps": [
+      "comm"
+    ],
+    "contribution": "在 300 GHz、1 Gbps 无线传输实验中对比贝塞尔光束与平面波：障碍物后平面波场分布严重畸变，而贝塞尔光束仍大致保持原有分布且误码率更优。",
+    "highlight": "300 GHz 障碍物容忍无线传输实验（1 Gbps）",
+    "date": "2023-08",
+    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
+    "venue_short": "URSI GASS 2023",
+    "venue_type": "conference",
+    "org": "岐阜大学",
+    "country": "日本",
+    "affiliation": "Gifu University, Gifu, Japan",
+    "volume": "",
+    "issue": "",
+    "pages": "1–3",
+    "doi": "10.23919/ursigass57860.2023.10265585",
+    "url": "https://doi.org/10.23919/ursigass57860.2023.10265585",
+    "contribution_en": "Reports 300 GHz, 1 Gbps wireless transmission experiments comparing a Bessel beam with a plane wave: behind an obstacle the plane wave is severely distorted whereas the Bessel beam retains its shape and yields better BER.",
+    "highlight_en": "Obstacle-tolerant 300 GHz wireless link at 1 Gbps"
+  },
+  "RP3IHU8K": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "nondiffracting",
+    "methods": [
+      "metasurface",
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "wpt",
+      "comm"
+    ],
+    "contribution": "提出全息张量超表面与高隔离双偏振接收超表面，分别调控两种偏振的无衍射贝塞尔光束，实现障碍环境下高功率传输效率的无线信息与能量同传（SWIPT）。",
+    "highlight": "双偏振贝塞尔光束的无线信息与能量同传",
+    "date": "2023-09",
+    "venue": "Advanced Functional Materials",
+    "venue_short": "Adv. Funct. Mater.",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "Key Laboratory of High-Speed Circuit Design and EMC, Ministry of Education, Xidian University, Xi'an, 710071 China",
+    "volume": "34",
+    "issue": "2",
+    "pages": "2307806",
+    "doi": "10.1002/adfm.202307806",
+    "url": "https://doi.org/10.1002/adfm.202307806",
+    "contribution_en": "Introduces a holographic tensor metasurface and a high-isolation dual-polarized receiving metasurface that shape nondiffractive Bessel beams in two polarizations, enabling simultaneous wireless information and power transfer (SWIPT) with high power-transfer efficiency in obstructed environments.",
+    "highlight_en": "Dual-polarized Bessel-beam SWIPT"
+  },
+  "89Y48VHF": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "highorder",
+      "broadband"
+    ],
+    "apps": [
+      "comm",
+      "devices"
+    ],
+    "contribution": "提出宽带 Huygens 透射超表面，融合双曲相位、OAM 相位与轴锥相位，在 0.1 THz 复用两路高阶贝塞尔 OAM 光束，并演示 112 Gbit/s 光子太赫兹无线通信。",
+    "highlight": "宽带超表面复用 THz 贝塞尔 OAM，112 Gbit/s 传输",
+    "date": "2024-03",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "浙江大学",
+    "country": "中国",
+    "affiliation": "College of Information Science and Electronic Engineering, Zhejiang University, Hangzhou, China",
+    "volume": "72",
+    "issue": "3",
+    "pages": "2161–2170",
+    "doi": "10.1109/tap.2024.3362374",
+    "url": "https://doi.org/10.1109/tap.2024.3362374",
+    "contribution_en": "Proposes a broadband Huygens transmissive metasurface combining hyperbolic, OAM and axicon phases to multiplex two high-order Bessel OAM beams at 0.1 THz, demonstrating a 112 Gbit/s photonic THz wireless link.",
+    "highlight_en": "Broadband metasurface OAM multiplexing at 112 Gbit/s"
+  },
+  "ZFMMB9FV": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "提出适用于近场菲涅尔区的谱图优值，用于量化 Bessel 形波束穿过任意平面多层介质时可有效传输的功率，并预测使传输与无线传能效率最大化的轴锥角。",
+    "highlight": "近场 Bessel 波束穿多层介质的功率效率优值",
+    "date": "2024-04",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "卡塔尼亚大学",
+    "country": "意大利",
+    "affiliation": "Department of Electrical, Electronics and Computer Engineering (DIEEI), University of Catania, Catania, Italy",
+    "volume": "72",
+    "issue": "4",
+    "pages": "3783–3788",
+    "doi": "10.1109/tap.2024.3367411",
+    "url": "https://doi.org/10.1109/tap.2024.3367411",
+    "contribution_en": "Introduces a spectral figure of merit for the Fresnel-region near field that quantifies how much power of a focused Bessel-shaped beam can be delivered through arbitrary planar multilayer media, predicting the axicon angle that maximizes transmission and WPT efficiency.",
+    "highlight_en": "Spectral figure of merit for near-field Bessel-beam power transfer through layered media"
+  },
+  "PPIPKPGS": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "阐述为何毫米波技术难以直接移植到太赫兹频段，系统讨论面向 6G 的波前工程（贝塞尔光束、波前跳跃等）在近场太赫兹通信中的机遇与实现路线。",
+    "highlight": "6G 太赫兹波前工程综述",
+    "date": "2024-06",
+    "venue": "IEEE Wireless Communications",
+    "venue_short": "IEEE Wireless Commun.",
+    "venue_type": "journal",
+    "org": "纽约州立大学理工学院",
+    "country": "美国",
+    "affiliation": "SUNY Polytechnic Institute,USA",
+    "volume": "31",
+    "issue": "3",
+    "pages": "133–139",
+    "doi": "10.1109/mwc.019.2200583",
+    "url": "https://doi.org/10.1109/mwc.019.2200583",
+    "contribution_en": "Explains why millimeter-wave techniques cannot be directly transferred to the THz band and surveys wavefront engineering (Bessel beams, wavefront hopping and related schemes) as an enabler for 6G near-field THz communications.",
+    "highlight_en": "Review of wavefront engineering for 6G THz communications"
+  },
+  "HJC8U6SX": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "综述 6G 及未来近场太赫兹通信从概念到实现的进展，强调高增益天线带来“大规模近场”效应，并讨论贝塞尔光束等波前工程方法在物理层设计中的作用。",
+    "highlight": "6G 近场太赫兹通信综述",
+    "date": "2025-01",
+    "venue": "IEEE Signal Processing Magazine",
+    "venue_short": "IEEE Signal Process. Mag.",
+    "venue_type": "journal",
+    "org": "纽约州立大学理工学院",
+    "country": "美国",
+    "affiliation": "State University of New York Polytechnic Institute, Utica, NY, USA",
+    "volume": "42",
+    "issue": "1",
+    "pages": "106–125",
+    "doi": "10.1109/msp.2024.3496395",
+    "url": "https://doi.org/10.1109/msp.2024.3496395",
+    "contribution_en": "Reviews the progress of near-field THz communications for 6G and beyond from concepts to realizations, emphasizing the massive-near-field regime of high-gain antennas and the role of wavefront engineering such as Bessel beams in physical-layer design.",
+    "highlight_en": "Tutorial review of near-field THz communications for 6G"
+  },
+  "24C6P678": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar",
+      "lowcost"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield",
+      "devices"
+    ],
+    "contribution": "提出并实验验证 30 GHz TE 偏振贝塞尔光束发射器：四径向缝隙圆阵与单端口曲折微带馈电网络激励纯 TE 漏模，两发射器构成无线传能链路，无衍射距离约 30 mm。",
+    "highlight": "30 GHz TE 偏振贝塞尔发射器与传能验证",
+    "date": "2025-03",
+    "venue": "IEEE Transactions on Microwave Theory and Techniques",
+    "venue_short": "IEEE Trans. Microwave Theory Tech.",
+    "venue_type": "journal",
+    "org": "博洛尼亚大学",
+    "country": "意大利",
+    "affiliation": "Department of Electrical, Electronic and Information Engineering (DEI) Guglielmo Marconi, University of Bologna, Bologna, Italy",
+    "volume": "73",
+    "issue": "3",
+    "pages": "1866–1877",
+    "doi": "10.1109/tmtt.2024.3465011",
+    "url": "https://doi.org/10.1109/tmtt.2024.3465011",
+    "contribution_en": "Presents and experimentally validates 30 GHz TE-polarized Bessel-beam launchers: a circular array of four radial slots fed by a meandered microstrip network excites a pure TE leaky mode, and two launchers form a wireless power transfer link with a ~30 mm nondiffractive range.",
+    "highlight_en": "30 GHz TE-polarized Bessel launchers for WPT"
+  },
+  "57NDSFE6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "首次将开阻带抑制技术用于漏波贝塞尔光束发射器，显著延长无衍射传输距离，理论与全波仿真表明传输距离可达约 25 m。",
+    "highlight": "开阻带抑制把无衍射距离扩展到约 25 m",
+    "date": "2025-03",
+    "venue": "Applied Physics Letters",
+    "venue_short": "Appl. Phys. Lett.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome 1 , 00184 Rome, Italy",
+    "volume": "126",
+    "issue": "12",
+    "pages": "121703",
+    "doi": "10.1063/5.0253371",
+    "url": "https://doi.org/10.1063/5.0253371",
+    "contribution_en": "Applies open-stopband mitigation to a leaky-wave Bessel-beam launcher to substantially extend its nondiffractive range, with theory and full-wave simulations showing a range of about 25 m.",
+    "highlight_en": "Open-stopband mitigation extends nondiffractive range to ~25 m"
+  },
+  "64QK7ZXJ": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "提出面向近场太赫兹通信物理层安全的“波前跳变”方案，利用贝塞尔光束与艾里光束在近场的传播特性在单波束/多波束间切换，并建立性能与保密性的评估框架。",
+    "highlight": "利用贝塞尔/艾里波前跳变增强近场 THz 物理层安全",
+    "date": "2025-05",
+    "venue": "IEEE Transactions on Communications",
+    "venue_short": "IEEE Trans. Commun.",
+    "venue_type": "journal",
+    "org": "瑞典皇家理工学院",
+    "country": "瑞典",
+    "affiliation": "Division of Communication Systems and Digital Futures, KTH Royal Institute of Technology, Stockholm, Sweden",
+    "volume": "73",
+    "issue": "5",
+    "pages": "2996–3012",
+    "doi": "10.1109/tcomm.2024.3484937",
+    "url": "https://doi.org/10.1109/tcomm.2024.3484937",
+    "contribution_en": "Proposes wavefront-hopping schemes for physical-layer security in near-field THz communications, exploiting the propagation of Bessel and Airy beams and switching among single-/multi-beam configurations, with a framework evaluating performance–secrecy trade-offs.",
+    "highlight_en": "Bessel/Airy wavefront hopping for near-field THz secrecy"
   }
 }

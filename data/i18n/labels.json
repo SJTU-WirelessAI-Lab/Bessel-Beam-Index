@@ -1,71 +1,227 @@
 {
   "track": {
-    "theory": ["无衍射理论", "Nondiffracting theory"],
-    "generation": ["产生与器件", "Generation & devices"],
-    "applications": ["近场与太赫兹应用", "Near-field & THz applications"]
+    "theory": [
+      "无衍射理论",
+      "Nondiffracting theory"
+    ],
+    "generation": [
+      "产生与器件",
+      "Generation & devices"
+    ],
+    "applications": [
+      "应用与系统",
+      "Applications & systems"
+    ]
   },
   "relevance": {
-    "core": ["核心", "Core"],
-    "context": ["关联", "Context"]
+    "core": [
+      "核心",
+      "Core"
+    ],
+    "context": [
+      "关联",
+      "Context"
+    ]
   },
   "doc_type": {
-    "article": ["期刊论文", "Journal article"],
-    "review": ["综述与教程", "Review / tutorial"],
-    "conference": ["会议论文", "Conference paper"],
-    "preprint": ["预印本", "Preprint"]
+    "article": [
+      "期刊论文",
+      "Journal article"
+    ],
+    "review": [
+      "综述与教程",
+      "Review / tutorial"
+    ],
+    "conference": [
+      "会议论文",
+      "Conference paper"
+    ],
+    "preprint": [
+      "预印本",
+      "Preprint"
+    ]
   },
   "band": {
-    "optical": ["光学", "Optical"],
-    "thz": ["太赫兹 / 亚太赫兹", "THz / sub-THz"],
-    "mmwave": ["毫米波", "Millimeter wave"],
-    "microwave": ["微波", "Microwave"],
-    "multi": ["多频段 / 跨频段", "Multi-band"],
-    "general": ["不限频段（理论）", "Band-agnostic (theory)"]
+    "optical": [
+      "光学",
+      "Optical"
+    ],
+    "thz": [
+      "太赫兹 / 亚太赫兹",
+      "THz / sub-THz"
+    ],
+    "mmwave": [
+      "毫米波",
+      "Millimeter wave"
+    ],
+    "microwave": [
+      "微波",
+      "Microwave"
+    ],
+    "multi": [
+      "多频段 / 跨频段",
+      "Multi-band"
+    ],
+    "general": [
+      "不限频段（理论）",
+      "Band-agnostic (theory)"
+    ]
   },
   "beam_type": {
-    "bessel0": ["零阶贝塞尔", "Zeroth-order Bessel"],
-    "bessel_high": ["高阶 / 涡旋贝塞尔", "Higher-order / vortex Bessel"],
-    "quasi": ["准贝塞尔 / 准无衍射", "Quasi-Bessel / quasi-nondiffracting"],
-    "frozen": ["冻结波 / 时空无衍射", "Frozen waves / space–time"],
-    "nondiffracting": ["广义无衍射光束", "General nondiffracting beams"],
-    "focused": ["近场聚焦 / 多焦点", "Near-field focusing / multi-focus"],
-    "general": ["通用 / 其他波束", "General / other beams"]
+    "bessel0": [
+      "零阶贝塞尔",
+      "Zeroth-order Bessel"
+    ],
+    "bessel_high": [
+      "高阶 / 涡旋贝塞尔",
+      "Higher-order / vortex Bessel"
+    ],
+    "quasi": [
+      "准贝塞尔 / 准无衍射",
+      "Quasi-Bessel / quasi-nondiffracting"
+    ],
+    "frozen": [
+      "冻结波 / 时空无衍射",
+      "Frozen waves / space–time"
+    ],
+    "nondiffracting": [
+      "广义无衍射光束",
+      "General nondiffracting beams"
+    ],
+    "focused": [
+      "近场聚焦 / 多焦点",
+      "Near-field focusing / multi-focus"
+    ],
+    "general": [
+      "通用 / 其他波束",
+      "General / other beams"
+    ]
   },
   "methods": {
-    "theory": ["解析理论 / 建模", "Analytical theory / modeling"],
-    "optimization": ["波束综合 / 优化", "Beam synthesis / optimization"],
-    "axicon": ["轴锥 / 超轴锥", "Axicon / meta-axicon"],
-    "metasurface": ["超表面 / 超材料", "Metasurface / metamaterial"],
-    "leakywave": ["漏波结构 / 径向波导", "Leaky-wave / radial waveguide"],
-    "array": ["天线阵列", "Antenna array"],
-    "lens_pss": ["透镜 / 相位变换面", "Lens / phase-shifting surface"],
-    "experiment": ["实验 / 测量", "Experiment / measurement"]
+    "theory": [
+      "解析理论 / 建模",
+      "Analytical theory / modeling"
+    ],
+    "optimization": [
+      "波束综合 / 优化",
+      "Beam synthesis / optimization"
+    ],
+    "axicon": [
+      "轴锥 / 超轴锥",
+      "Axicon / meta-axicon"
+    ],
+    "metasurface": [
+      "超表面 / 超材料",
+      "Metasurface / metamaterial"
+    ],
+    "leakywave": [
+      "漏波结构 / 径向波导",
+      "Leaky-wave / radial waveguide"
+    ],
+    "array": [
+      "天线阵列",
+      "Antenna array"
+    ],
+    "lens_pss": [
+      "透镜 / 相位变换面",
+      "Lens / phase-shifting surface"
+    ],
+    "experiment": [
+      "实验 / 测量",
+      "Experiment / measurement"
+    ]
   },
   "features": {
-    "nondiffracting": ["无衍射 / 大景深", "Nondiffracting / long depth of field"],
-    "selfhealing": ["自愈 / 抗遮挡", "Self-healing / blockage-resilient"],
-    "steering": ["波束扫描 / 偏轴控制", "Beam steering / off-axis control"],
-    "broadband": ["宽带 / 超宽带", "Broadband / ultrabroadband"],
-    "uniform": ["轴向强度均匀", "Uniform axial intensity"],
-    "multibeam": ["多波束 / 多目标", "Multibeam / multi-target"],
-    "polar": ["极化可控 / 双极化", "Polarization control / dual-pol"],
-    "highorder": ["高阶 / 涡旋 / OAM", "Higher-order / vortex / OAM"],
-    "tunable": ["频率 / 波长可调", "Frequency / wavelength tunable"],
-    "shaping": ["纵向赋形 / 冻结波", "Longitudinal shaping / frozen waves"],
-    "lowcost": ["低成本 / 易加工", "Low-cost / easy fabrication"]
+    "nondiffracting": [
+      "无衍射 / 大景深",
+      "Nondiffracting / long depth of field"
+    ],
+    "selfhealing": [
+      "自愈 / 抗遮挡",
+      "Self-healing / blockage-resilient"
+    ],
+    "steering": [
+      "波束扫描 / 偏轴控制",
+      "Beam steering / off-axis control"
+    ],
+    "broadband": [
+      "宽带 / 超宽带",
+      "Broadband / ultrabroadband"
+    ],
+    "uniform": [
+      "轴向强度均匀",
+      "Uniform axial intensity"
+    ],
+    "multibeam": [
+      "多波束 / 多目标",
+      "Multibeam / multi-target"
+    ],
+    "polar": [
+      "极化可控 / 双极化",
+      "Polarization control / dual-pol"
+    ],
+    "highorder": [
+      "高阶 / 涡旋 / OAM",
+      "Higher-order / vortex / OAM"
+    ],
+    "tunable": [
+      "频率 / 波长可调",
+      "Frequency / wavelength tunable"
+    ],
+    "shaping": [
+      "纵向赋形 / 冻结波",
+      "Longitudinal shaping / frozen waves"
+    ],
+    "lowcost": [
+      "低成本 / 易加工",
+      "Low-cost / easy fabrication"
+    ]
   },
   "apps": {
-    "comm": ["无线通信", "Wireless communications"],
-    "nearfield": ["近场链路 / 聚焦", "Near-field links / focusing"],
-    "wpt": ["无线传能 (WPT)", "Wireless power transfer"],
-    "isac": ["感知 / 通感一体化", "Sensing / ISAC"],
-    "localization": ["近场定位", "Near-field localization"],
-    "ris": ["可重构智能表面 (RIS)", "Reconfigurable intelligent surfaces"],
-    "imaging": ["成像 / 检测", "Imaging / detection"],
-    "optical": ["光操控 / 非线性光学", "Optical manipulation / nonlinear optics"],
-    "channel": ["信道建模 / 测量", "Channel modeling / measurement"],
-    "devices": ["波束器件", "Beam devices"],
-    "theory": ["基础理论", "Fundamental theory"]
+    "comm": [
+      "无线通信",
+      "Wireless communications"
+    ],
+    "nearfield": [
+      "近场链路 / 聚焦",
+      "Near-field links / focusing"
+    ],
+    "wpt": [
+      "无线传能 (WPT)",
+      "Wireless power transfer"
+    ],
+    "isac": [
+      "感知 / 通感一体化",
+      "Sensing / ISAC"
+    ],
+    "localization": [
+      "近场定位",
+      "Near-field localization"
+    ],
+    "ris": [
+      "可重构智能表面 (RIS)",
+      "Reconfigurable intelligent surfaces"
+    ],
+    "imaging": [
+      "成像 / 检测",
+      "Imaging / detection"
+    ],
+    "optical": [
+      "光操控 / 非线性光学",
+      "Optical manipulation / nonlinear optics"
+    ],
+    "channel": [
+      "信道建模 / 测量",
+      "Channel modeling / measurement"
+    ],
+    "devices": [
+      "波束器件",
+      "Beam devices"
+    ],
+    "theory": [
+      "基础理论",
+      "Fundamental theory"
+    ]
   },
   "country": {
     "中国": "China",
@@ -82,7 +238,13 @@
     "芬兰": "Finland",
     "斯洛文尼亚": "Slovenia",
     "瑞典": "Sweden",
-    "西班牙": "Spain"
+    "西班牙": "Spain",
+    "印度": "India",
+    "俄罗斯": "Russia",
+    "墨西哥": "Mexico",
+    "白俄罗斯": "Belarus",
+    "法国": "France",
+    "沙特阿拉伯": "Saudi Arabia"
   },
   "org": {
     "罗切斯特大学": "University of Rochester",
@@ -117,6 +279,34 @@
     "阿德莱德大学": "The University of Adelaide",
     "坦佩雷大学": "Tampere University",
     "约瑟夫·斯特凡研究所": "Jožef Stefan Institute",
-    "Sverdrup Technology（NASA Lewis 研究中心）": "Sverdrup Technology (NASA Lewis Research Center)"
+    "Sverdrup Technology（NASA Lewis 研究中心）": "Sverdrup Technology (NASA Lewis Research Center)",
+    "弗吉尼亚理工大学": "Virginia Tech",
+    "拉贾·拉曼纳先进技术中心": "Raja Ramanna Centre for Advanced Technology",
+    "萨马拉国立研究大学": "Samara National Research University",
+    "墨西哥国家天体物理、光学与电子研究所": "National Institute of Astrophysics, Optics and Electronics (INAOE)",
+    "赫尔辛基理工大学": "Helsinki University of Technology",
+    "英国宇航公司": "British Aerospace plc",
+    "帝国理工学院": "Imperial College London",
+    "马里兰大学": "University of Maryland, College Park",
+    "柯达公司": "Eastman Kodak Company",
+    "捷克科学院仪器科学研究所": "Institute of Scientific Instruments, Czech Academy of Sciences",
+    "白俄罗斯科学院斯特帕诺夫物理研究所": "B. I. Stepanov Institute of Physics, NAS of Belarus",
+    "圣地亚哥州立大学": "San Diego State University",
+    "哈佛大学": "Harvard University",
+    "雷恩第一大学": "University of Rennes",
+    "阿卜杜拉国王科技大学": "King Abdullah University of Science and Technology (KAUST)",
+    "佛罗伦萨大学": "University of Florence",
+    "布德克尔核物理研究所": "Budker Institute of Nuclear Physics",
+    "浙江大学": "Zhejiang University",
+    "犹他大学": "University of Utah",
+    "瑞典皇家理工学院": "KTH Royal Institute of Technology",
+    "博洛尼亚大学": "University of Bologna",
+    "卡塔尼亚大学": "University of Catania",
+    "南开大学": "Nankai University",
+    "岐阜大学": "Gifu University",
+    "弗莱堡大学": "University of Freiburg",
+    "霍华德·休斯医学研究所珍妮莉亚园区": "Howard Hughes Medical Institute, Janelia Research Campus",
+    "弗朗什-孔泰大学": "University of Franche-Comté",
+    "康斯坦茨大学": "University of Konstanz"
   }
 }

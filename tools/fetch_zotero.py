@@ -35,7 +35,13 @@ def get(path):
 
 def walk_collections(root):
     """返回 (key -> name, children map)"""
-    cols = get("/collections?limit=100&format=json")
+    cols, start, page_size = [], 0, 100
+    while True:
+        page = get(f"/collections?limit={page_size}&start={start}&format=json")
+        cols.extend(page)
+        if len(page) < page_size:
+            break
+        start += page_size
     names, children = {}, {}
     for c in cols:
         d = c["data"]
@@ -61,8 +67,15 @@ def fetch_items(root):
     names, children = walk_collections(root)
     rows = {}
     for ck in names:
+        # 分页抓取：单次最多返回 100 条（PAGE），集合超过 100 条时继续翻页
+        items, start, page_size = [], 0, 100
         try:
-            items = get(f"/collections/{ck}/items?limit=100&format=json")
+            while True:
+                page = get(f"/collections/{ck}/items?limit={page_size}&start={start}&format=json")
+                items.extend(page)
+                if len(page) < page_size:
+                    break
+                start += page_size
         except Exception as e:  # noqa: BLE001
             print(f"[warn] collection {ck}: {e}", file=sys.stderr)
             continue
