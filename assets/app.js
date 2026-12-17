@@ -116,7 +116,7 @@
   // ---------------------------------------------------------------- 静态文案（英文；中文为页面原文）
   var EN = {
     'meta.title': 'Bessel Beam Index | Nondiffracting theory, generation & applications',
-    'meta.desc': 'An index of Bessel-beam research: 105 papers from 1954 to 2026 across nondiffracting theory, generation & devices, and applications & systems, tabulating year, venue, band, beam type, methods, features, applications and key contributions.',
+    'meta.desc': 'An index of Bessel-beam research: 168 papers from 1954 to 2026 across nondiffracting theory, generation & devices, and applications & systems, tabulating year, venue, band, beam type, methods, features, applications and key contributions.',
     'brand.name': 'Bessel Beam Index',
     'brand.sub': 'Theory · Devices · Applications',
     'nav.records': 'Papers',
@@ -125,7 +125,7 @@
     'nav.abbr': 'Abbreviations',
     'nav.about': 'About',
     'hero.h1': 'Bessel Beam Index<br><span class="grad">Nondiffracting theory · generation · applications</span>',
-    'hero.lede': 'A structured index of <strong>105 papers</strong> on Bessel beams and nondiffracting waves — from McLeod’s <strong>axicon in 1954</strong> and Durnin’s <strong>diffraction-free beams in 1987</strong> to 2026 — organised into <strong>nondiffracting theory / generation &amp; devices / applications &amp; systems</strong>, with <strong>publication year, venue, operating band, beam type, generation method, key features, applications and a one-sentence contribution</strong> for every record, plus <strong>a paper link (DOI / arXiv)</strong> and <strong>first-author affiliation</strong>.',
+    'hero.lede': 'A structured index of <strong>168 papers</strong> on Bessel beams and nondiffracting waves — from McLeod’s <strong>axicon in 1954</strong> and Durnin’s <strong>diffraction-free beams in 1987</strong> to 2026 — organised into <strong>nondiffracting theory / generation &amp; devices / applications &amp; systems</strong>, with <strong>publication year, venue, operating band, beam type, generation method, key features, applications and a one-sentence contribution</strong> for every record, plus <strong>a paper link (DOI / arXiv)</strong> and <strong>first-author affiliation</strong>.',
     'hero.btn1': 'Browse papers &#8595;',
     'hero.btn2': 'View the roadmap matrix',
     'hero.btn3': 'Download data (beams.json)',
@@ -163,8 +163,8 @@
     'sec.about.p': 'Scope, field conventions, data sources and license.',
     'about.scope.h': 'Scope',
     'about.scope.p': 'Public papers in which <strong>Bessel / nondiffracting beams</strong> are the research subject or a key candidate solution, covering <strong>nondiffracting theory, generation &amp; devices, and applications &amp; systems</strong> (near-field / THz communications, wireless power transfer, free-space optical communications, optical manipulation, imaging and laser machining), plus a few context papers that use Bessel beams as a baseline or background.',
-    'about.scope.li1': 'August 1954 – July 2026, 105 papers: nondiffracting theory 24, generation &amp; devices 47, applications &amp; systems 34',
-    'about.scope.li2': '61 first-author organizations across 21 countries / regions; 93 core and 12 context papers',
+    'about.scope.li1': 'August 1954 – July 2026, 168 papers: nondiffracting theory 26, generation &amp; devices 100, applications &amp; systems 42',
+    'about.scope.li2': '73 first-author organizations across 22 countries / regions; 156 core and 12 context papers',
     'about.scope.li3': 'IDs run <strong>from earliest to latest</strong> by publication date (B001 is the earliest, zero-padded to three digits) and map one-to-one to the Zotero item key <code>zotero_key</code>',
     'about.scope.li4': '“—” means not stated in the paper or not applicable; nothing is inferred',
     'about.fields.h': 'Field conventions',

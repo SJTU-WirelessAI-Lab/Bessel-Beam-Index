@@ -3395,5 +3395,2219 @@
     "url": "https://doi.org/10.1109/tcomm.2024.3484937",
     "contribution_en": "Proposes wavefront-hopping schemes for physical-layer security in near-field THz communications, exploiting the propagation of Bessel and Airy beams and switching among single-/multi-beam configurations, with a framework evaluating performance–secrecy trade-offs.",
     "highlight_en": "Bessel/Airy wavefront hopping for near-field THz secrecy"
+  },
+  "8SRLR9AC": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "实验验证基于漏波径向波导的传播型贝塞尔光束产生：电容性贴片表面加载接地板形成径向波导，激励方位不变漏波模，其法向电场为截断零阶贝塞尔函数；两个不同衰减常数的样机经二维电场测量与傅里叶变换证实无衍射特征",
+    "highlight": "漏波径向波导产生贝塞尔光束的实验验证",
+    "date": "2012-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "雷恩第一大学",
+    "country": "法国",
+    "affiliation": "Institut d'Electronique et de Télécommunications de Rennes (IETR), UMR CNRS 6164, Université de Rennes 1, Rennes, France",
+    "volume": "60",
+    "issue": "6",
+    "pages": "2645-2653",
+    "doi": "10.1109/tap.2012.2194674",
+    "url": "https://doi.org/10.1109/tap.2012.2194674",
+    "contribution_en": "Experimentally validates propagating Bessel-beam generation from a leaky radial waveguide: a capacitive patch sheet over a ground plane supports an azimuthally invariant leaky-wave mode whose normal electric field is a truncated zeroth-order Bessel function; two prototypes with different attenuation constants are confirmed by 2-D near-field measurements and Fourier analysis",
+    "highlight_en": "Experimental validation of leaky-wave radial-waveguide Bessel beams"
+  },
+  "2Q77XMNN": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "提出一种与馈源固有集成的反射型超表面，在毫米波段产生携带轨道角动量的一阶贝塞尔光束，将超表面、OAM与无衍射贝塞尔波束三者结合并完成设计、加工与实测",
+    "highlight": "毫米波反射型超表面产生OAM贝塞尔光束",
+    "date": "2018-04",
+    "venue": "Applied Physics Letters",
+    "venue_short": "Appl. Phys. Lett.",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University , Nanjing 210096, China",
+    "volume": "112",
+    "issue": "14",
+    "pages": "141901",
+    "doi": "10.1063/1.5023327",
+    "url": "https://doi.org/10.1063/1.5023327",
+    "contribution_en": "Proposes a reflective metasurface inherently integrated with its feed to generate a first-order Bessel beam carrying orbital angular momentum at millimeter waves, combining metasurface, OAM and nondiffracting Bessel-beam techniques with fabricated measurements",
+    "highlight_en": "Millimeter-wave OAM Bessel beam from a reflective metasurface"
+  },
+  "WPN2MXYX": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "leakywave",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "针对纵向极化的法向电场分量，解析分析与设计基于有限内向柱面行波口径的贝塞尔发射器，给出几何光学与绕射贡献的闭式/渐近表达，并用30 GHz径向波导样机验证",
+    "highlight": "纵向极化贝塞尔发射器的分析与设计",
+    "date": "2016-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering and Mathematics, University of Siena, Siena, Italy",
+    "volume": "64",
+    "issue": "6",
+    "pages": "2311-2318",
+    "doi": "10.1109/tap.2016.2550049",
+    "url": "https://doi.org/10.1109/tap.2016.2550049",
+    "contribution_en": "Analyzes and designs Bessel beam launchers whose longitudinal electric-field component follows a zeroth-order Bessel function, deriving closed-form geometrical-optics and asymptotic diffractive contributions and validating with a 30 GHz radial-waveguide prototype",
+    "highlight_en": "Analysis and design of longitudinally polarized Bessel launchers"
+  },
+  "7R72B88R": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "polar",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "研究沿固定单位矢量极化的内向柱面行波切向电场口径的聚焦能力，证明其辐射场的横向分量呈零阶贝塞尔分布（横向圆极化贝塞尔光束），并设计径向平行板波导加载缝隙对的圆极化发射器",
+    "highlight": "横向圆极化贝塞尔发射器",
+    "date": "2016-05",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "DII - Department of Information Engineering [Sienne] (Via Roma, 56 53100 SIENA - Italy)",
+    "volume": "24",
+    "issue": "10",
+    "pages": "11103",
+    "doi": "10.1364/oe.24.011103",
+    "url": "https://doi.org/10.1364/oe.24.011103",
+    "contribution_en": "Investigates the focusing capability of a radiating aperture with inward cylindrical traveling-wave tangential electric field along a fixed polarization, showing that the transverse field takes a zeroth-order Bessel profile (transversely circularly polarized Bessel beam), and designs a radial parallel-plate waveguide launcher loaded with slot pairs",
+    "highlight_en": "Transversely circularly polarized Bessel beam launcher"
+  },
+  "XYWNFYA8": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "array",
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "multibeam",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "用单块径向线缝隙阵列（RLSA）在微波频段同时产生多个具有方位场变化的伪贝塞尔涡旋波束，实现多路OAM模式共口径生成",
+    "highlight": "单块RLSA同时产生多个伪贝塞尔涡旋模",
+    "date": "2017",
+    "venue": "IEEE Antennas and Wireless Propagation Letters",
+    "venue_short": "IEEE Antennas Wireless Propag. Lett.",
+    "venue_type": "journal",
+    "org": "佛罗伦萨大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, University of Florence, Florence, Italy",
+    "volume": "16",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1109/lawp.2017.2671838",
+    "url": "https://doi.org/10.1109/lawp.2017.2671838",
+    "contribution_en": "Shows that a single flat radial line slot array (RLSA) can simultaneously generate several pseudo-Bessel vortex modes with azimuthal field variation at microwave frequencies, enabling shared-aperture multi-OAM generation",
+    "highlight_en": "Simultaneous pseudo-Bessel vortex modes with a single RLSA"
+  },
+  "AKVT2NVC": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "polar",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "在接地介质板上设计金属栅格形成感性表面，基于漏波径向波导设计微波频段TE极化贝塞尔天线，在5.8 GHz实现并实测验证零阶贝塞尔波束",
+    "highlight": "TE极化漏波径向波导贝塞尔天线",
+    "date": "2018-01",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "里昂中央理工学院",
+    "country": "法国",
+    "affiliation": "Ampere, CNRS URM 5005, École Centrale de Lyon, INSA-Lyon, UCBL, Université de Lyon, Écully, France",
+    "volume": "66",
+    "issue": "1",
+    "pages": "32-41",
+    "doi": "10.1109/tap.2017.2768584",
+    "url": "https://doi.org/10.1109/tap.2017.2768584",
+    "contribution_en": "Designs a TE-polarized Bessel-beam antenna in the microwave range based on a leaky radial waveguide with an inductive metallic-grid sheet on a grounded substrate, experimentally validated at 5.8 GHz",
+    "highlight_en": "TE-polarized leaky-wave Bessel antenna at 5.8 GHz"
+  },
+  "GDPYT48T": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "array",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "polar",
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "提出由30×30多环级联单元构成的宽带圆极化高阶贝塞尔反射阵，在5–8 GHz产生 l=+1 的高阶贝塞尔波束，近场发散小于同阶涡旋波束",
+    "highlight": "宽带圆极化高阶贝塞尔反射阵（5–8 GHz）",
+    "date": "2020-07",
+    "venue": "IEEE Antennas and Wireless Propagation Letters",
+    "venue_short": "IEEE Antennas Wireless Propag. Lett.",
+    "venue_type": "journal",
+    "org": "北京邮电大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Engineering, Beijing Key Laboratory of Work Safety Intelligent Monitoring and Key Laboratory of Universal Wireless Communications Ministry of Education, Beijing University of Posts and Telecommunications, Beijing, China",
+    "volume": "19",
+    "issue": "7",
+    "pages": "1226-1230",
+    "doi": "10.1109/lawp.2020.2995936",
+    "url": "https://doi.org/10.1109/lawp.2020.2995936",
+    "contribution_en": "Proposes a wideband circularly polarized high-order Bessel beam reflectarray of 30×30 multiple-ring-cascade elements generating an l=+1 beam from 5 to 8 GHz with less near-field divergence than a vortex beam of the same OAM order",
+    "highlight_en": "Wideband CP high-order Bessel reflectarray"
+  },
+  "CYHIJEB2": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "对比基于柱面驻波（Bessel）与柱面内向行波（Hankel）两种口径分布的毫米波宽带贝塞尔发射器，从理论与色散角度说明内向行波型更适合超短脉冲/宽带激励",
+    "highlight": "Bessel/Hankel口径毫米波宽带发射器对比",
+    "date": "2017-08",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering and Mathematics, University of Siena, 53100 Siena, Italy",
+    "volume": "25",
+    "issue": "16",
+    "pages": "19548",
+    "doi": "10.1364/oe.25.019548",
+    "url": "https://doi.org/10.1364/oe.25.019548",
+    "contribution_en": "Compares broadband millimeter-wave Bessel beam launchers based on cylindrical standing-wave (Bessel) and cylindrical inward-traveling-wave (Hankel) aperture distributions, showing theoretically and through dispersion analysis that inward-traveling-wave launchers are better suited to short pulses",
+    "highlight_en": "Bessel vs. Hankel aperture broadband Bessel launchers"
+  },
+  "P7V2Q3PZ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "通过高阶贝塞尔光束的多色频谱叠加构造微波频段携带轨道角动量的无衍射涡旋脉冲，并在矢量Maxwell框架下讨论其产生与传播特性",
+    "highlight": "微波OAM无衍射涡旋脉冲",
+    "date": "2017-03",
+    "venue": "Applied Physics Letters",
+    "venue_short": "Appl. Phys. Lett.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Università degli Studi di Roma Sapienza 1 Dipartimento di Ingegneria dell'Informazione, Elettronica e Telecomunicazioni, , via Eudossiana 18, 00184 Roma, Italy",
+    "volume": "110",
+    "issue": "11",
+    "pages": "114102",
+    "doi": "10.1063/1.4978601",
+    "url": "https://doi.org/10.1063/1.4978601",
+    "contribution_en": "Constructs nondiffracting twisted pulses carrying orbital angular momentum at microwave frequencies by polychromatic spectral superposition of higher-order Bessel beams, discussing generation and propagation within the vectorial Maxwell framework",
+    "highlight_en": "Nondiffracting microwave pulses carrying OAM"
+  },
+  "SHNIL4ES": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "lens_pss",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging"
+    ],
+    "contribution": "在毫米波段产生贝塞尔光束并用于毫米波成像，利用贝塞尔光束小焦斑、长景深特点提升成像分辨能力",
+    "highlight": "毫米波贝塞尔光束成像",
+    "date": "2013-11",
+    "venue": "Journal of Infrared, Millimeter, and Terahertz Waves",
+    "venue_short": "J. Infrared Millim. Terahertz Waves",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjing, 210096, People’s Republic of China",
+    "volume": "35",
+    "issue": "2",
+    "pages": "208-217",
+    "doi": "10.1007/s10762-013-0037-9",
+    "url": "https://doi.org/10.1007/s10762-013-0037-9",
+    "contribution_en": "Generates Bessel beams at millimeter-wave frequencies and applies them to millimeter-wave imaging, exploiting the small focal spot and long depth of field of Bessel beams to improve resolution",
+    "highlight_en": "Millimeter-wave Bessel-beam imaging"
+  },
+  "RMQLC87K": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "面向行星表面钻探任务，提出用非衍射贝塞尔光束实现高穿透深度的近场集中器，设计、制作并测试微波贝塞尔发射器，在模拟岩石上获得初步实验验证",
+    "highlight": "行星钻探用微波贝塞尔近场集中器",
+    "date": "2016-04",
+    "venue": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+    "venue_short": "EuCAP 2016",
+    "venue_type": "conference",
+    "org": "卡拉布里亚大学",
+    "country": "意大利",
+    "affiliation": "DIMES — University of Calabria, Rende (CS), Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1-4",
+    "doi": "10.1109/eucap.2016.7481444",
+    "url": "https://doi.org/10.1109/eucap.2016.7481444",
+    "contribution_en": "Proposes a non-diffracting Bessel-beam near-field concentrator with high penetration depth for planetary-surface drilling tools, presenting the design, fabrication and test of a microwave Bessel launcher with preliminary experiments on analog rock materials",
+    "highlight_en": "Microwave Bessel launcher for planetary drilling"
+  },
+  "W7K9DLR8": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出馈源一体化的折叠反射阵天线，既将馈源球面波转为锥面波，又通过指定相位分布直接产生零阶贝塞尔光束；完成毫米波发射器的分析、设计、加工与实测",
+    "highlight": "馈源一体化折叠反射阵产生贝塞尔光束",
+    "date": "2018-10",
+    "venue": "Optics Letters",
+    "venue_short": "Opt. Lett.",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, Southeast University, Nanjing 210096, China",
+    "volume": "43",
+    "issue": "21",
+    "pages": "5222-5225",
+    "doi": "10.1364/ol.43.005222",
+    "url": "https://doi.org/10.1364/ol.43.005222",
+    "contribution_en": "Proposes a source-integrated folded reflectarray antenna that converts the feed's spherical wave into a conical wave and directly generates a zero-order Bessel beam through prescribed phase distribution, with a fabricated and measured millimeter-wave prototype",
+    "highlight_en": "Source-integrated folded reflectarray Bessel beams"
+  },
+  "UTI4H3CZ": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "用空间域与谱域两种途径定义辐射近场无线传能的效率，并以30 GHz右侧旋圆极化RLSA贝塞尔发射器为例评估基于RLSA发射器的近场无线链路性能",
+    "highlight": "RLSA贝塞尔发射器近场无线链路",
+    "date": "2019-06",
+    "venue": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+    "venue_short": "PIERS 2019",
+    "venue_type": "conference",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering and Mathematics (DIISM), University of Siena, Via Roma 56, Siena, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "289-294",
+    "doi": "10.1109/piers-spring46901.2019.9017552",
+    "url": "https://doi.org/10.1109/piers-spring46901.2019.9017552",
+    "contribution_en": "Defines near-field wireless power transfer efficiency in both spatial and spectral domains and evaluates microwave radiative near-field links built from RLSA Bessel-beam launchers, using a 30 GHz RHCP zero-order Hankel-distribution launcher as a building block",
+    "highlight_en": "RLSA Bessel launchers for radiative near-field links"
+  },
+  "G4JSZXBZ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "quasi",
+    "methods": [
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "tunable",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "在平行板波导中仅用一维发射器合成二维准贝塞尔波束，通过改变14.5–15 GHz Ku波段馈电频率控制波束方向，替代轴锥、超表面或天线阵列等传统三维合成方式",
+    "highlight": "Ku波段频扫二维准贝塞尔漏波发射器",
+    "date": "2019-06",
+    "venue": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+    "venue_short": "PIERS 2019",
+    "venue_type": "conference",
+    "org": "卡塔赫纳理工大学",
+    "country": "西班牙",
+    "affiliation": "Technical University of Cartagena, Cartagena, Spain",
+    "volume": "",
+    "issue": "",
+    "pages": "295-302",
+    "doi": "10.1109/piers-spring46901.2019.9017662",
+    "url": "https://doi.org/10.1109/piers-spring46901.2019.9017662",
+    "contribution_en": "Synthesizes a 2-D quasi-Bessel beam in a parallel-plate waveguide using a one-dimensional launcher instead of axicons, metasurfaces or antenna arrays, steering the beam by frequency scanning across the 14.5–15 GHz Ku band",
+    "highlight_en": "Frequency-scanning 2-D quasi-Bessel leaky-wave launcher"
+  },
+  "ELAM582K": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出采用频率响应可控相位变换表面（PSS）的宽带大景深伪贝塞尔波束天线，在Ka波段中心频率约29 GHz处实现宽带工作，无衍射距离超过150个波长",
+    "highlight": "Ka波段宽带大景深伪贝塞尔天线",
+    "date": "2016-10",
+    "venue": "2016 46th European Microwave Conference (EuMC)",
+    "venue_short": "EuMC 2016",
+    "venue_type": "conference",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "Fundamental Science on Extreme High Frequency Laboratory, University of Electronic Science and Technology of China, Chengdu, P. R. China",
+    "volume": "",
+    "issue": "",
+    "pages": "321-324",
+    "doi": "10.1109/eumc.2016.7824343",
+    "url": "https://doi.org/10.1109/eumc.2016.7824343",
+    "contribution_en": "Proposes a wideband pseudo-Bessel beam antenna with large non-diffraction range using a phase-shifting surface with controllable frequency response; the antenna works in Ka band around 29 GHz and its non-diffraction range exceeds 150 wavelengths",
+    "highlight_en": "Ka-band wideband large-depth-of-field pseudo-Bessel antenna"
+  },
+  "H4TP8QIW": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "preprint",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出用抛物面天线、环形缝隙及圆缝阵列在约10 GHz产生微波无衍射光束的详细方案，并在实际口径与合理直径约束下评估其性能",
+    "highlight": "微波无衍射光束的抛物面与圆缝阵列方案",
+    "date": "2014-08",
+    "venue": "arXiv:1408.5635 [physics.optics]",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "org": "坎皮纳斯州立大学",
+    "country": "巴西",
+    "affiliation": "DECOM , FEEC , Universidade Estadual de Campinas (UNICAMP) , Campinas , SP , Brazil",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48550/arxiv.1408.5635",
+    "url": "https://doi.org/10.48550/arxiv.1408.5635",
+    "contribution_en": "Proposes parabolic antennas and circular slot/annular-slit arrays to generate non-diffracting microwave beams around 10 GHz, assessing performance with realistic apertures of reasonable diameter",
+    "highlight_en": "Parabolic antennas and circular slot arrays for microwave nondiffracting beams"
+  },
+  "YT87UDS5": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "multi",
+    "beam_type": "quasi",
+    "methods": [
+      "array",
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "imaging",
+      "devices"
+    ],
+    "contribution": "面向安检应用，用全息方法综合所需口径场分布，优化设计RLSA天线，在微波/毫米波段产生传播距离达数百波长的伪贝塞尔光束，用于近场聚焦与探测",
+    "highlight": "安检用RLSA伪贝塞尔近场聚焦天线",
+    "date": "2014-08",
+    "venue": "2014 IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications (APWC)",
+    "venue_short": "IEEE APWC 2014",
+    "venue_type": "conference",
+    "org": "佛罗伦萨大学",
+    "country": "意大利",
+    "affiliation": "Dipartimento di Ingegneria dell'Informazione, Universita degli Studi di Firenze, Firenze, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "742-745",
+    "doi": "10.1109/apwc.2014.6905583",
+    "url": "https://doi.org/10.1109/apwc.2014.6905583",
+    "contribution_en": "For security applications, designs and optimizes a radial line slot array antenna via a holographic aperture synthesis to generate a pseudo-Bessel beam with a propagation distance of several hundred wavelengths in microwave and millimeter bands for near-field focusing",
+    "highlight_en": "RLSA pseudo-Bessel near-field focusing for security"
+  },
+  "TSEUPRAW": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "对比基于柱面驻波与内向行波口径的RLSA贝塞尔发射器的色散特性与带宽表现，说明其可用于毫米波电磁局域脉冲的产生",
+    "highlight": "RLSA贝塞尔发射器宽带色散分析",
+    "date": "2017-03",
+    "venue": "2017 11th European Conference on Antennas and Propagation (EUCAP)",
+    "venue_short": "EuCAP 2017",
+    "venue_type": "conference",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering and Mathematics, University of Siena, Siena, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "3649-3652",
+    "doi": "10.23919/eucap.2017.7928366",
+    "url": "https://doi.org/10.23919/eucap.2017.7928366",
+    "contribution_en": "Compares the dispersion properties of RLSA Bessel-beam launchers enforcing cylindrical standing-wave and inward-traveling-wave aperture distributions, showing their suitability for generating localized electromagnetic pulses at millimeter waves",
+    "highlight_en": "Wideband analysis of RLSA Bessel launchers"
+  },
+  "GVU6G8JI": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "general",
+    "methods": [
+      "metasurface",
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "shaping",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "以傅里叶-贝塞尔基函数离散电场积分方程，逆向综合漏波超表面的阻抗边界条件，实现距表面约一个波长范围内的近场调控，给出贝塞尔辐射器与多路OAM波束的设计实例",
+    "highlight": "漏波超表面综合近场贝塞尔与OAM波束",
+    "date": "2019-09",
+    "venue": "2019 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+    "venue_short": "ICEAA 2019",
+    "venue_type": "conference",
+    "org": "鲁汶大学（法语区）",
+    "country": "比利时",
+    "affiliation": "UCLouvain, Louvain-la-Neuve, Belgium",
+    "volume": "",
+    "issue": "",
+    "pages": "1210-1213",
+    "doi": "10.1109/iceaa.2019.8879142",
+    "url": "https://doi.org/10.1109/iceaa.2019.8879142",
+    "contribution_en": "Discretizes the electric-field integral equation with Fourier–Bessel basis functions to synthesize leaky-wave metasurface impedance boundary conditions, achieving near-field control down to about one wavelength from the surface, with examples of Bessel-beam radiators and multiple OAM beams",
+    "highlight_en": "Leaky-wave metasurfaces for near-field Bessel/OAM shaping"
+  },
+  "DDWQDI2Z": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield"
+    ],
+    "contribution": "提出由两个耦合的平面漏波径向波导贝塞尔发射器组成的无线传能系统，利用微波/毫米波贝塞尔波束实现发射器与接收器之间的近场能量耦合",
+    "highlight": "耦合贝塞尔发射器无线传能系统",
+    "date": "2016-04",
+    "venue": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+    "venue_short": "EuCAP 2016",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "1-2",
+    "doi": "10.1109/eucap.2016.7481664",
+    "url": "https://doi.org/10.1109/eucap.2016.7481664",
+    "contribution_en": "Proposes a wireless power transfer system composed of two coupled planar leaky-wave Bessel-beam launchers, using microwave/millimeter-wave Bessel beams for near-field energy coupling between transmitter and receiver",
+    "highlight_en": "Wireless power transfer with coupled Bessel launchers"
+  },
+  "WAUMBTAP": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "array",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "用基片集成波导（SIW）馈电的高集成度折叠反射阵，在毫米波段产生携带轨道角动量的贝塞尔波束，缓解折叠反射阵与有源电路集成困难的问题",
+    "highlight": "SIW馈电折叠反射阵生成OAM贝塞尔波束",
+    "date": "2018-09",
+    "venue": "2018 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+    "venue_short": "ICEAA 2018",
+    "venue_type": "conference",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjing, Chin",
+    "volume": "",
+    "issue": "",
+    "pages": "483-484",
+    "doi": "10.1109/iceaa.2018.8520521",
+    "url": "https://doi.org/10.1109/iceaa.2018.8520521",
+    "contribution_en": "Proposes a highly integrated folded reflectarray fed by a substrate integrated waveguide to generate an OAM-carrying Bessel beam at millimeter waves, addressing the integration of folded reflectarrays with active circuits",
+    "highlight_en": "SIW-fed folded reflectarray for OAM Bessel beams"
+  },
+  "ECH8XV2A": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "polar",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "研究内向行波电流分布口径的圆极化贝塞尔聚焦能力，证明其横向电场呈零阶贝塞尔分布，并设计由径向平行板波导加载螺旋排布缝隙对的圆极化发射器",
+    "highlight": "圆极化贝塞尔发射器设计",
+    "date": "2016-04",
+    "venue": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+    "venue_short": "EuCAP 2016",
+    "venue_type": "conference",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Dept. of Information Engineering and Mathematics, University of Siena, Siena, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1-4",
+    "doi": "10.1109/eucap.2016.7481904",
+    "url": "https://doi.org/10.1109/eucap.2016.7481904",
+    "contribution_en": "Investigates a circularly polarized Bessel launcher based on an inward traveling-wave current distribution whose transverse field follows a zeroth-order Bessel profile, designed as a radial parallel-plate waveguide loaded with slot pairs arranged on a spiral",
+    "highlight_en": "Circularly polarized Bessel beam launcher design"
+  },
+  "N9QK3MES": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "利用接地介质板上环形金属条栅支持的后向快空间谐波产生无衍射贝塞尔光束，结合色散分析研究其漏波口径聚焦能力，结构简单、低成本且可推广到任意阶",
+    "highlight": "环形漏波天线产生贝塞尔光束",
+    "date": "2017-03",
+    "venue": "2017 11th European Conference on Antennas and Propagation (EUCAP)",
+    "venue_short": "EuCAP 2017",
+    "venue_type": "conference",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Rome, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "3863-3864",
+    "doi": "10.23919/eucap.2017.7928567",
+    "url": "https://doi.org/10.23919/eucap.2017.7928567",
+    "contribution_en": "Demonstrates nondiffracting Bessel-beam generation via a fast backward spatial harmonic supported by an annular metal-strip grating on a grounded dielectric slab, analyzing its leaky-wave aperture focusing with a simple low-cost structure extensible to arbitrary order",
+    "highlight_en": "Annular leaky-wave antenna for Bessel beams"
+  },
+  "SPDRNVJJ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "leakywave",
+      "array",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "通过环形金属条栅接地介质板激发后向快空间谐波（高阶柱面漏波），并由环形排布的初级源阵列相位控制方位阶数，产生任意阶、携带非零轨道角动量的近场聚焦高阶贝塞尔光束",
+    "highlight": "高阶柱面漏波产生高阶贝塞尔聚焦光束",
+    "date": "2020-03",
+    "venue": "2020 14th European Conference on Antennas and Propagation (EuCAP)",
+    "venue_short": "EuCAP 2020",
+    "venue_type": "conference",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Sapienza University of Rome, Via Eudossiana 18, Rome, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1-2",
+    "doi": "10.23919/eucap48036.2020.9135724",
+    "url": "https://doi.org/10.23919/eucap48036.2020.9135724",
+    "contribution_en": "Generates higher-order non-diffracting Bessel beams by exciting a fast backward cylindrical leaky wave on an annular metal-strip grating, with a circular array of elementary sources controlling the azimuthal order to produce focused OAM-carrying beams of arbitrary order",
+    "highlight_en": "Higher-order cylindrical leaky waves for focused Bessel beams"
+  },
+  "WFD66VLH": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "optimization",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "wpt"
+    ],
+    "contribution": "面向微波近场链路应用，优化设计RLSA贝塞尔发射器，提升近场聚焦与无线能量/数据传输性能",
+    "highlight": "面向近场链路的RLSA贝塞尔发射器优化",
+    "date": "2019-09",
+    "venue": "2019 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+    "venue_short": "ICEAA 2019",
+    "venue_type": "conference",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "University of Siena, Siena, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1329",
+    "doi": "10.1109/iceaa.2019.8879354",
+    "url": "https://doi.org/10.1109/iceaa.2019.8879354",
+    "contribution_en": "Optimizes an RLSA Bessel-beam launcher for microwave near-field links, improving near-field focusing and wireless link performance",
+    "highlight_en": "RLSA Bessel launcher optimization for near-field links"
+  },
+  "VZRKADTP": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出通过激发接地介质板上的高阶漏波模在毫米波段产生零阶贝塞尔光束的发射器方案，用于近场赋形、成像与近场通信等应用",
+    "highlight": "高阶漏模毫米波贝塞尔发射器",
+    "date": "2014-07",
+    "venue": "2014 USNC-URSI Radio Science Meeting (Joint with AP-S Symposium)",
+    "venue_short": "USNC-URSI 2014",
+    "venue_type": "conference",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "[Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Rome, Italy]",
+    "volume": "",
+    "issue": "",
+    "pages": "75",
+    "doi": "10.1109/usnc-ursi.2014.6955457",
+    "url": "https://doi.org/10.1109/usnc-ursi.2014.6955457",
+    "contribution_en": "Proposes a millimeter-wave Bessel-beam launcher based on exciting higher-order leaky-wave modes of a grounded dielectric slab, targeted at near-field shaping, imaging and near-field communications",
+    "highlight_en": "Higher-order leaky-mode mmWave Bessel launcher"
+  },
+  "5STBBK7Q": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "设计并实验验证基于接地介质板高阶TM漏模的毫米波贝塞尔发射器，其纵向电场分量在空气中呈零阶贝塞尔分布",
+    "highlight": "毫米波漏波贝塞尔发射器实验验证",
+    "date": "2016-06",
+    "venue": "2016 IEEE International Symposium on Antennas and Propagation (APSURSI)",
+    "venue_short": "IEEE AP-S 2016",
+    "venue_type": "conference",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Sapienza University of Rome, Rome, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "875-876",
+    "doi": "10.1109/aps.2016.7696146",
+    "url": "https://doi.org/10.1109/aps.2016.7696146",
+    "contribution_en": "Designs and experimentally validates a millimeter-wave Bessel-beam launcher that excites a higher-order TM leaky mode in a grounded dielectric slab, producing a zeroth-order Bessel distribution in the longitudinal electric-field component",
+    "highlight_en": "Experimental leaky-wave Bessel launcher at millimeter waves"
+  },
+  "STV9AJ4V": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "tunable",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "提出可重构漏波贝塞尔天线：径向波导电容片分为四个区域，以PIN二极管切换各区域波数，并用遗传算法优化，实现近场贝塞尔波束的多方向偏转",
+    "highlight": "PIN二极管可重构贝塞尔天线实现近场波束偏转",
+    "date": "2020-02",
+    "venue": "Microwave and Optical Technology Letters",
+    "venue_short": "Microw. Opt. Technol. Lett.",
+    "venue_type": "journal",
+    "org": "四川大学",
+    "country": "中国",
+    "affiliation": "Key Laboratory of Wireless Power Transmission Ministry of Education, College of Electronics and Information Engineering, Sichuan University, Chengdu, PR China",
+    "volume": "62",
+    "issue": "5",
+    "pages": "2104-2110",
+    "doi": "10.1002/mop.32288",
+    "url": "https://doi.org/10.1002/mop.32288",
+    "contribution_en": "Proposes a reconfigurable leaky-wave Bessel antenna: a radial-waveguide capacitive sheet is split into four regions switched by PIN diodes to generate wavenumbers with different azimuths, with genetic-algorithm optimization achieving near-field beam deflection in different regions",
+    "highlight_en": "Reconfigurable Bessel antenna for near-field deflection"
+  },
+  "VTHE44ED": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "array",
+      "theory"
+    ],
+    "features": [
+      "polar",
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "devices"
+    ],
+    "contribution": "利用加载内向Hankel口径分布的RLSA设计横向圆极化贝塞尔发射器，用于近场探测、成像与聚焦等近场应用",
+    "highlight": "横向圆极化RLSA贝塞尔发射器",
+    "date": "2015-07",
+    "venue": "2015 USNC-URSI Radio Science Meeting (Joint with AP-S Symposium)",
+    "venue_short": "USNC-URSI 2015",
+    "venue_type": "conference",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Dept. of Information Engineering and Mathematics, University of Siena, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "170",
+    "doi": "10.1109/usnc-ursi.2015.7303454",
+    "url": "https://doi.org/10.1109/usnc-ursi.2015.7303454",
+    "contribution_en": "Designs a transversely circularly polarized Bessel-beam launcher using an RLSA with an inward Hankel aperture distribution for near-field probing, imaging and focusing applications",
+    "highlight_en": "Transversely CP RLSA Bessel launcher for near-field applications"
+  },
+  "I4ARBUTD": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "leakywave",
+      "array",
+      "theory"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "对比基于柱面驻波与内向行波口径分布、并由RLSA实现的高阶贝塞尔发射器的辐射场特性，同时分析辐射单元从有限半径圆周开始排布的实际情形",
+    "highlight": "高阶贝塞尔发射器的驻波/行波对比",
+    "date": "2018-07",
+    "venue": "2018 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2018",
+    "venue_type": "conference",
+    "org": "佛罗伦萨大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, University of Florence, Florence, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "2541-2542",
+    "doi": "10.1109/apusncursinrsm.2018.8608817",
+    "url": "https://doi.org/10.1109/apusncursinrsm.2018.8608817",
+    "contribution_en": "Compares the fields radiated by higher-order Bessel-beam launchers built from cylindrical standing-wave and inward-traveling-wave aperture distributions on RLSA antennas, analyzing the realistic case where slot elements start from a circumference of non-infinitesimal radius",
+    "highlight_en": "Comparison of higher-order Bessel beam launchers"
+  },
+  "WUEVQVKQ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "设计并加工工作于26–32 GHz的宽带贝塞尔透镜天线，具有稳定的准无衍射区和良好的宽带特性，用于近场准无衍射波束产生",
+    "highlight": "Ka波段宽带贝塞尔透镜天线（26–32 GHz）",
+    "date": "2019-12",
+    "venue": "2019 IEEE Asia-Pacific Microwave Conference (APMC)",
+    "venue_short": "APMC 2019",
+    "venue_type": "conference",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "EHF Key Lab of Fundamental Science, School of Electronic Science and Engineering, University of Electronic Science and Technology of China, UESTC, Chengdu, China",
+    "volume": "",
+    "issue": "",
+    "pages": "1223-1225",
+    "doi": "10.1109/apmc46564.2019.9038411",
+    "url": "https://doi.org/10.1109/apmc46564.2019.9038411",
+    "contribution_en": "Designs and fabricates a broadband Bessel lens antenna operating at 26–32 GHz with a stable quasi-nondiffraction region and considerable bandwidth for near-field quasi-nondiffraction beam generation",
+    "highlight_en": "Ka-band broadband Bessel lens antenna"
+  },
+  "KIA89RU6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "multi",
+    "beam_type": "general",
+    "methods": [
+      "leakywave",
+      "array",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "nearfield"
+    ],
+    "contribution": "综述用径向线缝隙阵列（RLSA）和漏波平面器件在微波/毫米波产生有限衍射贝塞尔光束与局域脉冲的两类互补技术，比较驻波与内向行波口径、以及RLSA与漏波结构的设计方法",
+    "highlight": "RLSA与漏波器件产生贝塞尔光束及局域脉冲综述",
+    "date": "2020-03",
+    "venue": "2020 14th European Conference on Antennas and Propagation (EuCAP)",
+    "venue_short": "EuCAP 2020",
+    "venue_type": "conference",
+    "org": "卡塔尼亚大学",
+    "country": "意大利",
+    "affiliation": "Department of Electrical, Electronics and Computer Engineering (DIEEI), University of Catania, Viale Andrea Doria 6, Catania, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1-4",
+    "doi": "10.23919/eucap48036.2020.9135269",
+    "url": "https://doi.org/10.23919/eucap48036.2020.9135269",
+    "contribution_en": "Reviews two complementary techniques to generate limited-diffractive Bessel beams and localized pulses at microwaves/millimeter waves using radial line slot arrays and leaky-wave planar devices, comparing standing-wave and inward-traveling-wave apertures as well as RLSA and leaky-wave designs",
+    "highlight_en": "Overview of RLSA and leaky-wave Bessel-beam and pulse generators"
+  },
+  "AYGSIQYF": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "lens_pss",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging"
+    ],
+    "contribution": "在W波段用角锥喇叭、凸透镜和轴锥产生零阶贝塞尔光束，其光斑小于高斯光束，并开展毫米波成像实验，获得约1–2 mm的成像分辨率",
+    "highlight": "W波段贝塞尔光束成像（1–2 mm分辨率）",
+    "date": "2013-06",
+    "venue": "2013 IEEE MTT-S International Microwave Symposium Digest (MTT)",
+    "venue_short": "IEEE MTT-S IMS 2013",
+    "venue_type": "conference",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast Universitv, Naniing, P. R. China",
+    "volume": "",
+    "issue": "",
+    "pages": "1-4",
+    "doi": "10.1109/mwsym.2013.6697553",
+    "url": "https://doi.org/10.1109/mwsym.2013.6697553",
+    "contribution_en": "Generates a zeroth-order Bessel beam at W band using a diagonal horn, convex lens and axicon; the beam spot is smaller than that of a Gaussian beam and millimeter-wave imaging experiments achieve about 1–2 mm resolution",
+    "highlight_en": "W-band Bessel-beam imaging with 1–2 mm resolution"
+  },
+  "4TICNXYR": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "基于准共形变换光学设计非均匀各向同性介质区域，把电小单极子辐射折转为近轴贝塞尔光束，轴锥角在宽频带内基本不变，可在脉冲激励下辐射X波",
+    "highlight": "变换光学超材料贝塞尔发射器",
+    "date": "2017-08",
+    "venue": "2017 11th International Congress on Engineered Materials Platforms for Novel Wave Phenomena (Metamaterials)",
+    "venue_short": "Metamaterials 2017",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "55-57",
+    "doi": "10.1109/metamaterials.2017.8107836",
+    "url": "https://doi.org/10.1109/metamaterials.2017.8107836",
+    "contribution_en": "Uses quasi-conformal transformation optics to engineer an inhomogeneous isotropic dielectric that bends radiation from an electrically small monopole into a paraxial Bessel beam with a fairly constant axicon angle over a broad band, enabling localized X-wave emission under pulse excitation",
+    "highlight_en": "Transformation-optics metamaterial Bessel launcher"
+  },
+  "9VDW9Z7E": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "nondiffracting",
+    "methods": [
+      "array",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "wpt"
+    ],
+    "contribution": "在35 GHz设计基于环焦反射阵的低剖面大景深无衍射波束天线，通过口径相位综合实现大景深无衍射波束，可用于近场无线传能等场景",
+    "highlight": "35 GHz低剖面环焦反射阵大景深无衍射波束",
+    "date": "2020-12",
+    "venue": "2020 IEEE Asia-Pacific Microwave Conference (APMC)",
+    "venue_short": "APMC 2020",
+    "venue_type": "conference",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Sicence and Engineering, University of Electronic Sicence and Technology of China, Chengdu, China",
+    "volume": "",
+    "issue": "",
+    "pages": "1075-1077",
+    "doi": "10.1109/apmc47863.2020.9331701",
+    "url": "https://doi.org/10.1109/apmc47863.2020.9331701",
+    "contribution_en": "Synthesizes a low-profile ring-focus reflectarray antenna operating at 35 GHz to generate a large-depth-of-field nondiffracting beam via aperture phase synthesis, targeting near-field wireless power transfer and related uses",
+    "highlight_en": "35 GHz low-profile reflectarray for large-DOF nondiffracting beams"
+  },
+  "5ZX5IQ8I": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "metasurface",
+      "array",
+      "optimization"
+    ],
+    "features": [
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出高度集成的编码超表面反射阵，研究1比特相位误差的影响并优化离散相位分布，实现准无衍射波束产生与高速波束扫描",
+    "highlight": "编码超表面反射阵生成并扫描准无衍射波束",
+    "date": "2020-08",
+    "venue": "2020 13th UK-Europe-China Workshop on Millimetre-Waves and Terahertz Technologies (UCMMT)",
+    "venue_short": "UCMMT 2020",
+    "venue_type": "conference",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "University of Electronic Science and Technology of China, Sichuan, China",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/ucmmt49983.2020.9295976",
+    "url": "https://doi.org/10.1109/ucmmt49983.2020.9295976",
+    "contribution_en": "Proposes a highly integrated coding-metasurface reflectarray that generates and steers quasi-nondiffractive beams; studies 1-bit phase-error effects and optimizes the discrete phase distribution, achieving fast beam steering",
+    "highlight_en": "Coding-metasurface reflectarray for steerable quasi-nondiffractive beams"
+  },
+  "3CV29TDV": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出可产生传播贝塞尔光束的漏波径向波导，采用矢量场方法（区别于标量近似）给出设计关系，结构可用于微波或毫米波段产生任意零阶传播贝塞尔光束",
+    "highlight": "漏波径向波导产生传播贝塞尔光束",
+    "date": "2012-07",
+    "venue": "Proceedings of the 2012 IEEE International Symposium on Antennas and Propagation",
+    "venue_short": "IEEE AP-S 2012",
+    "venue_type": "conference",
+    "org": "雷恩第一大学",
+    "country": "法国",
+    "affiliation": "Institut dElectronique et de Télécommunications de Rennes, UMR CNRS 6164, Université de Rennes, Rennes, France",
+    "volume": "",
+    "issue": "",
+    "pages": "1-2",
+    "doi": "10.1109/aps.2012.6349207",
+    "url": "https://doi.org/10.1109/aps.2012.6349207",
+    "contribution_en": "Proposes a leaky radial waveguide that supports an azimuthally invariant leaky-wave mode whose normal electric field is a truncated zeroth-order Bessel function, providing design relations from a vector-field approach for microwave or millimeter-wave Bessel beams",
+    "highlight_en": "Leaky radial waveguide for propagating Bessel beams"
+  },
+  "NFI43IQ6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "设计介质相位变换透镜，通过在介质基板上加工不同直径空气孔单元提供所需相移，将毫米波高斯波束转换为贝塞尔波束",
+    "highlight": "毫米波介质相位变换透镜产生贝塞尔光束",
+    "date": "2015-06",
+    "venue": "2015 IEEE 4th Asia-Pacific Conference on Antennas and Propagation (APCAP)",
+    "venue_short": "APCAP 2015",
+    "venue_type": "conference",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjing, P. R. China",
+    "volume": "",
+    "issue": "",
+    "pages": "623-624",
+    "doi": "10.1109/apcap.2015.7374514",
+    "url": "https://doi.org/10.1109/apcap.2015.7374514",
+    "contribution_en": "Designs a dielectric phase-shifting lens whose unit cells are air holes of varying diameter drilled in a dielectric substrate, converting an incident millimeter-wave Gaussian beam into a Bessel beam",
+    "highlight_en": "Millimeter-wave phase-shifting lens for Bessel beams"
+  },
+  "2JQ6T46P": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "optimization"
+    ],
+    "features": [
+      "shaping",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出毫米波段反射阵实现高斯波束与贝塞尔波束等波束形式之间的转换，通过设计各单元反射相移完成波束变换",
+    "highlight": "毫米波反射阵实现高斯-贝塞尔波束变换",
+    "date": "2015-12",
+    "venue": "2015 Asia-Pacific Microwave Conference (APMC)",
+    "venue_short": "APMC 2015",
+    "venue_type": "conference",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjinz, P. R. China",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/apmc.2015.7413513",
+    "url": "https://doi.org/10.1109/apmc.2015.7413513",
+    "contribution_en": "Proposes a millimeter-wave reflectarray that transforms beams such as Gaussian and Bessel beams by tailoring the reflection phase shift of each element",
+    "highlight_en": "Millimeter-wave reflectarray for Gaussian–Bessel beam transformation"
+  },
+  "LUI6AND7": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "leakywave"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "对两个相互耦合、可把场紧束缚于自由空间的漏波径向波导贝塞尔发射器进行本征模展开与模式匹配分析，结果与有限元全波仿真吻合",
+    "highlight": "耦合贝塞尔发射器的本征模-模式匹配分析",
+    "date": "2015-07",
+    "venue": "2015 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2015",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "1708-1709",
+    "doi": "10.1109/aps.2015.7305243",
+    "url": "https://doi.org/10.1109/aps.2015.7305243",
+    "contribution_en": "Analyzes two coupled leaky radial waveguides that tightly confine fields in free space by eigenmode expansion and mode matching, with results in close agreement with finite-element full-wave simulations",
+    "highlight_en": "Eigenmode expansion and mode matching of Bessel launchers"
+  },
+  "2GLGMIDK": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "quasi",
+    "methods": [
+      "array",
+      "optimization",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "steering"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "推导一般六边形天线阵列的闭式阵因子，并分别采用线性与非线性综合方法生成伪贝塞尔波束方向图，用于电子扫描场景",
+    "highlight": "六边形天线阵列伪贝塞尔方向图综合",
+    "date": "2014-12",
+    "venue": "2014 Annual IEEE India Conference (INDICON)",
+    "venue_short": "INDICON 2014",
+    "venue_type": "conference",
+    "org": "罗尔克拉国立理工学院",
+    "country": "印度",
+    "affiliation": "Dept. of Electrical Engineering, National Institute of Technology, Rourkela",
+    "volume": "",
+    "issue": "",
+    "pages": "1-6",
+    "doi": "10.1109/indicon.2014.7030666",
+    "url": "https://doi.org/10.1109/indicon.2014.7030666",
+    "contribution_en": "Derives a closed-form array factor for an electronically scanned general hexagonal antenna array and applies linear and nonlinear synthesis methods to generate pseudo-Bessel patterns",
+    "highlight_en": "Pseudo-Bessel pattern synthesis with a hexagonal antenna array"
+  },
+  "ACGHI5ER": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "leakywave"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory",
+      "devices"
+    ],
+    "contribution": "在完全矢量框架下分析经漏波结构产生的贝塞尔-高斯波束的聚焦与衍射特性，克服近轴标量理论无法推广到微波频段的局限，为微波/毫米波Bessel-Gauss发射器提供设计依据",
+    "highlight": "漏波贝塞尔-高斯波束的矢量聚焦与衍射分析",
+    "date": "2020-06",
+    "venue": "Physical Review Applied",
+    "venue_short": "Phys. Rev. Applied",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Via Eudossiana 18, Rome 00184, Italy",
+    "volume": "13",
+    "issue": "6",
+    "pages": "064040",
+    "doi": "10.1103/physrevapplied.13.064040",
+    "url": "https://doi.org/10.1103/physrevapplied.13.064040",
+    "contribution_en": "Analyzes the focusing and diffraction properties of Bessel–Gauss beams radiated by leaky-wave structures in a fully vectorial framework, overcoming the paraxial scalar theory that cannot be extended to microwaves and providing design guidelines for Bessel–Gauss launchers",
+    "highlight_en": "Vectorial analysis of Bessel–Gauss beams through leaky waves"
+  },
+  "KA7K5IAH": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出在工作于Ka波段的全介质平面透镜产生贝塞尔光束，在菲涅耳（Fresnel）区内形成无衍射区；给出毫米波/微波口径天线的设计方法并完成加工与实测",
+    "highlight": "Ka波段全介质平面透镜贝塞尔发生器",
+    "date": "2020",
+    "venue": "IEEE Access",
+    "venue_short": "IEEE Access",
+    "venue_type": "journal",
+    "org": "奥维耶多大学",
+    "country": "西班牙",
+    "affiliation": "Department of Electrical Engineering, Group of Signal Theory and Communications, University of Oviedo, Gijón, Spain",
+    "volume": "8",
+    "issue": "",
+    "pages": "216185-216196",
+    "doi": "10.1109/access.2020.3040898",
+    "url": "https://doi.org/10.1109/access.2020.3040898",
+    "contribution_en": "Proposes an all-dielectric planar lens working in Ka band to generate a Bessel beam with a non-diffraction range within the Fresnel region of the antenna; presents the synthesis method for millimeter/microwave aperture antennas and validates it with a fabricated prototype",
+    "highlight_en": "All-dielectric planar lens Bessel generator at Ka band"
+  },
+  "2NJSJA6J": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment",
+      "optimization"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出由渐变扩展的同轴电缆（部分填充介质）构成的宽带贝塞尔波束发射器，15–50 GHz内反射低、辐射效率高，并可辐射短局域脉冲",
+    "highlight": "15–50 GHz宽带贝塞尔波束发射器",
+    "date": "2016-06",
+    "venue": "2016 IEEE International Symposium on Antennas and Propagation (APSURSI)",
+    "venue_short": "IEEE AP-S 2016",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, Michigan, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "873-874",
+    "doi": "10.1109/aps.2016.7696145",
+    "url": "https://doi.org/10.1109/aps.2016.7696145",
+    "contribution_en": "Presents a broadband Bessel-beam launcher formed by flaring a coaxial cable partially filled with dielectric, exhibiting low reflection and high radiation efficiency from 15 to 50 GHz and capable of radiating short localized pulses",
+    "highlight_en": "Broadband 15–50 GHz Bessel beam radiator"
+  },
+  "NY22J9C2": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "imaging"
+    ],
+    "contribution": "设计由非周期同心波纹金属板组成的近场板，环绕同轴馈电口径，将倏逝近场转换为倏逝贝塞尔光束，并与同束宽Airy焦斑近场板进行性能对比",
+    "highlight": "近场板产生倏逝贝塞尔光束",
+    "date": "2012-07",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Radiation Laboratory, Department of Electrical Engineering and Computer Science, and the Center for Photonic and Multiscale Materials (C-PHOM), University of Michigan, Ann Arbor, MI, USA",
+    "volume": "60",
+    "issue": "7",
+    "pages": "3155-3164",
+    "doi": "10.1109/tap.2012.2196947",
+    "url": "https://doi.org/10.1109/tap.2012.2196947",
+    "contribution_en": "Designs a near-field plate made of nonperiodic concentric metallic corrugations around a coaxially fed aperture to generate an evanescent Bessel beam, validated by full-wave simulation and contrasted with a near-field plate producing an Airy focal pattern of the same beamwidth",
+    "highlight_en": "Evanescent Bessel beams from near-field plates"
+  },
+  "MUNATFNM": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "polar",
+      "lowcost",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "提出单层反射超表面在10 GHz产生高阶（二阶）贝塞尔OAM涡旋波束，具有尺寸小、效率高、极化不敏感和入射角稳定等优点，并完成加工与实测",
+    "highlight": "单层反射超表面产生10 GHz二阶贝塞尔OAM涡旋",
+    "date": "2020",
+    "venue": "IEEE Access",
+    "venue_short": "IEEE Access",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "Key Laboratory of High Speed Circuit Design and EMC, Ministry of Education, School of Electronic Engineering, Xidian University, Xi’an, China",
+    "volume": "8",
+    "issue": "",
+    "pages": "126504-126510",
+    "doi": "10.1109/access.2020.3007494",
+    "url": "https://doi.org/10.1109/access.2020.3007494",
+    "contribution_en": "Proposes a single-layer reflective metasurface generating a second-order Bessel OAM vortex beam at 10 GHz with small size, high efficiency, polarization insensitivity and stable incidence angles, verified by simulation and measurement",
+    "highlight_en": "Single-layer reflective metasurface for second-order Bessel OAM"
+  },
+  "6PHFU68Y": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "设计宽带透射超表面在微波频段产生携带轨道角动量的贝塞尔波束，以缓解传统OAM波束的衍射发散问题，提升OAM通信与雷达的传输距离",
+    "highlight": "宽带透射超表面产生OAM贝塞尔波束",
+    "date": "2019-08",
+    "venue": "International Journal of RF and Microwave Computer-Aided Engineering",
+    "venue_short": "Int. J. RF Microw. Comput.-Aided Eng.",
+    "venue_type": "journal",
+    "org": "南京航空航天大学",
+    "country": "中国",
+    "affiliation": "College of Electronic Information Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+    "volume": "29",
+    "issue": "11",
+    "pages": "e21941",
+    "doi": "10.1002/mmce.21941",
+    "url": "https://doi.org/10.1002/mmce.21941",
+    "contribution_en": "Designs a wideband transmission metasurface that generates a microwave Bessel beam carrying orbital angular momentum, mitigating the diffraction divergence of conventional OAM waves for OAM communications and radar",
+    "highlight_en": "Wideband transmission metasurface for OAM Bessel beams"
+  },
+  "WMEYE54K": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "nearfield",
+      "channel"
+    ],
+    "contribution": "研究发射与接收均为漏波径向波导、相距D的传播贝塞尔波束系统功率链路预算，用导纳矩阵全波仿真求耦合谐振，并与圆波导连接封闭系统对比",
+    "highlight": "传播贝塞尔波束的功率链路预算",
+    "date": "2013-07",
+    "venue": "2013 IEEE Antennas and Propagation Society International Symposium (APSURSI)",
+    "venue_short": "IEEE AP-S 2013",
+    "venue_type": "conference",
+    "org": "雷恩第一大学",
+    "country": "法国",
+    "affiliation": "Institut d'Electronique et de Télécommunications de Rennes, Rennes Cedex, France",
+    "volume": "",
+    "issue": "",
+    "pages": "960-961",
+    "doi": "10.1109/aps.2013.6711139",
+    "url": "https://doi.org/10.1109/aps.2013.6711139",
+    "contribution_en": "Studies the power link budget of a system transmitting and receiving propagating Bessel beams via leaky radial waveguides separated by a distance D, using admittance-matrix full-wave simulations to derive coupled resonances and comparing with a closed circular-waveguide system",
+    "highlight_en": "Power link budget for propagating Bessel beams"
+  },
+  "35RBG3IA": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "lens_pss",
+      "experiment",
+      "optimization"
+    ],
+    "features": [
+      "lowcost",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出由半波长方形单元组成的3D打印介质透镜，通过不同厚度单元提供所需插入相移，在毫米波段产生贝塞尔光束，成本低、易加工",
+    "highlight": "3D打印介质透镜产生毫米波贝塞尔光束",
+    "date": "2019-11",
+    "venue": "International Journal of RF and Microwave Computer-Aided Engineering",
+    "venue_short": "Int. J. RF Microw. Comput.-Aided Eng.",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, Southeast University, Nanjing, P. R. China",
+    "volume": "30",
+    "issue": "4",
+    "pages": "e22029",
+    "doi": "10.1002/mmce.22029",
+    "url": "https://doi.org/10.1002/mmce.22029",
+    "contribution_en": "Proposes a 3D-printed dielectric lens composed of square half-wavelength unit cells of different thicknesses that provide the required transmission phase shift to generate a millimeter-wave Bessel beam, offering low cost and easy fabrication",
+    "highlight_en": "3D-printed lens for millimeter-wave Bessel beams"
+  },
+  "46QIRG5D": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "optimization"
+    ],
+    "features": [
+      "polar",
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "提出工作于5.8 GHz与10 GHz的双频反射超表面，基于双极化独立调控单元同时产生近场聚焦波束与零阶贝塞尔波束，用于通信与无线传能一体化",
+    "highlight": "双频超表面同时产生近场聚焦与零阶贝塞尔波束",
+    "date": "2019-05",
+    "venue": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+    "venue_short": "ICMMT 2019",
+    "venue_type": "conference",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "Key Laboratory of High Speed Circuit Design, EMC, Ministry of Education, School of Electronic Engineering, Collaborative Innovation Center of Information Sensing and Understanding, Xidian University,Xi'an,China,710071",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/icmmt45702.2019.8992259",
+    "url": "https://doi.org/10.1109/icmmt45702.2019.8992259",
+    "contribution_en": "Presents a dual-band reflective metasurface operating at 5.8 GHz and 10 GHz that, using dual-polarization independent unit cells, simultaneously produces a near-field focused beam and a zeroth-order Bessel beam for joint communication and wireless power transfer",
+    "highlight_en": "Dual-band metasurface for near-field focusing and zero-order Bessel beams"
+  },
+  "3UJW8V65": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "tunable",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出用可重构超表面生成并调控贝塞尔光束，在微波频段通过数值仿真与实验测量验证其概念",
+    "highlight": "可重构超表面生成并调控贝塞尔光束",
+    "date": "2020-07",
+    "venue": "2020 IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2020",
+    "venue_type": "conference",
+    "org": "巴黎-萨克雷大学",
+    "country": "法国",
+    "affiliation": "Universite Paris-Saclay, CNRS, Centre de Nanosciences et de Nanotechnologies, Palaiseau, France",
+    "volume": "",
+    "issue": "",
+    "pages": "959-960",
+    "doi": "10.1109/ieeeconf35879.2020.9330378",
+    "url": "https://doi.org/10.1109/ieeeconf35879.2020.9330378",
+    "contribution_en": "Proposes a reconfigurable metasurface to generate and control Bessel beams, validated by numerical simulation and experimental measurement at microwave frequencies",
+    "highlight_en": "Reconfigurable metasurface for Bessel beam generation and control"
+  },
+  "T3NNDDGS": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging",
+      "nearfield"
+    ],
+    "contribution": "解析与全波/实验研究电大尺寸均匀激励环形缝隙的电磁近场，证明其能在轴向反应近区产生贝塞尔光束，且束宽和形状几乎保持不变，可用于高分辨成像与探测",
+    "highlight": "电大环形缝隙在反应近区产生贝塞尔光束",
+    "date": "2013-07",
+    "venue": "2013 IEEE Antennas and Propagation Society International Symposium (APSURSI)",
+    "venue_short": "IEEE AP-S 2013",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "1246-1247",
+    "doi": "10.1109/aps.2013.6711283",
+    "url": "https://doi.org/10.1109/aps.2013.6711283",
+    "contribution_en": "Analytically, numerically and experimentally investigates the near field of an electrically large uniformly excited annular slot, showing that it produces a Bessel beam in the reactive near zone with nearly constant beamwidth and shape for high-resolution imaging and probing",
+    "highlight_en": "Electrically large annular slot generating Bessel beams"
+  },
+  "EBRIAI98": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "提出毫米波超表面发生器，产生倾斜传播的5阶贝塞尔光束并携带轨道角动量，实现高阶贝塞尔波束的定向辐射",
+    "highlight": "毫米波超表面产生倾斜5阶OAM贝塞尔光束",
+    "date": "2019-07",
+    "venue": "2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2019",
+    "venue_type": "conference",
+    "org": "上海科技大学",
+    "country": "中国",
+    "affiliation": "School of Information Science and Technology, ShanghaiTech University, Shanghai, China",
+    "volume": "",
+    "issue": "",
+    "pages": "437-438",
+    "doi": "10.1109/apusncursinrsm.2019.8889035",
+    "url": "https://doi.org/10.1109/apusncursinrsm.2019.8889035",
+    "contribution_en": "Proposes a millimeter-wave metasurface generator for a tilted fifth-order Bessel beam carrying orbital angular momentum, enabling directional radiation of high-order Bessel beams",
+    "highlight_en": "Tilted fifth-order OAM Bessel beam from a mmWave metasurface"
+  },
+  "3RM6WTGQ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出采用非均匀介质区的宽带贝塞尔波束辐射器，出射角在宽频带内保持恒定，从而在脉冲激励下辐射高度局域的X波；给出设计流程与仿真结果",
+    "highlight": "宽带超材料贝塞尔波束辐射器与X波发射",
+    "date": "2017-07",
+    "venue": "2017 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2017",
+    "venue_type": "conference",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, Michigan, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "1735-1736",
+    "doi": "10.1109/apusncursinrsm.2017.8072910",
+    "url": "https://doi.org/10.1109/apusncursinrsm.2017.8072910",
+    "contribution_en": "Presents a broadband Bessel-beam radiator using an inhomogeneous dielectric region whose emerging beam angle stays constant over a wide bandwidth, allowing emission of highly localized X waves; outlines the design procedure and simulation results",
+    "highlight_en": "Broadband metamaterial Bessel radiator for X-wave emission"
+  },
+  "54Q33AR6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "imaging",
+      "devices"
+    ],
+    "contribution": "研制90–110 GHz宽带准贝塞尔波束成像系统并实验演示，利用无衍射波束实现亚太赫兹/毫米波段成像应用",
+    "highlight": "90–110 GHz宽带准贝塞尔波束成像",
+    "date": "2019-05",
+    "venue": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+    "venue_short": "ICMMT 2019",
+    "venue_type": "conference",
+    "org": "上海科技大学",
+    "country": "中国",
+    "affiliation": "School of Information Science and Technology, ShanghaiTech University, Shanghai, China",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/icmmt45702.2019.8992116",
+    "url": "https://doi.org/10.1109/icmmt45702.2019.8992116",
+    "contribution_en": "Develops and experimentally demonstrates a broadband quasi-Bessel beam imaging system operating from 90 to 110 GHz in the sub-THz/mmWave regime",
+    "highlight_en": "90–110 GHz broadband quasi-Bessel imaging"
+  },
+  "R52BIBZH": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出工作于5.8 GHz的高效反射超表面，其单元具有优良的幅相特性，可实现非衍射贝塞尔光束产生与高效异常反射",
+    "highlight": "5.8 GHz高效反射超表面产生贝塞尔光束",
+    "date": "2020-11",
+    "venue": "2020 IEEE 3rd International Conference on Electronic Information and Communication Technology (ICEICT)",
+    "venue_short": "ICEICT 2020",
+    "venue_type": "conference",
+    "org": "北京邮电大学",
+    "country": "中国",
+    "affiliation": "Beijing Laboratory of Advanced Information Networks & Beijing Key Laboratory of Network System Architecture and Convergence, Beijing University of Posts and Telecommunications, Beijing, China",
+    "volume": "",
+    "issue": "",
+    "pages": "629-631",
+    "doi": "10.1109/iceict51264.2020.9334264",
+    "url": "https://doi.org/10.1109/iceict51264.2020.9334264",
+    "contribution_en": "Proposes a high-efficiency reflective metasurface at 5.8 GHz whose unit cells offer excellent amplitude and phase characteristics for generating non-diffraction Bessel beams and achieving anomalous reflection",
+    "highlight_en": "High-efficiency reflective metasurface at 5.8 GHz"
+  },
+  "BCJFR74E": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "leakywave"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "imaging"
+    ],
+    "contribution": "研究双层墙体分层介质中局域贝塞尔波束的传输表达式与穿墙功率分布，数值验证其在墙后形成聚焦场，可用于短距离穿墙探测与通信",
+    "highlight": "贝塞尔波束穿墙传输与墙后聚焦",
+    "date": "2019-06",
+    "venue": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+    "venue_short": "PIERS 2019",
+    "venue_type": "conference",
+    "org": "卡拉布里亚大学",
+    "country": "意大利",
+    "affiliation": "Department of Computer Engineering, Modelling, Electronics, and Systems Science (DIMES), University of Calabria, Rende, (CS), Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "718-720",
+    "doi": "10.1109/piers-spring46901.2019.9017502",
+    "url": "https://doi.org/10.1109/piers-spring46901.2019.9017502",
+    "contribution_en": "Derives the transmitted Bessel beam through a two-layer wall model and computes power delivery behind the wall, numerically validating focused fields behind the wall for short-range through-the-wall sensing and communication",
+    "highlight_en": "Through-the-wall Bessel beams"
+  },
+  "TN75G9AW": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "lens_pss",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "comm"
+    ],
+    "contribution": "针对圆形相控天线阵产生的OAM波束发散角过大问题，设计由21×21多层准十字单元组成的平面贝塞尔透镜，压缩中心空洞并提高增益、延长有效传输距离",
+    "highlight": "平面超表面贝塞尔透镜汇聚OAM波束",
+    "date": "2019-05",
+    "venue": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+    "venue_short": "ICMMT 2019",
+    "venue_type": "conference",
+    "org": "华中科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Information and Communication, Science and Technology on Multi-Spectral Information Processing Laboratory, Huazhong University of Science and Technology,Wuhan,China,430074",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/icmmt45702.2019.8992471",
+    "url": "https://doi.org/10.1109/icmmt45702.2019.8992471",
+    "contribution_en": "To reduce the large divergence of OAM beams radiated by circular phased antenna arrays, designs a planar Bessel lens of 21×21 multilayer quasi-cross unit cells that shrinks the central hollow and improves gain and transmission distance",
+    "highlight_en": "Metasurface Bessel lens for converging OAM beams"
+  },
+  "NJBDCTY7": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "steering"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出由平面透镜与非对称梯度折射率透镜组成的平面贝塞尔透镜，把点源辐射的柱面波转换为倾斜的无衍射表面波，并完成加工与实测验证",
+    "highlight": "平面超表面贝塞尔透镜实现无衍射波束偏转",
+    "date": "2020-09",
+    "venue": "2020 IEEE MTT-S International Wireless Symposium (IWS)",
+    "venue_short": "IEEE IWS 2020",
+    "venue_type": "conference",
+    "org": "四川大学",
+    "country": "中国",
+    "affiliation": "School of Electronics and Information Engineering, Sichuan University, Chengdu, China",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/iws49314.2020.9359962",
+    "url": "https://doi.org/10.1109/iws49314.2020.9359962",
+    "contribution_en": "Proposes a planar Bessel lens combining a flat lens and an asymmetric gradient-index lens, both built from metasurface sub-wavelength metallic square rings, converting a point source's surface cylindrical wave into an inclined non-diffraction surface wave with experimental verification",
+    "highlight_en": "Planar metasurface Bessel lens for non-diffracting beam deflection"
+  },
+  "5TIPKTAZ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "lens_pss",
+      "axicon",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用FDTD方法设计W波段三元件光路：介质混合模喇叭产生高斯波束、透镜准直，再由轴锥/相位元件生成贝塞尔光束",
+    "highlight": "W波段贝塞尔光路FDTD设计",
+    "date": "2012-05",
+    "venue": "Proceedings of 2012 5th Global Symposium on Millimeter-Waves",
+    "venue_short": "GSMM 2012",
+    "venue_type": "conference",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, South East University, Nanjing, China",
+    "volume": "",
+    "issue": "",
+    "pages": "405-408",
+    "doi": "10.1109/gsmm.2012.6314085",
+    "url": "https://doi.org/10.1109/gsmm.2012.6314085",
+    "contribution_en": "Designs the W-band optical path of a Bessel-beam generator using FDTD: a dielectric hybrid-mode horn produces a Gaussian beam, a lens collimates it and an axicon/phase element forms the Bessel beam",
+    "highlight_en": "W-band Bessel-beam optical path design by FDTD"
+  },
+  "D6G28FLU": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "microwave",
+    "beam_type": "general",
+    "methods": [
+      "metasurface",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting",
+      "polar"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "基于非整数阶柱面矢量贝塞尔光束的新数学表示，沿垂直于波束轴的圆周分布具有指定锥角谱与方位相位的源，并用级联非均匀波片超表面实现任意整数/非整数阶自由空间贝塞尔光束",
+    "highlight": "任意整数/非整数阶自由空间贝塞尔光束产生方法",
+    "date": "2020-07",
+    "venue": "2020 IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting",
+    "venue_short": "IEEE AP-S 2020",
+    "venue_type": "conference",
+    "org": "蒙特利尔工程学院",
+    "country": "加拿大",
+    "affiliation": "Polytechnique Montréal, Québec, Canada",
+    "volume": "",
+    "issue": "",
+    "pages": "919-920",
+    "doi": "10.1109/ieeeconf35879.2020.9330012",
+    "url": "https://doi.org/10.1109/ieeeconf35879.2020.9330012",
+    "contribution_en": "Based on a novel representation of non-integer cylindrical-vectorial Bessel beams, distributes sources with prescribed conical spectrum and azimuthal phase along a circle to generate free-space Bessel beams of arbitrary integer or non-integer order, realized by cascaded inhomogeneous wave-plate metasurfaces",
+    "highlight_en": "Arbitrary integer/non-integer-order cylindrical Bessel beams"
+  },
+  "XU7EW7UM": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "leakywave",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "用不完全Hankel函数给出内向柱面行波口径辐射场的闭式表达与射线解释，证明有限口径在一定范围内无衍射，并用金属栅加载径向波导进行数值验证，为低剖面微波/太赫兹/光学贝塞尔发射器提供新途径",
+    "highlight": "内向柱面行波口径产生非衍射贝塞尔的理论与设计",
+    "date": "2014-07",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "锡耶纳大学",
+    "country": "意大利",
+    "affiliation": "Dipartimento di Ingegneria, dell'Informazione e Scienze Matematiche, Università di Siena, Via Roma 56, 53100 Siena, Italy",
+    "volume": "22",
+    "issue": "15",
+    "pages": "18354",
+    "doi": "10.1364/oe.22.018354",
+    "url": "https://doi.org/10.1364/oe.22.018354",
+    "contribution_en": "Provides closed-form expressions based on incomplete Hankel functions and ray interpretation for the field radiated by an inward cylindrical traveling-wave aperture, confirms nondiffractive behavior for finite apertures, and numerically validates a radial waveguide loaded with metallic gratings",
+    "highlight_en": "Inward cylindrical traveling-wave aperture for Bessel beams"
+  },
+  "AUUSBFF6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出基于径向漏波天线、通过激发高阶漏波模在毫米波段产生贝塞尔光束的发射器，并进行理论设计与全波验证",
+    "highlight": "毫米波高阶漏模径向漏波贝塞尔发射器",
+    "date": "2014-04",
+    "venue": "The 8th European Conference on Antennas and Propagation (EuCAP 2014)",
+    "venue_short": "EuCAP 2014",
+    "venue_type": "conference",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications (DIET), Sapienza University of Rome, Rome, Italy",
+    "volume": "",
+    "issue": "",
+    "pages": "1439-1441",
+    "doi": "10.1109/eucap.2014.6902051",
+    "url": "https://doi.org/10.1109/eucap.2014.6902051",
+    "contribution_en": "Presents a millimeter-wave Bessel-beam launcher based on a radial leaky-wave antenna that excites higher-order leaky-wave modes, with theoretical design and full-wave validation",
+    "highlight_en": "Millimeter-wave radial leaky-wave Bessel launcher"
   }
 }

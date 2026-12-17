@@ -244,7 +244,8 @@
     "墨西哥": "Mexico",
     "白俄罗斯": "Belarus",
     "法国": "France",
-    "沙特阿拉伯": "Saudi Arabia"
+    "沙特阿拉伯": "Saudi Arabia",
+    "比利时": "Belgium"
   },
   "org": {
     "罗切斯特大学": "University of Rochester",
@@ -307,6 +308,18 @@
     "弗莱堡大学": "University of Freiburg",
     "霍华德·休斯医学研究所珍妮莉亚园区": "Howard Hughes Medical Institute, Janelia Research Campus",
     "弗朗什-孔泰大学": "University of Franche-Comté",
-    "康斯坦茨大学": "University of Konstanz"
+    "康斯坦茨大学": "University of Konstanz",
+    "锡耶纳大学": "University of Siena",
+    "里昂中央理工学院": "École Centrale de Lyon",
+    "北京邮电大学": "Beijing University of Posts and Telecommunications",
+    "卡拉布里亚大学": "University of Calabria",
+    "卡塔赫纳理工大学": "Universidad Politécnica de Cartagena",
+    "鲁汶大学（法语区）": "UCLouvain",
+    "四川大学": "Sichuan University",
+    "罗尔克拉国立理工学院": "National Institute of Technology Rourkela",
+    "奥维耶多大学": "Universidad de Oviedo",
+    "南京航空航天大学": "Nanjing University of Aeronautics and Astronautics",
+    "巴黎-萨克雷大学": "Université Paris-Saclay",
+    "上海科技大学": "ShanghaiTech University"
   }
 }

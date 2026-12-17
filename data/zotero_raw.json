@@ -10,7 +10,7 @@
   "PA7WJQUQ": "Near-Field & THz Applications",
   "PVIK8FAN": "Bessel Beam Generation & Devices"
  },
- "count": 105,
+ "count": 168,
  "items": [
   {
    "key": "K9JL9ZVP",
@@ -792,6 +792,93 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "5TIPKTAZ",
+   "itemType": "conferencePaper",
+   "title": "Optical path design of Bessel beams at W band by FDTD method",
+   "creators": [
+    "Jinglei Zhang",
+    "Hongfu Meng",
+    "Wenbin Dou"
+   ],
+   "date": "2012-05",
+   "publication": "Proceedings of 2012 5th Global Symposium on Millimeter-Waves",
+   "volume": null,
+   "issue": null,
+   "pages": "405-408",
+   "doi": "10.1109/gsmm.2012.6314085",
+   "url": "https://doi.org/10.1109/gsmm.2012.6314085",
+   "abstract": "Bessel beams are diffraction-free beams and have many novel properties. In this paper, we designed the optical path to generate the Bessel beams in millimeter wave band using three elements. A dielectric hybrid-mode horn is designed to generate a Gaussian beam, a lens is used to transform the Gaussian beam, and an axicon is placed behind the transform lens to convert the Gaussian beam into a Bessel beam. The designed optical path is simulated by the finite-difference time-domain method. The transversal intensity distribution of the generated Bessel beam has good agreement with the ideal Bessel beam. It can propagate longer than 50mm and suffers little diffraction.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "8SRLR9AC",
+   "itemType": "journalArticle",
+   "title": "Generation of Propagating Bessel Beams Using Leaky-Wave Modes: Experimental Validation",
+   "creators": [
+    "Mauro Ettorre",
+    "Scott Michael Rudolph",
+    "Anthony Grbic"
+   ],
+   "date": "2012-06",
+   "publication": "IEEE Transactions on Antennas and Propagation",
+   "volume": "60",
+   "issue": "6",
+   "pages": "2645-2653",
+   "doi": "10.1109/tap.2012.2194674",
+   "url": "https://doi.org/10.1109/tap.2012.2194674",
+   "abstract": "We present the experimental generation of Bessel beams using a leaky radial waveguide. The radial waveguide consists of a capacitive sheet over a ground plane. The capacitive sheet is composed of patch elements printed on both sides of a dielectric substrate. The radial waveguide is coaxially fed and supports an azimuthally invariant leaky-wave mode whose normal electric-field component is a truncated, zeroth-order Bessel function. Two prototypes are presented with the same propagation constant and lateral extent, but different attenuation constants. 2D electric field measurements and their respective Fourier transforms validate the operation of the prototypes as Bessel-beam launchers at two frequency bands. Cleaner patterns are achieved by the prototype with lower attenuation constant. The dual-band capability and associated frequency dependent resolution can be useful in near-field planar focusing systems. The proposed structure can be used for generating arbitrary zeroth-order propagating Bessel beams at microwave and millimeter-wave frequencies.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "3CV29TDV",
+   "itemType": "conferencePaper",
+   "title": "A leaky radial waveguide for generating propagating Bessel beams",
+   "creators": [
+    "Mauro Ettorre",
+    "Scott M. Rudolph",
+    "Anthony Grbic"
+   ],
+   "date": "2012-07",
+   "publication": "Proceedings of the 2012 IEEE International Symposium on Antennas and Propagation",
+   "volume": null,
+   "issue": null,
+   "pages": "1-2",
+   "doi": "10.1109/aps.2012.6349207",
+   "url": "https://doi.org/10.1109/aps.2012.6349207",
+   "abstract": "We report a leaky radial waveguide that can generate propagating Bessel beams by supporting an azimuthally invariant leaky-wave mode. The normal electric-field component of the mode is a truncated, zeroth-order Bessel function. Design relations for the radial waveguide are provided based on a vector field approach in contrast to previous scalar-based approaches. Electric field measurements and their respective Fourier transforms validate the operation of the prototype as a Bessel-beam launcher. In particular, the Fourier transform of the measured electric field exhibits a ring in the spectral domain at the operating frequency, as expected for Bessel beams. The proposed structure can be used for generating arbitrary zeroth-order propagating Bessel beams at microwave or millimeter-wave frequencies.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "NY22J9C2",
+   "itemType": "journalArticle",
+   "title": "Generating Evanescent Bessel Beams Using Near-Field Plates",
+   "creators": [
+    "Mohammadreza F. Imani",
+    "Anthony Grbic"
+   ],
+   "date": "2012-07",
+   "publication": "IEEE Transactions on Antennas and Propagation",
+   "volume": "60",
+   "issue": "7",
+   "pages": "3155-3164",
+   "doi": "10.1109/tap.2012.2196947",
+   "url": "https://doi.org/10.1109/tap.2012.2196947",
+   "abstract": "We present a near-field plate that can generate an evanescent Bessel beam. The metallic plate consists of nonperiodic concentric corrugations that surround a coaxially fed aperture. The design procedure for such a device is outlined. The designed plate is simulated using a full-wave electromagnetic solver and is shown to produce an evanescent Bessel beam, thereby verifying its design and operation. The performance of the near-field plate is contrasted against a coaxial probe and a near-field plate designed to produce an Airy focal pattern with the same beamwidth. Such a device, capable of producing evanescent Bessel beams, will find applications in near-field probing/imaging systems, data storage, and biomedical devices.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "CL9U4H2E",
    "itemType": "journalArticle",
    "title": "Generation of Propagating Bessel Beams Using Leaky-Wave Modes",
@@ -859,6 +946,97 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "AYGSIQYF",
+   "itemType": "conferencePaper",
+   "title": "Millimeter wave imaging with Bessel beams",
+   "creators": [
+    "Hongfu Meng",
+    "Jinglei Zhang",
+    "Bo Xiang",
+    "Wenbin Dou",
+    "Yanzhong Yu"
+   ],
+   "date": "2013-06",
+   "publication": "2013 IEEE MTT-S International Microwave Symposium Digest (MTT)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-4",
+   "doi": "10.1109/mwsym.2013.6697553",
+   "url": "https://doi.org/10.1109/mwsym.2013.6697553",
+   "abstract": "In this paper, we generate the zero-order Bessel beam at W band using a diagonal horn, a convex lens, and an axicon. The generated Bessel beam has smaller beam spot size than the Gaussian beam. Some imaging experiments with the generated zero-order Bessel beam are done. The results show that the millimeter wave imaging with the zero-order Bessel beam can get an imaging resolution of about 1mm to 2mm.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "T3NNDDGS",
+   "itemType": "conferencePaper",
+   "title": "Generating Bessel beams using an electrically-large annular slot",
+   "creators": [
+    "Mohammadreza F. Imani",
+    "Anthony Grbic"
+   ],
+   "date": "2013-07",
+   "publication": "2013 IEEE Antennas and Propagation Society International Symposium (APSURSI)",
+   "volume": null,
+   "issue": null,
+   "pages": "1246-1247",
+   "doi": "10.1109/aps.2013.6711283",
+   "url": "https://doi.org/10.1109/aps.2013.6711283",
+   "abstract": "This paper investigates the electromagnetic near field of an electrically large, uniformly excited annular slot. It is shown analytically that such a structure produces a Bessel beam in the reactive near field close to its axis. The theoretical predictions are verified through full-wave simulation and experiment. Furthermore, the beam excited by the plate retains an almost constant beamwidth and shape, thereby verifying the generation of a Bessel beam. Such a structure may find applications in high resolution imaging and probing, and possibly biomedical targeting devices.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "WMEYE54K",
+   "itemType": "conferencePaper",
+   "title": "Power link budget for propagating Bessel beams",
+   "creators": [
+    "Mauro Ettorre",
+    "Massimiliano Casaletti",
+    "Anthony Grbic"
+   ],
+   "date": "2013-07",
+   "publication": "2013 IEEE Antennas and Propagation Society International Symposium (APSURSI)",
+   "volume": null,
+   "issue": null,
+   "pages": "960-961",
+   "doi": "10.1109/aps.2013.6711139",
+   "url": "https://doi.org/10.1109/aps.2013.6711139",
+   "abstract": "The power link budget for a system that transmits and receives propagating Bessel beams is studied. The transmitter and receiver are separated by a distance D and consist of leaky radial waveguides. Full-wave simulations are used to compute the admittance-matrix representation of the system. The resonances of the coupled transmitter and receiver are then derived using classical network theory. For comparison purposes, a second configuration with its transmitter and receiver connected by a circular waveguide is considered. In contrast to the open system, such a configuration is closed and does not radiate. It is found that within the non-diffractive range of the Bessel beam, both closed and open systems exhibit the same resonances within an error of 0.6%. Calculations show that the power efficiency of the open system can exceed 85% within the non-diffractive range. The proposed system may find application in areas such as wireless power transfer, near-field communication and non-destructive evaluation.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "SHNIL4ES",
+   "itemType": "journalArticle",
+   "title": "The Generation of Bessel Beam and Its Application in Millimeter Wave Imaging",
+   "creators": [
+    "Hongfu Meng",
+    "Bo Xiang",
+    "Jinglei Zhang",
+    "Wenbin Dou",
+    "Yanzhong Yu"
+   ],
+   "date": "2013-11-26",
+   "publication": "Journal of Infrared, Millimeter, and Terahertz Waves",
+   "volume": "35",
+   "issue": "2",
+   "pages": "208-217",
+   "doi": "10.1007/s10762-013-0037-9",
+   "url": "https://doi.org/10.1007/s10762-013-0037-9",
+   "abstract": "",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "9LY6ZBKV",
    "itemType": "journalArticle",
    "title": "Wave-optics description of self-healing mechanism in bessel beams",
@@ -875,6 +1053,77 @@
    "url": null,
    "abstract": "",
    "tags": [],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "AUUSBFF6",
+   "itemType": "conferencePaper",
+   "title": "A millimeter-wave bessel beam launcher through the excitation of higher-order leaky modes",
+   "creators": [
+    "Walter Fuscaldo",
+    "Guido Valerio",
+    "Alessandro Galli",
+    "Ronan Sauleau",
+    "Mauro Ettorre"
+   ],
+   "date": "2014-04",
+   "publication": "The 8th European Conference on Antennas and Propagation (EuCAP 2014)",
+   "volume": null,
+   "issue": null,
+   "pages": "1439-1441",
+   "doi": "10.1109/eucap.2014.6902051",
+   "url": "https://doi.org/10.1109/eucap.2014.6902051",
+   "abstract": "We present a Bessel beam launcher based on a radial leaky-wave antenna operating at millimeter waves. With respect to a design method proposed by one of the Authors in a lower frequency range, a new approach is chosen here, as an alternative to a simple scaling of all the geometrical parameters. In order to avoid inacceptable levels of losses and possible fabrication issues due to an extremely thin substrate, our design is based on the suitable excitation of a higher-order leaky mode. Closed-form equations are derived in order to simplify the design, providing reliable values for the physical parameters once the near-field characteristics are assigned. Simulated results are shown to validate the proposed procedure.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "VZRKADTP",
+   "itemType": "conferencePaper",
+   "title": "Bessel beam launchers at millimeter waves using higher-order leaky-wave modes",
+   "creators": [
+    "Walter Fuscaldo",
+    "Guido Valerio",
+    "Alessandro Galli",
+    "Ronan Sauleau",
+    "Mauro Ettorre"
+   ],
+   "date": "2014-07",
+   "publication": "2014 USNC-URSI Radio Science Meeting (Joint with AP-S Symposium)",
+   "volume": null,
+   "issue": null,
+   "pages": "75",
+   "doi": "10.1109/usnc-ursi.2014.6955457",
+   "url": "https://doi.org/10.1109/usnc-ursi.2014.6955457",
+   "abstract": "Near-field shaping is a topic of increasing interest due to a great number of diverse applications, such as medical imaging, diagnostics, power wireless transfer, near-field communications. In this context, focusing electromagnetic energy in certain regions of space is of paramount importance, and it can be achieved through the excitation of Bessel beams: their transverse dependence is of the kind of a nth order Bessel function Jn(·) and is invariant along the propagation direction within the so-called nondiffractive region.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "XU7EW7UM",
+   "itemType": "journalArticle",
+   "title": "Generation of non-diffractive Bessel beams by inward cylindrical traveling wave aperture distributions",
+   "creators": [
+    "M. Albani",
+    "S. C. Pavone",
+    "M. Casaletti",
+    "M. Ettorre"
+   ],
+   "date": "2014-07-22",
+   "publication": "Optics Express",
+   "volume": "22",
+   "issue": "15",
+   "pages": "18354",
+   "doi": "10.1364/oe.22.018354",
+   "url": "https://doi.org/10.1364/oe.22.018354",
+   "abstract": "The focusing capabilities of an inward cylindrical traveling wave aperture distribution and the non-diffractive behaviour of its radiated field are analyzed. The wave dynamics of the infinite aperture radiated field is clearly unveiled by means of closed form expressions, based on incomplete Hankel functions, and their ray interpretation. The non-diffractive behaviour is also confirmed for finite apertures up to a defined limited range. A radial waveguide made by metallic gratings over a ground plane and fed by a coaxial feed is used to validate numerically the analytical results. The proposed system and accurate analysis of non-diffractive Bessel beams launched by inward waves opens new opportunities for planar, low profile beam generators at microwaves, Terahertz and optics.",
+   "tags": [
+    "Bessel beam"
+   ],
    "zotero_collection": "Bessel Beam"
   },
   {
@@ -898,6 +1147,49 @@
    "doi": "10.1109/tap.2014.2324557",
    "url": "https://doi.org/10.1109/tap.2014.2324557",
    "abstract": "The paper discusses the possibility of generating a pseudo-Bessel beam, with a propagation distance of several hundreds of wavelengths in microwave and millimeter frequency band, by using a radial line slot array (RLSA). A specific application for non-contact microwave detection of buried mines has been considered as test case. The design benefits of a holographic approach to assure the required aperture field distribution and makes use of an ad hoc optimization tool to control the antenna slot layout. The predicted and measured antenna behaviors show that high efficiency and polarization purity can be obtained by such a compact and flat antenna, achieving at the same time both manufacturing and setup simplicity.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "YT87UDS5",
+   "itemType": "conferencePaper",
+   "title": "Near field focusing for security applications: design and optimization of RLSA antennas",
+   "creators": [
+    "A. Mazzinghi",
+    "M. Albani",
+    "A. Freni"
+   ],
+   "date": "2014-08",
+   "publication": "2014 IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications (APWC)",
+   "volume": null,
+   "issue": null,
+   "pages": "742-745",
+   "doi": "10.1109/apwc.2014.6905583",
+   "url": "https://doi.org/10.1109/apwc.2014.6905583",
+   "abstract": "The possibility of generating a pseudo-Bessel beam with a propagation distance of several hundreds of wavelengths in microwave and millimeter frequency band by using a Radial Line Slot Array (RLSA) is discussed. The antenna design has been obtained by making use of a holographic approach to assure the required aperture field distribution and by employing an ad hoc optimization tool to control the antenna slot layout. The predicted and measured antenna behaviors show that high efficiency and polarization purity can be obtained by such a compact and flat antenna, achieving at the same time both manufacturing and set-up simplicity.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "H4TP8QIW",
+   "itemType": "preprint",
+   "title": "Parabolic antennas, and circular slot arrays, for the generation of Non-Diffracting Beams of Microwaves",
+   "creators": [
+    "Michel Zamboni‐Rached",
+    "Erasmo Recami"
+   ],
+   "date": "2014-08-24",
+   "publication": "arXiv",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": "10.48550/arxiv.1408.5635",
+   "url": "https://doi.org/10.48550/arxiv.1408.5635",
+   "abstract": "We propose in detail Antennas for generating Non-Diffracting Beams of Microwaves, for instance with frequencies of the order of 10 GHz, obtaining fair results even when having recourse to realistic apertures endowed with reasonable diameters. Our first proposal refers mainly to sets of suitable annular slits, having in mind various possible applications, including remote sensing. Our second proposal --which constitutes one of the main aims of this paper-- refers to the alternative, rather simple, use of a Parabolic Reflector, illuminated by a spherical wave source located on the paraboloid axis but slightly displaced with respect to the Focus of the Paraboloid. Such a parabolic reflector yields \"extended focus\" (non-diffracting) beams. [OCIS codes: 999.9999; 070.7545; 050.1120; 280.0280; 050.1755; 070.0070; 200.0200. Keywords: Non-Diffracting Waves; Microwaves; Remote sensing; Annular Arrays; Bessel beams; Extended focus; Reflecting paraboloids; Parabolic reflectors; Parabolic antennas].",
    "tags": [
     "Bessel beam"
    ],
@@ -943,6 +1235,27 @@
    "doi": "10.1103/physrevapplied.2.044012",
    "url": "https://doi.org/10.1103/physrevapplied.2.044012",
    "abstract": "Metamaterial surfaces (metasurfaces) can generate tailored electromagnetic wavefronts with spatially varying phase and polarization profiles. In this study a common Gaussian beam is transformed into a vector Bessel beam, which is useful for particle trapping, near-field probes, and laser machining. Going forward, the design and fabrication methodology presented here could be used to create efficient metasurfaces even at optical wavelengths, enabling applications such as tractor beams in compact nanoscale devices.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "2GLGMIDK",
+   "itemType": "conferencePaper",
+   "title": "Pseudo-bessel pattern generation employing linear and non linear synthesis of a hexagonal antenna array",
+   "creators": [
+    "K.R. Subhashini",
+    "A.T. Praveen Kumar"
+   ],
+   "date": "2014-12",
+   "publication": "2014 Annual IEEE India Conference (INDICON)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-6",
+   "doi": "10.1109/indicon.2014.7030666",
+   "url": "https://doi.org/10.1109/indicon.2014.7030666",
+   "abstract": "A closed-form expression is produced for the array factor of the electronically scanned, general hexagonal geometry. The underlying arguments depend upon a rotational, symmetry cleavage of the hexagon into six congruent planar geometries. and, for each such planar, the adoption of phase change in the observation space. The geometry is experimented to produce a radiation pattern which represents Bessel like characteristics(Pseudo-Bessel). The pattern synthesis is supported by an echolocation based algorithm is search the optimized current excitations and inter element spacing of the active elements in the antenna array.",
    "tags": [
     "Bessel beam"
    ],
@@ -995,6 +1308,30 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "NFI43IQ6",
+   "itemType": "conferencePaper",
+   "title": "Generation of bessel beam in millimeter wave band by phase-shifting lens",
+   "creators": [
+    "Hongfu Meng",
+    "Long Wang",
+    "Teng Li",
+    "Wenbin Dou",
+    "Yanzhong Yu"
+   ],
+   "date": "2015-06",
+   "publication": "2015 IEEE 4th Asia-Pacific Conference on Antennas and Propagation (APCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "623-624",
+   "doi": "10.1109/apcap.2015.7374514",
+   "url": "https://doi.org/10.1109/apcap.2015.7374514",
+   "abstract": "A dielectric phase-shifting lens, which can convert an incident Gaussian beam in millimeter wave band to be a Bessel beam, is designed. The phase-shifting lens is a dielectric disc filled with different unit cell, which drilled with air holes with different diameters in the dielectric substrate. The transverse intensity pattern of the generated Bessel beam is plotted, which shows that the phase-shifting lens has a good conversion performance. The generated zero-order Bessel beam has a very narrow beam in the center and can propagate a certain distance suffering only a little diffraction.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "Q5PT5KA5",
    "itemType": "journalArticle",
    "title": "Experimental Validation of Bessel Beam Generation Using an Inward Hankel Aperture Distribution",
@@ -1041,6 +1378,49 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "LUI6AND7",
+   "itemType": "conferencePaper",
+   "title": "Eigenmode expansion and mode-matching analysis of Bessel beam launchers",
+   "creators": [
+    "Jason D. Heebl",
+    "Anthony Grbic"
+   ],
+   "date": "2015-07",
+   "publication": "2015 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "1708-1709",
+   "doi": "10.1109/aps.2015.7305243",
+   "url": "https://doi.org/10.1109/aps.2015.7305243",
+   "abstract": "It was recently shown that a leaky radial waveguide can produce a propagating Bessel beam in free space. Two such waveguides can be coupled such that the fields are tightly confined in free space. Analysis of such a coupled system is presented here. Eigenmode expansion is applied to the leaky-waveguides, and mode-matching is performed. Computations show close agreement with simulation results of a commercial Finite Element Method (FEM) solver.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "VTHE44ED",
+   "itemType": "conferencePaper",
+   "title": "Transverse circular polarized bessel beam launchers for near-field applications, by using a RLSA with an inward Hankel aperture distributions",
+   "creators": [
+    "S. C. Pavone",
+    "M. Ettorre",
+    "M. Albani"
+   ],
+   "date": "2015-07",
+   "publication": "2015 USNC-URSI Radio Science Meeting (Joint with AP-S Symposium)",
+   "volume": null,
+   "issue": null,
+   "pages": "170",
+   "doi": "10.1109/usnc-ursi.2015.7303454",
+   "url": "https://doi.org/10.1109/usnc-ursi.2015.7303454",
+   "abstract": "In many antenna applications, such as near-field probing and imaging, focusing or collimating energy in the near-field or Fresnel zone of an antenna is required. Nevertheless, the spreading of the transverse profile of a propagating wave is an all-present phenomenon known as diffraction, which should be limited for performance enhancement. The possibility of limiting diffraction spreading over a limited region has been an interesting area of research since the introduction of the so-called non-diffractive Bessel beams. Bessel beams are solutions to the scalar wave equation carrying infinite power, thus being nonphysical. However, a properly defined truncated radiating aperture is able to realize Bessel-like beams over a well-defined zone in front of the aperture, called “non-diffractive range”. In particular, the Bessel radiation is obtained by the combination of two cylindrical waves traveling in opposite directions over the aperture. Few works have been devoted to the focusing capabilities of the Hankel waves generating Bessel beams. Recently, a full analytic approach has been developed for infinite apertures to get physical insights over the generation of Bessel beams by inward Hankel aperture distributions (M. Albani, S.C. Pavone, M. Casaletti and M. Ettorre, “Generation of non-diffractive Bessel beams by inward cylindrical traveling wave aperture distributions”, Opt. Expr., April 2014). The theory was validated by numerical results for a Bessel beam launcher made by a radial waveguide loaded with annular slots whose normal component of the electric field took on a zero-th order Bessel function.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "6UH4QK4X",
    "itemType": "journalArticle",
    "title": "Generation of Terahertz Surface Plasmon Polaritons Using Nondiffractive Bessel Beams with Orbital Angular Momentum",
@@ -1059,6 +1439,31 @@
    "doi": "10.1103/physrevlett.115.163901",
    "url": "https://doi.org/10.1103/physrevlett.115.163901",
    "abstract": "Bessel vortex beams with topological charges of l=±1 and l=±2 were produced in the terahertz spectral range from a free electron laser Gaussian beam (λ=141 μm) transformed using silicon binary diffractive optical elements. The spatial characteristics of the beams were obtained using a microbolometer array. A radius to path length ratio of 1:100 was achieved for nondiffractive beams with the average power of 30 W. Surface plasmon polaritons (SPPs) on gold-zinc-sulphide-air interfaces were generated due to diffraction of vortex beams on a sample edge. A new effect, a dependence of the efficiency of SPP generation on the direction of the azimuthal component of incident-radiation Poynting vector, was revealed.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "2JQ6T46P",
+   "itemType": "conferencePaper",
+   "title": "Beam transformation using reflectarray at millimeter wave length",
+   "creators": [
+    "Hongfu Meng",
+    "Long Wang",
+    "Bing Li",
+    "Wenbin Dou",
+    "Bo Xiang",
+    "Yanzhong Yu"
+   ],
+   "date": "2015-12",
+   "publication": "2015 Asia-Pacific Microwave Conference (APMC)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/apmc.2015.7413513",
+   "url": "https://doi.org/10.1109/apmc.2015.7413513",
+   "abstract": "In millimeter wave and THz band, the wave always propagates in the form of beams, such as Gaussian beam, Bessel beam. The generation, control, and transform of these beams are very important. This paper proposed a reflectarray to transform these beams at millimeter wave length. By properly design the reflect phase shift at each position on the reflectarray, a quasi-Gaussian beam is transformed into Gaussian beam and a Gaussian beam is transformed into zero-order Bessel beam. The simulated results show that the beam transformation efficiency of the reflectarray is approaching the transparent transformation technology.",
    "tags": [
     "Bessel beam"
    ],
@@ -1116,6 +1521,167 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "DDWQDI2Z",
+   "itemType": "conferencePaper",
+   "title": "Wireless power transfer with Bessel beams",
+   "creators": [
+    "Jason D. Heebl",
+    "Mauro Ettorre",
+    "Anthony Grbic"
+   ],
+   "date": "2016-04",
+   "publication": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-2",
+   "doi": "10.1109/eucap.2016.7481664",
+   "url": "https://doi.org/10.1109/eucap.2016.7481664",
+   "abstract": "The generation of propagating Bessel beams is typically limited to optical frequencies with bulky experimental setups. Recent work has shown that Bessel beams can be generated at microwave and millimeter wave frequencies using a planar, leaky-wave antenna. In this work, a system comprised of two coupled Bessel beam launchers is presented. By employing a mode-matching technique, a complete solution of the system and its supported modes is obtained. Power transfer between the two launchers under a complex-conjugate impedance match is reported. Additionally, even and odd mode-splitting is discussed in terms of power transfer efficiency. An analysis of the coupled system's even and odd modes of operation show that efficient power transfer is possible. The odd mode is shown to yield higher field confinement and power transfer efficiency.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "ECH8XV2A",
+   "itemType": "conferencePaper",
+   "title": "Analysis and design of CP Bessel beam launchers",
+   "creators": [
+    "Santi C. Pavone",
+    "Mauro Ettorre",
+    "Massimiliano Casaletti",
+    "Matteo Albani"
+   ],
+   "date": "2016-04",
+   "publication": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-4",
+   "doi": "10.1109/eucap.2016.7481904",
+   "url": "https://doi.org/10.1109/eucap.2016.7481904",
+   "abstract": "In this paper the focusing capability of a radiating aperture implementing an inward traveling wave current distribution directed along a fixed unit vector is investigated. In particular, it is shown that such a current distribution generates a field profile with its transverse component (with respect to the normal of the radiating aperture) taking the form of a zero-th order Bessel profile. As a practical implementation of the theoretical analysis, a circular-polarized (CP) Bessel beam launcher, made by a radial parallel-plate waveguide loaded with several slot pairs and arranged on a spiral pattern, is designed and optimized. The designed launcher performance agrees with the theoretical model and exhibits an excellent polarization purity.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "RMQLC87K",
+   "itemType": "conferencePaper",
+   "title": "Microwave Bessel beam launcher for high penetration planetary drilling operations",
+   "creators": [
+    "S. Costanzo",
+    "G. Di Massa",
+    "A. Borgia",
+    "A. Raffo",
+    "T. W. Versloot",
+    "L. Summerer"
+   ],
+   "date": "2016-04",
+   "publication": "2016 10th European Conference on Antennas and Propagation (EuCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-4",
+   "doi": "10.1109/eucap.2016.7481444",
+   "url": "https://doi.org/10.1109/eucap.2016.7481444",
+   "abstract": "The adoption of non-diffracting Bessel beams is proposed in this work to realize a near-field concentrator with high penetration depth, to be successfully integrated in drilling tools used for planetary surfaces exploration. The design, realization and test of a microwave Bessel beam launcher is discussed, and preliminary experimental results on analog rock materials are reported, which reveal beneficial effects for drilling operations.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "7R72B88R",
+   "itemType": "journalArticle",
+   "title": "Transverse circular-polarized Bessel beam generation by inward cylindrical aperture distribution",
+   "creators": [
+    "S. C. Pavone",
+    "M. Ettorre",
+    "M. Casaletti",
+    "M. Albani"
+   ],
+   "date": "2016-05-12",
+   "publication": "Optics Express",
+   "volume": "24",
+   "issue": "10",
+   "pages": "11103",
+   "doi": "10.1364/oe.24.011103",
+   "url": "https://doi.org/10.1364/oe.24.011103",
+   "abstract": "In this paper the focusing capability of a radiating aperture implementing an inward cylindrical traveling wave tangential electric field distribution directed along a fixed polarization unit vector is investigated. In particular, it is shown that such an aperture distribution generates a non-diffractive Bessel beam whose transverse component (with respect to the normal of the radiating aperture) of the electric field takes the form of a zero-th order Bessel function. As a practical implementation of the theoretical analysis, a circular-polarized Bessel beam launcher, made by a radial parallel plate waveguide loaded with several slot pairs, arranged on a spiral pattern, is designed and optimized. The proposed launcher performance agrees with the theoretical model and exhibits an excellent polarization purity.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "2NJSJA6J",
+   "itemType": "conferencePaper",
+   "title": "A broadband, bessel beam radiator",
+   "creators": [
+    "Nikolaos Chiotellis",
+    "Anthony Grbic"
+   ],
+   "date": "2016-06",
+   "publication": "2016 IEEE International Symposium on Antennas and Propagation (APSURSI)",
+   "volume": null,
+   "issue": null,
+   "pages": "873-874",
+   "doi": "10.1109/aps.2016.7696145",
+   "url": "https://doi.org/10.1109/aps.2016.7696145",
+   "abstract": "In this paper, a broadband Bessel beam launcher is presented, capable of radiating short, localized pulses into free space. The antenna/launcher is formed by flaring a coaxial cable that is partially filled with a dielectric. The design exhibits a low reflection coefficient and high radiation efficiency from 15 to 50 GHz. The fields in the antenna's radiative near-field remain relatively constant within this bandwidth. As a result, short pulses maintain their field profile while propagating within this region. Such a device could find use in medical or military applications.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "5STBBK7Q",
+   "itemType": "conferencePaper",
+   "title": "Design and experimental validation of leaky-wave bessel-beam launchers at millimeter-wave frequencies",
+   "creators": [
+    "Walter Fuscaldo",
+    "Guido Valerio",
+    "Ronan Sauleau",
+    "Mauro Ettorre",
+    "Anthony Grbic",
+    "Alessandro Galli"
+   ],
+   "date": "2016-06",
+   "publication": "2016 IEEE International Symposium on Antennas and Propagation (APSURSI)",
+   "volume": null,
+   "issue": null,
+   "pages": "875-876",
+   "doi": "10.1109/aps.2016.7696146",
+   "url": "https://doi.org/10.1109/aps.2016.7696146",
+   "abstract": "In this work, we present the design and the experimental validation of a novel Bessel-beam launcher suitable for millimeter-wave applications. A zeroth-order Bessel beam is generated for the vertical component of the electric field. This is achieved by exciting a higher-order TM leaky mode in a grounded dielectric slab loaded with a capacitive impedance sheet. The distinctive feature of the proposed device is the use of a higher-order leaky mode: this allows scaling of the device to higher frequencies than would be possible using previous designs based on the fundamental leaky mode. As a result, thinning of the dielectric layer is avoided and ohmic losses are reduced. Simple design rules are provided for these types of devices. Measurements of a final prototype together with full-wave simulations validate the Bessel-beam generation in the desired mm-wave range.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "WPN2MXYX",
+   "itemType": "journalArticle",
+   "title": "Analysis and Design of Bessel Beam Launchers: Longitudinal Polarization",
+   "creators": [
+    "Santi C. Pavone",
+    "Mauro Ettorre",
+    "Matteo Albani"
+   ],
+   "date": "2016-06",
+   "publication": "IEEE Transactions on Antennas and Propagation",
+   "volume": "64",
+   "issue": "6",
+   "pages": "2311-2318",
+   "doi": "10.1109/tap.2016.2550049",
+   "url": "https://doi.org/10.1109/tap.2016.2550049",
+   "abstract": "The paper presents the analysis and design of Bessel beam launchers using a finite inward cylindrical traveling wave aperture field distribution. The launcher radiates an electric field whose normal or longitudinal component takes the form of a zeroth-order Bessel function. The nondiffractive behavior of the structure in a well-defined area close to the radiating aperture is analyzed by decomposing the radiated field in its geometrical optics (GO) and diffractive (D) contributions. A closed-form expression is provided for the GO contribution whereas an asymptotic approximation is provided for the diffractive part. Such theoretical analysis allows a precise definition of the nondiffractive region for the generated Bessel beam. At the same time, it also highlights and predicts the oscillating behavior of the longitudinal component of the electric field along the z-axis due to the diffraction from the edges of the aperture. The proposed analysis is validated by a prototype at 30 GHz made by a radial waveguide loaded with metallic gratings and centrally fed by a coaxial probe. Measurement results for the longitudinal component of the electric field are in excellent agreement with full-wave results. In addition, the nondiffractive behavior for the radiated beam is reported over a bandwidth larger than 6.5% around 30 GHz. This behavior is peculiar of the nonresonant first kind Hankel aperture field distribution used for the generation of the Bessel beam.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "JK55SS9U",
    "itemType": "journalArticle",
    "title": "Wireless Links in the Radiative Near Field via Bessel Beams",
@@ -1132,6 +1698,27 @@
    "doi": "10.1103/physrevapplied.6.034018",
    "url": "https://doi.org/10.1103/physrevapplied.6.034018",
    "abstract": "Recent efforts in the area of wireless power transmission have focused on the nonradiative near field (nonresonant and resonant inductive power transfer) and the far field. The authors propose wireless power transfer in the radiative near field using Bessel beams, robust electromagnetic fields that are diffractionless and self-healing if interrupted. Analysis of coupled antennae that can generate Bessel beams shows a variety of unique properties, thus laying the foundation for this mode of power transfer.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "ELAM582K",
+   "itemType": "conferencePaper",
+   "title": "Large depth-of-field wideband pseudo-Bessel beam antenna",
+   "creators": [
+    "Yi Cheng Zhong",
+    "Yu Jian Cheng"
+   ],
+   "date": "2016-10",
+   "publication": "2016 46th European Microwave Conference (EuMC)",
+   "volume": null,
+   "issue": null,
+   "pages": "321-324",
+   "doi": "10.1109/eumc.2016.7824343",
+   "url": "https://doi.org/10.1109/eumc.2016.7824343",
+   "abstract": "A wideband pseudo-Bessel beam antenna with a large non-diffraction range is proposed in this paper. A phase shift surface (PSS) with controllable phase shift versus frequency response is employed. Thus, the Bessel beam can be realized over a wideband. Measurement indicates that the relative bandwidth of the Bessel beam antenna is more than 13.7% at Ka-band and the non-diffraction range is more than 150 times of the wavelength at the center frequency of 29 GHz. Good axial symmetry can be achieved because both cellular topology and hexagonal element are used.",
    "tags": [
     "Bessel beam"
    ],
@@ -1224,6 +1811,27 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "XYWNFYA8",
+   "itemType": "journalArticle",
+   "title": "Simultaneous Generation of Pseudo-Bessel Vortex Modes with a RLSA",
+   "creators": [
+    "Agnese Mazzinghi",
+    "Angelo Freni"
+   ],
+   "date": "2017",
+   "publication": "IEEE Antennas and Wireless Propagation Letters",
+   "volume": "16",
+   "issue": null,
+   "pages": null,
+   "doi": "10.1109/lawp.2017.2671838",
+   "url": "https://doi.org/10.1109/lawp.2017.2671838",
+   "abstract": "This letter shows that it is possible to simultaneously generate, in the microwave frequency band, several pseudo-Bessel beams having an azimuthal field variation, characteristic of vortex modes, by making use of a single flat antenna. Specifically, a radial line slot array has been designed to prove the concept. The design benefits of a Butler matrix network to provide the correct phase progression along the azimuthal coordinate, and it makes use of a holographic approach to assure the required aperture field distribution.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "EBX94NTR",
    "itemType": "journalArticle",
    "title": "Adaptive free-space optical communications through turbulence using self-healing Bessel beams",
@@ -1239,6 +1847,80 @@
    "doi": "10.1038/srep43233",
    "url": "https://doi.org/10.1038/srep43233",
    "abstract": "We present a scheme to realize obstruction- and turbulence-tolerant free-space orbital angular momentum (OAM) multiplexing link by using self-healing Bessel beams accompanied by adaptive compensation techniques. Compensation of multiple 16-ary quadrature amplitude modulation (16-QAM) data carrying Bessel beams through emulated atmospheric turbulence and obstructions is demonstrated. The obtained experimental results indicate that the compensation scheme can effectively reduce the inter-channel crosstalk, improve the bit-error rate (BER) performance, and recuperate the nondiffracting property of Bessel beams. The proposed scheme might be used in future high-capacity OAM links which are affected by atmospheric turbulence and obstructions.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "N9QK3MES",
+   "itemType": "conferencePaper",
+   "title": "Bessel beam generation by means of annular leaky-wave antennas",
+   "creators": [
+    "D. Comite",
+    "W. Fuscaldo",
+    "P. Burghignoli",
+    "P. Baccarelli",
+    "S. K. Podilchak",
+    "A. Galli"
+   ],
+   "date": "2017-03",
+   "publication": "2017 11th European Conference on Antennas and Propagation (EUCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "3863-3864",
+   "doi": "10.23919/eucap.2017.7928567",
+   "url": "https://doi.org/10.23919/eucap.2017.7928567",
+   "abstract": "The possibility to generate a nondiffracting Bessel beam by means of a fast backward spatial harmonic supported by an annular metal-strip grating placed on a grounded dielectric slab is demonstrated. The focusing capabilities of the relevant leaky-wave aperture field are investigated in conjunction with the dispersive analysis of the considered structure. Full-wave simulations of a prototype are developed using a commercial code. The proposed design represents an attractive simple and low-cost solution potentially able to generate an arbitrary-order nondiffracting beam.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "TSEUPRAW",
+   "itemType": "conferencePaper",
+   "title": "Wideband analysis of RLSA Bessel beam launchers based on standing and inward traveling wave aperture distributions for electromagnetic pulse generation",
+   "creators": [
+    "Santi C. Pavone",
+    "A. Mazzinghi",
+    "A. Freni",
+    "M. Albani"
+   ],
+   "date": "2017-03",
+   "publication": "2017 11th European Conference on Antennas and Propagation (EUCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "3649-3652",
+   "doi": "10.23919/eucap.2017.7928366",
+   "url": "https://doi.org/10.23919/eucap.2017.7928366",
+   "abstract": "In this paper, the dispersion properties of RLSA Bessel beam launchers, realized by enforcing both cylindrical standing wave and inward traveling wave aperture distributions, are compared. In particular, it is shown that such launchers can be profitably used for the generation of electromagnetic localized pulses at millimeter waves.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "P7V2Q3PZ",
+   "itemType": "journalArticle",
+   "title": "Propagation of nondiffracting pulses carrying orbital angular momentum at microwave frequencies",
+   "creators": [
+    "D. Comite",
+    "W. Fuscaldo",
+    "S. C. Pavone",
+    "G. Valerio",
+    "M. Ettorre",
+    "M. Albani",
+    "A. Galli"
+   ],
+   "date": "2017-03-13",
+   "publication": "Applied Physics Letters",
+   "volume": "110",
+   "issue": "11",
+   "pages": "114102",
+   "doi": "10.1063/1.4978601",
+   "url": "https://doi.org/10.1063/1.4978601",
+   "abstract": "We discuss the generation and propagation of nondiffracting twisted pulses at microwaves, obtained through polychromatic spectral superposition of higher-order Bessel beams. The inherent vectorial structure of Maxwell's equations has been considered to generalize the nondiffracting solution of the scalar wave equation with azimuthal phase variation. Since a wide frequency bandwidth is necessary to synthesize time-limited pulses, the non-negligible wavenumber frequency dispersion, which commonly affects the propagation in the microwave range, has been taken into account. For this purpose, a higher-order Bessel beam is generated by enforcing an inward cylindrical traveling-wave distribution over a finite aperture. We present and discuss the main aspects of the generation of twisted pulses in the microwave range, showing the promising possibility to carry orbital angular momentum through highly focused X-shaped pulses up to the nondiffractive range.",
    "tags": [
     "Bessel beam"
    ],
@@ -1264,6 +1946,71 @@
    "doi": "10.1109/tap.2017.2670503",
    "url": "https://doi.org/10.1109/tap.2017.2670503",
    "abstract": "In this communication, it is shown that a nondiffracting vortex beam (i.e., a higher order Bessel beam with azimuthal phase variation) can be generated in the near field by synthesizing an inward cylindrical traveling-wave distribution over a finite aperture antenna. A radial line slot array (RLSA) is then designed to prove the concept. The collimated vortex beam is excited in the proximity of the RLSA, within a region properly defined by the nondiffracting range of the generated beam. The radial dependence of the longitudinal electric field of the vortex-beam magnitude follows a first-order Bessel function, and its phase presents a linear azimuthal variation. Full-wave results validate the generation of the nondiffractive higher order Bessel beam within the radiative near field of the launcher.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "3RM6WTGQ",
+   "itemType": "conferencePaper",
+   "title": "Metamaterial bessel beam radiator",
+   "creators": [
+    "Nikolaos Chiotellis",
+    "Anthony Grbic"
+   ],
+   "date": "2017-07",
+   "publication": "2017 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "1735-1736",
+   "doi": "10.1109/apusncursinrsm.2017.8072910",
+   "url": "https://doi.org/10.1109/apusncursinrsm.2017.8072910",
+   "abstract": "A radiator is presented which employs an inhomogeneous dielectric region to generate Bessel beams over a broad bandwidth. The angle of the emerging Bessel beam remains constant over this bandwidth, allowing the emission of highly localized pulses called X waves. The design procedure and simulation results are outlined here. The metamaterial implementation and fabrication of the radiator are currently underway.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "4TICNXYR",
+   "itemType": "conferencePaper",
+   "title": "Metamaterial-based bessel beam launcher",
+   "creators": [
+    "N. Chiotellis",
+    "A. Grbic"
+   ],
+   "date": "2017-08",
+   "publication": "2017 11th International Congress on Engineered Materials Platforms for Novel Wave Phenomena (Metamaterials)",
+   "volume": null,
+   "issue": null,
+   "pages": "55-57",
+   "doi": "10.1109/metamaterials.2017.8107836",
+   "url": "https://doi.org/10.1109/metamaterials.2017.8107836",
+   "abstract": "A coaxially fed device that generates Bessel beams over a broad bandwidth is presented. The concept of quasi-conformal transformation optics is employed to engineer an inhomogeneous, isotropic dielectric region that bends the waves emitted by an electrically small monopole into a paraxial Bessel beam. The axicon angle remains relatively constant over a large frequency range. As a result, non-diffracting, highly localized pulses (X waves) can be emitted under a pulse excitation. The design methodology and the metamaterial implementation of the launcher are discussed. The device is currently being fabricated.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "CYHIJEB2",
+   "itemType": "journalArticle",
+   "title": "Comparison between broadband Bessel beam launchers based on either Bessel or Hankel aperture distribution for millimeter wave short pulse generation",
+   "creators": [
+    "Santi C. Pavone",
+    "Agnese Mazzinghi",
+    "Angelo Freni",
+    "Matteo Albani"
+   ],
+   "date": "2017-08-04",
+   "publication": "Optics Express",
+   "volume": "25",
+   "issue": "16",
+   "pages": "19548",
+   "doi": "10.1364/oe.25.019548",
+   "url": "https://doi.org/10.1364/oe.25.019548",
+   "abstract": "In this paper, a comparison is presented between Bessel beam launchers at millimeter waves based on either a cylindrical standing wave (CSW) or a cylindrical inward traveling wave (CITW) aperture distribution. It is theoretically shown that CITW launchers are better suited for the generation of electromagnetic short pulses because they maintain their performances over a larger bandwidth than those realizing a CSW aperture distribution. Moreover, the wavenumber dispersion of both the launchers is evaluated both theoretically and numerically. To this end, two planar Bessel beam launchers, one enforcing a CSW and the other enforcing a CITW aperture distribution, are designed at millimeter waves with a center operating frequency of f¯=60GHz and analyzed in the bandwidth 50 - 70 GHz by using an in-house developed numerical code to solve Maxwell's equations based on the method of moments. It is shown that a monochromatic Bessel beam can be efficiently generated by both the launchers over a wide fractional bandwidth. Finally, we investigate the generation of limited-diffractive electromagnetic pulses at millimeter waves, up to a certain non-diffractive range. Namely, it is shown that by feeding the launcher with a Gaussian short pulse, a spatially confined electromagnetic pulse can be efficiently generated in front of the launcher.",
    "tags": [
     "Bessel beam"
    ],
@@ -1319,6 +2066,56 @@
     "Large depth-of-field",
     "nondiffraction beam",
     "off-axis focusing"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "AKVT2NVC",
+   "itemType": "journalArticle",
+   "title": "Design of TE-Polarized Bessel Antenna in Microwave Range Using Leaky-Wave Modes",
+   "creators": [
+    "Ping Lu",
+    "Damien Voyer",
+    "Arnaud Breard",
+    "Julien Huillery",
+    "Bruno Allard",
+    "Xuefang Lin-Shi",
+    "Xue-Song Yang"
+   ],
+   "date": "2018-01",
+   "publication": "IEEE Transactions on Antennas and Propagation",
+   "volume": "66",
+   "issue": "1",
+   "pages": "32-41",
+   "doi": "10.1109/tap.2017.2768584",
+   "url": "https://doi.org/10.1109/tap.2017.2768584",
+   "abstract": "In this paper, we present a transverse electric (TE)-polarized Bessel-beam antenna in the microwave range based on a leaky radial waveguide. According to the dispersion equation, an inductive sheet over a ground plane is needed. To achieve the inductive sheet, a grid structure printed on a dielectric substrate is designed. Besides, the radial waveguide is coaxially fed with a quasi-loop shaped structure to excite TE mode. The proposed antenna is investigated by simulation and measurement. In the measurement, a small loop is used to probe near magnetic field, and accurate measured magnetic intensity profiles are presented. The measurements show that TE-polarized Bessel beams can be launched within the nondiffractive range of 145 mm (2.803λ0) at 5.8 GHz.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "2Q77XMNN",
+   "itemType": "journalArticle",
+   "title": "Generating millimeter-wave Bessel beam with orbital angular momentum using reflective-type metasurface inherently integrated with source",
+   "creators": [
+    "Yizhu Shen",
+    "Jiawei Yang",
+    "Hongfu Meng",
+    "Wenbin Dou",
+    "Sanming Hu"
+   ],
+   "date": "2018-04-02",
+   "publication": "Applied Physics Letters",
+   "volume": "112",
+   "issue": "14",
+   "pages": "141901",
+   "doi": "10.1063/1.5023327",
+   "url": "https://doi.org/10.1063/1.5023327",
+   "abstract": "Metasurfaces, orbital angular momenta (OAM), and non-diffractive Bessel beams have been attracting worldwide research. Combining the benefits of these three promising techniques, this paper proposes a metasurface-based reflective-type approach to generate a first-order Bessel beam carrying OAM. To validate this approach, a millimeter-wave metasurface is analyzed, designed, fabricated, and measured. Experimental results agree well with simulation. Moreover, this reflective-type metasurface, generating a Bessel beam with OAM, is inherently integrated with a planar feeding source in the same single-layer printed circuit board. Therefore, the proposed design features low profile, low cost, easy integration with front-end active circuits, and no alignment error between the feeding source and the metasurface.",
+   "tags": [
+    "Bessel beam"
    ],
    "zotero_collection": "Bessel Beam"
   },
@@ -1382,6 +2179,49 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "I4ARBUTD",
+   "itemType": "conferencePaper",
+   "title": "Higher-Order Bessel Beams Launchers Comparison",
+   "creators": [
+    "Agnese Mazzinghi",
+    "Angelo Freni"
+   ],
+   "date": "2018-07",
+   "publication": "2018 IEEE International Symposium on Antennas and Propagation & USNC/URSI National Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "2541-2542",
+   "doi": "10.1109/apusncursinrsm.2018.8608817",
+   "url": "https://doi.org/10.1109/apusncursinrsm.2018.8608817",
+   "abstract": "This paper discuss the characteristics of the field radiated by higher-order Bessel beams launchers when generated through a cylindrical standing wave or a cylindrical inward traveling wave aperture distribution. In both the cases the launchers are obtained by using a properly designed Radial Line Slot Array antenna. The actual case where the radiating elements are arranged on the upper plate of the parallel plate waveguide, starting from a circumference of not infinitesimal radius, is analyzed.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "WAUMBTAP",
+   "itemType": "conferencePaper",
+   "title": "Highly-Integrated Folded Reflectarray for Generation of Bessel Beam Carrying Orbital Angular Momentum",
+   "creators": [
+    "Jiawei Yang",
+    "Yizhu Shen",
+    "Sanming Hu"
+   ],
+   "date": "2018-09",
+   "publication": "2018 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+   "volume": null,
+   "issue": null,
+   "pages": "483-484",
+   "doi": "10.1109/iceaa.2018.8520521",
+   "url": "https://doi.org/10.1109/iceaa.2018.8520521",
+   "abstract": "Folded reflectarray achieves high gain with low profiles and low aperture blockage, but also faces the challenges including integration with active circuits especially at millimeter-waves. To alleviate the integration issue, the substrate integrated waveguide is used as feeding source of folded reflectarray to replace traditional horn antenna. This paper presents an inherently integrated folded reflectarray fed by coaxial cable, achieving high-gain beam and first-order Bessel beam carrying orbital angular momentum (OAM). The simulation results demonstrate that the proposed folded reflectarrays successfully obtain Bessel beam inherently carrying OAM propagating non-diffractively.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "2IT9IPY5",
    "itemType": "conferencePaper",
    "title": "Generation of Bessel Beams at Millimeter-Wave Band Using 3-D Printed Axicon Lenses",
@@ -1408,6 +2248,30 @@
     "Axicon Lens",
     "bessel beams",
     "three-dimensional (3-D) printing"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "W7K9DLR8",
+   "itemType": "journalArticle",
+   "title": "Shaping Bessel beams using source-integrated folded reflectarray",
+   "creators": [
+    "Jiawei Yang",
+    "Yizhu Shen",
+    "Hongfu Meng",
+    "Wenbin Dou",
+    "Sanming Hu"
+   ],
+   "date": "2018-10-18",
+   "publication": "Optics Letters",
+   "volume": "43",
+   "issue": "21",
+   "pages": "5222-5225",
+   "doi": "10.1364/ol.43.005222",
+   "url": "https://doi.org/10.1364/ol.43.005222",
+   "abstract": "This Letter proposes a highly integrated reflection-type approach to generate non-diffracting Bessel beams using a source-integrated folded reflectarray antenna (FRA). The FRA not only transforms spherical waves radiated by the feeding source to conical waves but also directly produces Bessel beams by specifying the phase distribution of reflectarray elements. To validate this approach, a millimeter-wave zero-order Bessel beam generator and a conventional collimated beam structure are analyzed, designed, fabricated, and measured. Good agreement among theoretical analysis, full-wave simulation, and experimental results demonstrate that the proposed FRA successfully generates non-diffracting Bessel beams and, moreover, the reflectarray elements are fully integrated with the feeding source in the same low-cost single-layered printed circuit board.",
+   "tags": [
+    "Bessel beam"
    ],
    "zotero_collection": "Bessel Beam"
   },
@@ -1447,6 +2311,322 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "46QIRG5D",
+   "itemType": "conferencePaper",
+   "title": "A Dual-Band Reflective Metasurface Using Near-Field Focusing and Zero-Order Bessel Beam for Wireless Power Transfer",
+   "creators": [
+    "Pei Zhang",
+    "Long Li",
+    "Yongjie Liu"
+   ],
+   "date": "2019-05",
+   "publication": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/icmmt45702.2019.8992259",
+   "url": "https://doi.org/10.1109/icmmt45702.2019.8992259",
+   "abstract": "This paper presents a dual-band reflective metasurface operating at 5.8 GHz and 10 GHz for simultaneous communication and wireless power transfer (WPT). Based on the dual-polarization independent control structure element, the near-field focusing beam and the zero-order Bessel beam are obtained with different polarization at the two bands. Through full-wave simulation, the WPT performances of the two beam at the two bands are compared. The simulation results show that the area of the focusing aperture of near-field focusing is larger than the Bessel beam, but the side-lobe is smaller than the Bessel beam.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "54Q33AR6",
+   "itemType": "conferencePaper",
+   "title": "Generation of Broadband Quasi-Bessel Beams in Sub-THz Regime and Applications in Imaging",
+   "creators": [
+    "Dajun Zhang",
+    "Beng Chen",
+    "Zhongling Ba",
+    "Juncheng Cao",
+    "Xiong Wang"
+   ],
+   "date": "2019-05",
+   "publication": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/icmmt45702.2019.8992116",
+   "url": "https://doi.org/10.1109/icmmt45702.2019.8992116",
+   "abstract": "Terahertz (THz) imaging has been extensively applied in many applications in recent years. In this paper, broadband sub-THz imaging system based on a non-diffraction Bessel beam operating from 90 to 110 GHz is developed and experimentally demonstrated. The broadband Bessel beam is generated by two lenses using 3D printing technology. A microscopy scanning method based on sample movement is used to carry out the imaging experiment. Results show that the non-diffraction Bessel beam offers better imaging quality than that using plane wave or spherical wave. The proposed mechanism can be applied to improve imaging quality in THz frequency domain.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "TN75G9AW",
+   "itemType": "conferencePaper",
+   "title": "A Method Based on Meta-surface Bessel Lens for Converging OAM Beams",
+   "creators": [
+    "Han Chen",
+    "Liangqi Gui",
+    "Lixing Liu",
+    "Zixiao Zhang",
+    "Dandan Liu",
+    "Ke Chen",
+    "Liang Lang"
+   ],
+   "date": "2019-05",
+   "publication": "2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/icmmt45702.2019.8992471",
+   "url": "https://doi.org/10.1109/icmmt45702.2019.8992471",
+   "abstract": "OAM beams generated by circular phased antenna array have large divergence angles, which restricts the effective transmission distance. To alleviate this drawback, in this paper, a planar Bessel lens composed of 21 ×21 multilayer meta-surface units is proposed. The meta-surface unit consists of four metallic layers of the same “quasi-cross” type copper and three dielectric layers. An ample 360° phase shift can be achieved with a good transmission coefficient through changing the length of the quasi-cross patch. The simulation results show that the proposed Bessel lens not only reduces the central empty area but also improves the gain. The divergence angle of OAM mode l=+1 falls 4° and the gain improves 2.5 dBi while the divergence angle of OAM mode l=+2 drops 8° and the gain increases 0.5 dBi, which increases the feasibility of practical applications using OAM beams.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "BCJFR74E",
+   "itemType": "conferencePaper",
+   "title": "Localized Bessel Beams for Through-the-wall Communications",
+   "creators": [
+    "S. Costanzo",
+    "G. Di Massa"
+   ],
+   "date": "2019-06",
+   "publication": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+   "volume": null,
+   "issue": null,
+   "pages": "718-720",
+   "doi": "10.1109/piers-spring46901.2019.9017502",
+   "url": "https://doi.org/10.1109/piers-spring46901.2019.9017502",
+   "abstract": "Through-the-wall capabilities of Bessel sources in the framework of short-range sensing are investigated in the present contribution. Assuming a two layers stratification to model the wall, the expression of the transmitted Bessel beam is derived and the power delivery computation behind the wall is numerically performed. Preliminary numerical validations are performed on a realistic wall scenario, thus proving the effectiveness of Bessel beams to provide focused patterns useful for short-range target detection behind a wall.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "G4JSZXBZ",
+   "itemType": "conferencePaper",
+   "title": "Two-dimensional Quasi-Bessel Beam Synthesis and Frequency-scanning Leaky-wave Launchers",
+   "creators": [
+    "M. Poveda-Garcia",
+    "J. L. Gomez-Tornero"
+   ],
+   "date": "2019-06",
+   "publication": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+   "volume": null,
+   "issue": null,
+   "pages": "295-302",
+   "doi": "10.1109/piers-spring46901.2019.9017662",
+   "url": "https://doi.org/10.1109/piers-spring46901.2019.9017662",
+   "abstract": "In this paper, a technique to synthesize a 2D frequency-scanned high order Bessel beam in a parallel plates waveguide (PPW) scenario is presented. This technique is based on a one dimensional beam launcher, rather than the more typical axicons or the more recent metasurfaces and antenna arrays for 3D Bessel beam synthesis. With this launcher, it is possible to generate a 2D Bessel beams whose direction can be controlled by changing the frequency of the feeding signal in the Ku band from 14.5 GHz to 15 GHz. It is demonstrated how this can be done by combination of two leaky waves (LW), which can be created by the same 1D structure, scanning at different angles and launched to the PPW region. The beams are generated in a triangular area, with one of its sides being the launcher itself and the other sides are defined by the direction of radiation of each of the forming leaky waves.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "UTI4H3CZ",
+   "itemType": "conferencePaper",
+   "title": "Design of a Wireless Link at Microwaves in the Radiative Near-field by Using RLSA Bessel Beam Launchers",
+   "creators": [
+    "Santi C. Pavone",
+    "Matteo Albani"
+   ],
+   "date": "2019-06",
+   "publication": "2019 Photonics & Electromagnetics Research Symposium - Spring (PIERS-Spring)",
+   "volume": null,
+   "issue": null,
+   "pages": "289-294",
+   "doi": "10.1109/piers-spring46901.2019.9017552",
+   "url": "https://doi.org/10.1109/piers-spring46901.2019.9017552",
+   "abstract": "In this paper, we deal with the proper definition of the near-field wireless power transfer efficiency between two antennas, by adopting both spatial and spectral approaches to evaluate it. Such a figure of merit allows the evaluation of wireless link performances in the radiating near-field by using RLSA launchers. Numerical results to establish the performances of uniform, zero- th order Bessel, and zero- th order first kind Hankel wireless links are presented. In the final part of the paper, an example of RHCP RLSA Bessel beam launcher at f = 30 GHz implementing a zero-th order, first kind Hankel aperture distribution is proposed as building block for a near-field wireless link, showing that its performances can be considered satisfactory in terms of efficiency, provided that a suitable distance between transmitting/receiving antennas is chosen.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "EBRIAI98",
+   "itemType": "conferencePaper",
+   "title": "Generation of Tilted High-Order Bessel Beam in Millimeter Range Using Metasurface",
+   "creators": [
+    "Dajun Zhang",
+    "Xiong Wang"
+   ],
+   "date": "2019-07",
+   "publication": "2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "437-438",
+   "doi": "10.1109/apusncursinrsm.2019.8889035",
+   "url": "https://doi.org/10.1109/apusncursinrsm.2019.8889035",
+   "abstract": "Metasurface is robust in manipulating features of electromagnetic waves by properly designed subwavelength unit cells. Bessel beams and orbital angular momentum (OAM) beams have been investigated extensively for a bunch of applications. High-order Bessel beams that inherently carry OAM may benefit long-distance high-capacity wireless communications. This work presents a metasurface-based generator for a tilted Bessel beam of order 5 operating in millimeter wave region. Unit cells of the metasurface is designed to provide different phase shifts. Phase engineering approach is applied to design the metasurface. The entire metasurface plate is the superposition of four functions and corresponding four sets of phase shifts are combined together to give the final phase distribution of the metasurface. Simulation results apparently prove the reliable generation of the tilted high-order Bessel beam by showing correct amplitude and phase profiles. This work is meaningful for generating novel multifunctional beams utilizing metasurface.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "6PHFU68Y",
+   "itemType": "journalArticle",
+   "title": "A wideband transmission metasurface for generating Bessel beam carrying orbital angular momentum",
+   "creators": [
+    "Xianhang Yang",
+    "Yonggang Zhou",
+    "Guanteng Wang"
+   ],
+   "date": "2019-08-27",
+   "publication": "International Journal of RF and Microwave Computer-Aided Engineering",
+   "volume": "29",
+   "issue": "11",
+   "pages": "e21941",
+   "doi": "10.1002/mmce.21941",
+   "url": "https://doi.org/10.1002/mmce.21941",
+   "abstract": "Orbital angular momentum (OAM) microwave waves have received increasing research interest because of their potential to improve communication capacity and radar resolution. However, the traditional orbital angular momentum wave has the problem of diffraction divergence. The ideal Bessel beam with orbital angular momentum has the property of nondiffraction. Hence, the Bessel beam carrying orbital angular momentum has great research potential. In this work, a wideband transmission metasurface for generating Bessel beam carrying OAM is designed, fabricated, and measured. And it is the first experimental to show that the Bessel beam carrying OAM has higher gain and lower crosstalk than the traditional OAM wave in far field transmission.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "GVU6G8JI",
+   "itemType": "conferencePaper",
+   "title": "Near-field Shaping by Leaky-Wave Metasurfaces: OAM and Bessel Beams Synthesis",
+   "creators": [
+    "M. Bodehou",
+    "C. Craeye",
+    "I. Huynen"
+   ],
+   "date": "2019-09",
+   "publication": "2019 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+   "volume": null,
+   "issue": null,
+   "pages": "1210-1213",
+   "doi": "10.1109/iceaa.2019.8879142",
+   "url": "https://doi.org/10.1109/iceaa.2019.8879142",
+   "abstract": "We present and discuss the synthesis of Leaky-wave (LW) radiating metasurfaces for near-field applications. The metasurface sheet transition Impedance Boundary Condition (IBC) is computed after discretizing the relevant Electric Field Integral Equation (EFIE) with Fourier-Bessel basis functions. We have shown that the near-field of the MTS can be controlled with a very good accuracy, down to a height of about one wavelength from the surface. Several examples have been successfully designed, which cover Bessel beam radiators for focusing applications and multiple OAM beams. The designed MTSs are numerically validated with the Method of Moments (MoM).",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "WFD66VLH",
+   "itemType": "conferencePaper",
+   "title": "Optimization of a RLSA Bessel Beam Launcher for a Microwaves Near-Field Link",
+   "creators": [
+    "Matteo Albani",
+    "Santi C. Pavone"
+   ],
+   "date": "2019-09",
+   "publication": "2019 International Conference on Electromagnetics in Advanced Applications (ICEAA)",
+   "volume": null,
+   "issue": null,
+   "pages": "1329",
+   "doi": "10.1109/iceaa.2019.8879354",
+   "url": "https://doi.org/10.1109/iceaa.2019.8879354",
+   "abstract": "In the last decades, non-diffractive waves have gained increasing interest among researchers in electromagnetics engineering and physics, due to the considerable applications in near-field focusing, high data-rate transfer, medical imaging, ground-penetrating radars (GPR), only to mention the most important ones. The proposed approach can profitably find applications in the design of novel planar devices for efficiently delivering power by using the wireless channel, or for high data-rate transmission from between two or more devices.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "35RBG3IA",
+   "itemType": "journalArticle",
+   "title": "Generation of Bessel beams with 3D‐printed lens",
+   "creators": [
+    "Yu Gan",
+    "Hongfu Meng",
+    "Yang Chen",
+    "Xin Zhang",
+    "Wenbin Dou"
+   ],
+   "date": "2019-11-06",
+   "publication": "International Journal of RF and Microwave Computer-Aided Engineering",
+   "volume": "30",
+   "issue": "4",
+   "pages": "e22029",
+   "doi": "10.1002/mmce.22029",
+   "url": "https://doi.org/10.1002/mmce.22029",
+   "abstract": "In this article, the 3D-printed dielectric lens is proposed to generate Bessel beam in millimeter-wave band. The dielectric lens is made of many square unit cells with the side length of a half wavelength. The unit cells with different thicknesses generate different insertion phase shift to the transmitted millimeter wave. The insertion phase distribution of the lens is calculated by comparing the phase distributions of the incident Gaussian beam and the desired output Bessel beam. Three types of lenses are simulated and fabricated using 3D printing technology with Nylon. The measured magnitude and phase distributions of zero-order Bessel beam agree with the simulated results very well and the measured phase distributions of the first-order Bessel beam carry orbital angular momentum.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "WUEVQVKQ",
+   "itemType": "conferencePaper",
+   "title": "Ka-Band Quasi-Nondiffraction Beam Generation Through a Broadband Bessel Lens Antenna",
+   "creators": [
+    "Yu Lu Fan",
+    "Xian Qi Lin",
+    "Shi Lin Liu"
+   ],
+   "date": "2019-12",
+   "publication": "2019 IEEE Asia-Pacific Microwave Conference (APMC)",
+   "volume": null,
+   "issue": null,
+   "pages": "1223-1225",
+   "doi": "10.1109/apmc46564.2019.9038411",
+   "url": "https://doi.org/10.1109/apmc46564.2019.9038411",
+   "abstract": "A broadband Bessel lens antenna with stable quasi-nondiffraction range and considerable broadband characteristics is designed and fabricated. The theoretical basis and operating principles for the broadband near-field quasi-nondiffraction antenna are introduced. Then, design procedure for the structure of the Bessel lens is discussed in detail. Considering the influence of oblique incidence waves, phase shifts of the lens elements with different incident angles are simulated, and interpolation analysis method is applied for the lens modeling to minimize phase error. The proposed lens antenna can be used as a Bessel beam launcher operating at 26-32 GHz. The lens structure is fabricated using 3D-printing and fed by a dual-mode conical horn. Measured results agree well with the simulation.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "KA7K5IAH",
+   "itemType": "journalArticle",
+   "title": "Bessel Beam Generation Using Dielectric Planar Lenses at Millimeter Frequencies",
+   "creators": [
+    "Álvaro F. Vaquero",
+    "Marcos Rodriguez Pino",
+    "Manuel Arrebola",
+    "Sérgio A. Matos",
+    "Jorge R. Costa",
+    "Carlos A. Fernandes"
+   ],
+   "date": "2020",
+   "publication": "IEEE Access",
+   "volume": "8",
+   "issue": null,
+   "pages": "216185-216196",
+   "doi": "10.1109/access.2020.3040898",
+   "url": "https://doi.org/10.1109/access.2020.3040898",
+   "abstract": "In this work a dielectric planar lens is proposed to generate a Bessel beam. The lens works at Ka-band and produces a non-diffraction range within the Fresnel region of the antenna. The methodology to design the aperture antenna at millimetre or microwave frequencies is presented. It is applied to a dielectric planar lens made up of cells that shapes the radiated near-field by adjusting the unit cell response. An approach based on a second order polynomial is proposed to consider the angular dependence of the phase-shift response of the cell in the designing process. In order to implement the lens physically, two novel cells, based on rectangular and hexagonal prisms, are proposed, and their performance is compared. The cells ensure the index dielectric media variation using airgaps to control the overall density of the material. After fully characterizing the cells, a design is carried out for the two proposed type of cells. The requirement for the Bessel beam is a depth-of-field of 650 mm at 28 GHz. After evaluating the design in a full-wave simulation, both prototypes were manufactured using a 3-D printing technique. Finally, the prototypes were measured in a planar acquisition range to evaluate the performances of the Bessel beam. Both lenses show a good agreement between simulations and measurements, obtaining promising results in the Bessel beam generation by index-graded dielectric lenses at Ka-band.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "MUNATFNM",
+   "itemType": "journalArticle",
+   "title": "Generation of High-Order Bessel Orbital Angular Momentum Vortex Beam Using a Single-Layer Reflective Metasurface",
+   "creators": [
+    "Haixia Liu",
+    "Hao Xue",
+    "Yongjie Liu",
+    "Qiang Feng",
+    "Long Li"
+   ],
+   "date": "2020",
+   "publication": "IEEE Access",
+   "volume": "8",
+   "issue": null,
+   "pages": "126504-126510",
+   "doi": "10.1109/access.2020.3007494",
+   "url": "https://doi.org/10.1109/access.2020.3007494",
+   "abstract": "In this paper, we propose a method to generate a high-order Bessel orbital angular momentum (OAM) vortex beam by using a single-layer reflective metasurface, which integrates the advantages of small size, high efficiency, insensitive polarization and stable incident angles. An offset-fed horn configuration is adopted to overcome the feed-blockage effect, and a subwavelength unit cell with rotational symmetry is designed to cover the reflection phase variation range of 360° in different incident angles. The metasurface is simulated, fabricated and measured at the center frequency of 10 GHz, and the results validate that a second-order Bessel OAM vortex beam can be generated effectively. By comparing the field distributions between the Bessel OAM vortex beam and the conventional OAM vortex beam, we find that the generated Bessel OAM vortex beam is obviously more convergent and has more stable field distributions. The single-layer reflective metasurface is simple and flexible to shape the wavefront to be a Bessel OAM vortex wave, which has the potential to be used in a wide range of applications.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "6BKA26ZQ",
    "itemType": "journalArticle",
    "title": "Generation of second harmonic Bessel beams through hybrid meta-axicons",
@@ -1469,6 +2649,174 @@
    "url": "https://opg.optica.org/abstract.cfm?URI=oe-28-3-3179",
    "abstract": "Bessel beams are of great potential applications in many ﬁelds due to their nondiﬀraction and self-reconstruction. Here we ﬁrstly present a type of nonlinear meta-axicon to generate second harmonic Bessel beams. The nonlinear meta-axicons are based on Au/WS2 hybrid nanostructures. Zero-order and ﬁrst-order Bessel beams of second harmonic are generated under exciting of 810 nm femtosecond laser. In addition, the performances of the nonlinear meta-axicons, such as the second harmonic generation (SHG) eﬃciency, non-diﬀracting distance and full width at half maximum (FWHM) are analyzed theoretically and experimentally. The experimental results are consistent with the predicted, which can enable miniaturized nonlinear optical devices related to generate nonlinear Bessel beams, having potential application in nonlinear optical manipulation, imaging and tractor beams.",
    "tags": [],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "STV9AJ4V",
+   "itemType": "journalArticle",
+   "title": "A reconfigurable Bessel antenna for near‐field beam deflection",
+   "creators": [
+    "Ping Lu",
+    "Fei Cheng",
+    "Yang Yang",
+    "Bing Zhang",
+    "Kama Huang"
+   ],
+   "date": "2020-02-07",
+   "publication": "Microwave and Optical Technology Letters",
+   "volume": "62",
+   "issue": "5",
+   "pages": "2104-2110",
+   "doi": "10.1002/mop.32288",
+   "url": "https://doi.org/10.1002/mop.32288",
+   "abstract": "This letter presents a reconfigurable leaky‐wave antenna for near‐field beam manipulation. The proposed antenna is based on a radial waveguide and a reconfigurable capacitive sheet, which is divided into four regions. To realize the reconfigurability, PIN diodes are electrically soldered to the gap between the adjacent patches in the upper surface except for the isolation zone, where no diodes are printed. By switching the states of PIN diodes in each region by turns, wavenumbers with two different azimuths are generated, thus the near‐field beam deflection can be achieved in different regions. By using the Genetic Algorithm, the PIN diodes are optimally deployed for realizing high antenna efficiency. The simulated (measured) results show that with the implementation of the reconfigurable capacitive sheet results in a near‐field beam scanning property. The beam deflection at a tilted angle of 17.4° (16.2°) can be achieved in different regions.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "KIA89RU6",
+   "itemType": "conferencePaper",
+   "title": "An Overview of the Techniques to Generate Limited-diffractive Bessel Beams and Localized Pulses by using RLSA and Leaky-Wave Antennas",
+   "creators": [
+    "Santi C. Pavone",
+    "Walter Fuscaldo",
+    "Alessandro Galli",
+    "Matteo Albani"
+   ],
+   "date": "2020-03",
+   "publication": "2020 14th European Conference on Antennas and Propagation (EuCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-4",
+   "doi": "10.23919/eucap48036.2020.9135269",
+   "url": "https://doi.org/10.23919/eucap48036.2020.9135269",
+   "abstract": "In this paper, two different but complementary techniques developed to generate limited-diffractive electromagnetic (EM) beams and pulses by using radial line slot arrays (RLSA) and leaky-wave (LW) planar devices at microwaves/millimeter waves are presented. In the first part of the paper, two kinds of RLSA Bessel beam launchers are proposed, obtained by implementing an inward cylindrical traveling-wave aperture distribution in the longitudinal and transverse electric field components. Moreover, in the second part, two different LW launchers are presented, namely based on forward and backward leaky-waves.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "SPDRNVJJ",
+   "itemType": "conferencePaper",
+   "title": "Near-field Focusing through Higher-order Cylindrical Leaky Waves",
+   "creators": [
+    "D. Comite",
+    "W. Fuscaldo",
+    "P. Burghignoli",
+    "P. Baccarelli",
+    "A. Galli"
+   ],
+   "date": "2020-03",
+   "publication": "2020 14th European Conference on Antennas and Propagation (EuCAP)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-2",
+   "doi": "10.23919/eucap48036.2020.9135724",
+   "url": "https://doi.org/10.23919/eucap48036.2020.9135724",
+   "abstract": "The possibility of generating a higher-order non-diffracting Bessel beam by means of a fast backward spatial harmonic is discussed in this work. The focusing features of the radiated near field are achieved by the excitation of a higher-xorder cylindrical leaky wave supported by an annular metal-strip grating placed on a grounded dielectric slab, which is excited by a circular arrangement of elementary sources. By properly phasing the array elements, the azimuth order of the radiated beam is controlled, offering the possibility of generating a focused beam of arbitrary order carrying a nonzero orbital angular momentum. Full-wave simulations of a prototype are developed using a commercial code and the field profiles are compared with the ideal beam supported by an infinite aperture.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "ACGHI5ER",
+   "itemType": "journalArticle",
+   "title": "Bessel-Gauss Beams Through Leaky Waves: Focusing and Diffractive Properties",
+   "creators": [
+    "Walter Fuscaldo",
+    "Alessio Benedetti",
+    "Davide Comite",
+    "Paolo Baccarelli",
+    "Paolo Burghignoli",
+    "Alessandro Galli"
+   ],
+   "date": "2020-06-17",
+   "publication": "Physical Review Applied",
+   "volume": "13",
+   "issue": "6",
+   "pages": "064040",
+   "doi": "10.1103/physrevapplied.13.064040",
+   "url": "https://doi.org/10.1103/physrevapplied.13.064040",
+   "abstract": "Bessel-Gauss beams have mainly been proposed in optics as a solution for reducing the on-axis intensity oscillations typical of Bessel beams. Previous investigations on Bessel-Gauss beams are based on a scalar theory in the paraxial approximation, and thus cannot be extended to the microwave range where a fully vectorial approach is needed. Here, the generation of Bessel-Gauss beams through leaky waves is investigated. First, the nondiffractive and focusing properties of Bessel-Gauss beams generated through leaky waves are extensively examined in the frame of a vectorial approach. Useful design criteria are derived to optimize both the radiation and the focusing efficiency of such beams. On this basis, leaky-wave radiators synthesized to support the generation of a Bessel-Gauss beam over a given frequency band in the microwave range are presented. Full-wave results corroborate the concept.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "GDPYT48T",
+   "itemType": "journalArticle",
+   "title": "Wideband Circularly Polarized High-Order Bessel Beam Reflectarray Design Using Multiple-Ring-Cascade Elements",
+   "creators": [
+    "Li Yu",
+    "Xiuping Li",
+    "Zihang Qi",
+    "Hua Zhu",
+    "Yuhan Huang",
+    "Zaid Akram"
+   ],
+   "date": "2020-07",
+   "publication": "IEEE Antennas and Wireless Propagation Letters",
+   "volume": "19",
+   "issue": "7",
+   "pages": "1226-1230",
+   "doi": "10.1109/lawp.2020.2995936",
+   "url": "https://doi.org/10.1109/lawp.2020.2995936",
+   "abstract": "In this letter, a wideband circularly polarized high-order Bessel beam reflectarray composed of 30×30 elements with different spatial orientations is proposed. The element is formed by a multiple-ring-cascade structure printed on the top surface of FR-4 substrate, an air layer, and a metal ground plane. The multiple-ring-cascade structure supports the multiple resonance property, which contributes in achieving the wideband circularly polarized performance. The reflection phase of 360° is achieved by continuously changing the spatial direction of the element. To validate the effectiveness of the proposed element, a high-order Bessel beam reflectarray with the size of 75 cm × 75 cm is designed, fabricated, and experimentally demonstrated. The measured results confirm that a high-order Bessel beam with l = +1 is successfully generated from 5 to 8 GHz, which has less divergence in near-field transmission as compared to the vortex beam carrying the same orbital angular momentum mode.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "3UJW8V65",
+   "itemType": "conferencePaper",
+   "title": "Generation and Control of Bessel Beam with a Reconfigurable Metasurface",
+   "creators": [
+    "Rui Feng",
+    "Badreddine Ratni",
+    "Jianjia Yi",
+    "Hailin Zhang",
+    "Gerard-Pascal Piau",
+    "Andre de Lustrac",
+    "Shah Nawaz Burokur"
+   ],
+   "date": "2020-07-05",
+   "publication": "2020 IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "959-960",
+   "doi": "10.1109/ieeeconf35879.2020.9330378",
+   "url": "https://doi.org/10.1109/ieeeconf35879.2020.9330378",
+   "abstract": "Bessel beam, known to have an amplitude that follows a Bessel function of the first kind has attracted considerable attention these last decades, especially due to their propriety of being non-diffractive beam over short distances. In this paper, we propose to generate and control Bessel beams by using a reconfigurable metasurface. This structure allows both to reconfigure the operating frequency and to change the spatial position of the generated Bessel beam. Both numerical simulations and experimental measurements are performed at microwave frequencies to validate the concept.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "D6G28FLU",
+   "itemType": "conferencePaper",
+   "title": "Generation of Free-Space Cylindrical Bessel Beams of Arbitrary Integer/Non-Integer Orders",
+   "creators": [
+    "Oscar Cespedes Vicente",
+    "Christophe Caloz"
+   ],
+   "date": "2020-07-05",
+   "publication": "2020 IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting",
+   "volume": null,
+   "issue": null,
+   "pages": "919-920",
+   "doi": "10.1109/ieeeconf35879.2020.9330012",
+   "url": "https://doi.org/10.1109/ieeeconf35879.2020.9330012",
+   "abstract": "We present a method to generate arbitrary free-space Bessel beams and particularly Non-Integer Cylindrical-Vectorial Bessel Beams (NI-CV-BBs). This method follows from a novel and insightful mathematical representation of NI-CV-BBs. It consists in distributing sources with prescribed conical angular spectrum and azimuthal phase distribution along a circle perpendicular to the axis of the desired beam. This construction is numerically demonstrated and we shall present at the conference an experimental realization of it in the form of a pair of cascaded inhomogeneous wave-plate metasurfaces.",
+   "tags": [
+    "Bessel beam"
+   ],
    "zotero_collection": "Bessel Beam"
   },
   {
@@ -1505,6 +2853,50 @@
    "zotero_collection": "Bessel Beam"
   },
   {
+   "key": "5ZX5IQ8I",
+   "itemType": "conferencePaper",
+   "title": "Generating and Steering Quasi-Non-Diffractive Beam by Integrated Coding-Metasurface-Based Reflectarray",
+   "creators": [
+    "Y. C. Zhong",
+    "Y. J. Cheng"
+   ],
+   "date": "2020-08-29",
+   "publication": "2020 13th UK-Europe-China Workshop on Millimetre-Waves and Terahertz Technologies (UCMMT)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/ucmmt49983.2020.9295976",
+   "url": "https://doi.org/10.1109/ucmmt49983.2020.9295976",
+   "abstract": "A highly integrated coding-metasurface-based reflectarray antenna generating and steering the quasi-nondiffractive beam is proposed in this paper. The effect of the phase error introduced by the 1-bit phase correction is studied. An optimization method of the 1-bit discrete phase shift distribution is proposed to reduce the influence of phase shift error on nondiffractive beam. The numerical simulation and measurement results indicate that the 1-bit phase correction reflectarray using the proposed optimization method can effectively generate and steer the quasi-non-diffractive beams. The beam steering speed is up to 40,000 times per second.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "NJBDCTY7",
+   "itemType": "conferencePaper",
+   "title": "A Planar Bessel lens with non-Diffraction Beam Deflection based on Metasurfaces",
+   "creators": [
+    "Qian Liu",
+    "Ping Lu",
+    "Kama Huang",
+    "Daichao Qian"
+   ],
+   "date": "2020-09-20",
+   "publication": "2020 IEEE MTT-S International Wireless Symposium (IWS)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-3",
+   "doi": "10.1109/iws49314.2020.9359962",
+   "url": "https://doi.org/10.1109/iws49314.2020.9359962",
+   "abstract": "A planar Bessel lens has been proposed for non-diffraction beam deflection, which is composed of a planar flat lens and an asymmetric gradient refractive index lens. According to the desired refractive index distribution of the two lens, the metasurfaces, consisting of sub-wavelength metallic square rings with different sizes are optimally arranged. Due to the planar Bessel lens, a surface cylindrical wave radiated from a point source is converted to an inclined non-diffraction surface wave. The planar Bessel lens is fabricated, and the measurement shows good agreement with the full-wave simulation, which verifies the correctness of the design.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
    "key": "YHPDN8U9",
    "itemType": "journalArticle",
    "title": "Bessel Beam: Significance and Applications—A Progressive Review",
@@ -1522,6 +2914,53 @@
    "doi": "10.3390/mi11110997",
    "url": "https://doi.org/10.3390/mi11110997",
    "abstract": "Diffraction is a phenomenon related to the wave nature of light and arises when a propagating wave comes across an obstacle. Consequently, the wave can be transformed in amplitude or phase and diffraction occurs. Those parts of the wavefront avoiding an obstacle form a diffraction pattern after interfering with each other. In this review paper, we have discussed the topic of non-diffractive beams, explicitly Bessel beams. Such beams provide some resistance to diffraction and hence are hypothetically a phenomenal alternate to Gaussian beams in several circumstances. Several outstanding applications are coined to Bessel beams and have been employed in commercial applications. We have discussed several hot applications based on these magnificent beams such as optical trapping, material processing, free-space long-distance self-healing beams, optical coherence tomography, superresolution, sharp focusing, polarization transformation, increased depth of focus, birefringence detection based on astigmatic transformed BB and encryption in optical communication. According to our knowledge, each topic presented in this review is justifiably explained.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "R52BIBZH",
+   "itemType": "conferencePaper",
+   "title": "Highly Efficient Generation of Non-diffraction Bessel Beams with Metasurface",
+   "creators": [
+    "Ting Zeng",
+    "Li Deng",
+    "Shufang Li",
+    "Botao Feng"
+   ],
+   "date": "2020-11-13",
+   "publication": "2020 IEEE 3rd International Conference on Electronic Information and Communication Technology (ICEICT)",
+   "volume": null,
+   "issue": null,
+   "pages": "629-631",
+   "doi": "10.1109/iceict51264.2020.9334264",
+   "url": "https://doi.org/10.1109/iceict51264.2020.9334264",
+   "abstract": "A reflection metasurface that can generate non-diffraction Bessel beams and achieve anomalous reflection with high efficiency at 5.8 GHz is proposed in this paper. The unit it utilizes has excellent amplitude and phase characteristics, greatly facilitating the construction of the proposed metasurface and laying a solid foundation for the improvement of efficiency. According to non-diffraction theory and anomalous reflection law, two metasurfaces are designed for comparison. The simulation results show that the designed metasurfaces successfully realize the non-diffractive beam with a focusing distance of 126 mm (2.44 λ0), and can bend the normally reflected wave to the direction 10° from the +z direction in a vertical plane 45° away from the +x direction. The average efficiency of the metasurface within the focusing range is as high as 84.5%, thus could be used as radio energy transmission, telecommunication multiplexing and accurate detection devices.",
+   "tags": [
+    "Bessel beam"
+   ],
+   "zotero_collection": "Bessel Beam"
+  },
+  {
+   "key": "9VDW9Z7E",
+   "itemType": "conferencePaper",
+   "title": "Generating Large Depth-of-Field Nondiffracting Beam by Low-Profile Reflectarray",
+   "creators": [
+    "Yue Teng Chen",
+    "Xian Qi Lin",
+    "Yong Fan",
+    "Shi Lin Liu",
+    "Lei Cao"
+   ],
+   "date": "2020-12-08",
+   "publication": "2020 IEEE Asia-Pacific Microwave Conference (APMC)",
+   "volume": null,
+   "issue": null,
+   "pages": "1075-1077",
+   "doi": "10.1109/apmc47863.2020.9331701",
+   "url": "https://doi.org/10.1109/apmc47863.2020.9331701",
+   "abstract": "In this paper, one method to synthesize the large depth-of nondiffracting beam is proposed by applying the ring focus reflectarray antenna (RA) which operates at 35 GHz. The synthesis method and operation principle of this RA is specified to design the required phase distribution of the aperture. The phase of the single unit can be adjusted by controlling the patch size of the single element. This system can be utilized in many applications like near-field (NF) Wireless Power Transmission (WPT), NF detection and microwave imagine. The presented antenna owns the merits of low profile, easy to fabricate and low cost.",
    "tags": [
     "Bessel beam"
    ],
