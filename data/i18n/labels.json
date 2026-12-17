@@ -1,0 +1,122 @@
+{
+  "track": {
+    "theory": ["无衍射理论", "Nondiffracting theory"],
+    "generation": ["产生与器件", "Generation & devices"],
+    "applications": ["近场与太赫兹应用", "Near-field & THz applications"]
+  },
+  "relevance": {
+    "core": ["核心", "Core"],
+    "context": ["关联", "Context"]
+  },
+  "doc_type": {
+    "article": ["期刊论文", "Journal article"],
+    "review": ["综述与教程", "Review / tutorial"],
+    "conference": ["会议论文", "Conference paper"],
+    "preprint": ["预印本", "Preprint"]
+  },
+  "band": {
+    "optical": ["光学", "Optical"],
+    "thz": ["太赫兹 / 亚太赫兹", "THz / sub-THz"],
+    "mmwave": ["毫米波", "Millimeter wave"],
+    "microwave": ["微波", "Microwave"],
+    "multi": ["多频段 / 跨频段", "Multi-band"],
+    "general": ["不限频段（理论）", "Band-agnostic (theory)"]
+  },
+  "beam_type": {
+    "bessel0": ["零阶贝塞尔", "Zeroth-order Bessel"],
+    "bessel_high": ["高阶 / 涡旋贝塞尔", "Higher-order / vortex Bessel"],
+    "quasi": ["准贝塞尔 / 准无衍射", "Quasi-Bessel / quasi-nondiffracting"],
+    "frozen": ["冻结波 / 时空无衍射", "Frozen waves / space–time"],
+    "nondiffracting": ["广义无衍射光束", "General nondiffracting beams"],
+    "focused": ["近场聚焦 / 多焦点", "Near-field focusing / multi-focus"],
+    "general": ["通用 / 其他波束", "General / other beams"]
+  },
+  "methods": {
+    "theory": ["解析理论 / 建模", "Analytical theory / modeling"],
+    "optimization": ["波束综合 / 优化", "Beam synthesis / optimization"],
+    "axicon": ["轴锥 / 超轴锥", "Axicon / meta-axicon"],
+    "metasurface": ["超表面 / 超材料", "Metasurface / metamaterial"],
+    "leakywave": ["漏波结构 / 径向波导", "Leaky-wave / radial waveguide"],
+    "array": ["天线阵列", "Antenna array"],
+    "lens_pss": ["透镜 / 相位变换面", "Lens / phase-shifting surface"],
+    "experiment": ["实验 / 测量", "Experiment / measurement"]
+  },
+  "features": {
+    "nondiffracting": ["无衍射 / 大景深", "Nondiffracting / long depth of field"],
+    "selfhealing": ["自愈 / 抗遮挡", "Self-healing / blockage-resilient"],
+    "steering": ["波束扫描 / 偏轴控制", "Beam steering / off-axis control"],
+    "broadband": ["宽带 / 超宽带", "Broadband / ultrabroadband"],
+    "uniform": ["轴向强度均匀", "Uniform axial intensity"],
+    "multibeam": ["多波束 / 多目标", "Multibeam / multi-target"],
+    "polar": ["极化可控 / 双极化", "Polarization control / dual-pol"],
+    "highorder": ["高阶 / 涡旋 / OAM", "Higher-order / vortex / OAM"],
+    "tunable": ["频率 / 波长可调", "Frequency / wavelength tunable"],
+    "shaping": ["纵向赋形 / 冻结波", "Longitudinal shaping / frozen waves"],
+    "lowcost": ["低成本 / 易加工", "Low-cost / easy fabrication"]
+  },
+  "apps": {
+    "comm": ["无线通信", "Wireless communications"],
+    "nearfield": ["近场链路 / 聚焦", "Near-field links / focusing"],
+    "wpt": ["无线传能 (WPT)", "Wireless power transfer"],
+    "isac": ["感知 / 通感一体化", "Sensing / ISAC"],
+    "localization": ["近场定位", "Near-field localization"],
+    "ris": ["可重构智能表面 (RIS)", "Reconfigurable intelligent surfaces"],
+    "imaging": ["成像 / 检测", "Imaging / detection"],
+    "optical": ["光操控 / 非线性光学", "Optical manipulation / nonlinear optics"],
+    "channel": ["信道建模 / 测量", "Channel modeling / measurement"],
+    "devices": ["波束器件", "Beam devices"],
+    "theory": ["基础理论", "Fundamental theory"]
+  },
+  "country": {
+    "中国": "China",
+    "中国香港": "Hong Kong, China",
+    "美国": "United States",
+    "英国": "United Kingdom",
+    "德国": "Germany",
+    "意大利": "Italy",
+    "日本": "Japan",
+    "加拿大": "Canada",
+    "澳大利亚": "Australia",
+    "巴西": "Brazil",
+    "捷克": "Czechia",
+    "芬兰": "Finland",
+    "斯洛文尼亚": "Slovenia",
+    "瑞典": "Sweden",
+    "西班牙": "Spain"
+  },
+  "org": {
+    "罗切斯特大学": "University of Rochester",
+    "中佛罗里达大学": "University of Central Florida",
+    "帕拉茨基大学": "Palacký University Olomouc",
+    "圣安德鲁斯大学": "University of St Andrews",
+    "密歇根大学": "University of Michigan",
+    "蒙特利尔工程学院": "Polytechnique Montréal",
+    "马克斯·普朗克光科学研究所": "Max Planck Institute for the Science of Light",
+    "坎皮纳斯州立大学": "University of Campinas (UNICAMP)",
+    "东南大学": "Southeast University",
+    "电子科技大学": "University of Electronic Science and Technology of China (UESTC)",
+    "华中科技大学": "Huazhong University of Science and Technology (HUST)",
+    "西安电子科技大学": "Xidian University",
+    "香港城市大学": "City University of Hong Kong",
+    "罗马第一大学": "Sapienza University of Rome",
+    "纽约州立大学理工学院": "SUNY Polytechnic Institute",
+    "纽约州立大学布法罗分校": "University at Buffalo, SUNY",
+    "东北大学（波士顿）": "Northeastern University (Boston)",
+    "千叶大学": "Chiba University",
+    "湖北工业大学": "Hubei University of Technology",
+    "中国科学院空天信息创新研究院": "Aerospace Information Research Institute, CAS",
+    "清华大学": "Tsinghua University",
+    "上海交通大学": "Shanghai Jiao Tong University",
+    "电气通信大学": "The University of Electro-Communications",
+    "普林斯顿大学": "Princeton University",
+    "密歇根州立大学": "Michigan State University",
+    "爱立信研究院": "Ericsson Research",
+    "马德里卡洛斯三世大学": "Universidad Carlos III de Madrid",
+    "中兴通讯": "ZTE Corporation",
+    "斯坦福大学": "Stanford University",
+    "阿德莱德大学": "The University of Adelaide",
+    "坦佩雷大学": "Tampere University",
+    "约瑟夫·斯特凡研究所": "Jožef Stefan Institute",
+    "Sverdrup Technology（NASA Lewis 研究中心）": "Sverdrup Technology (NASA Lewis Research Center)"
+  }
+}

@@ -1,0 +1,1444 @@
+{
+  "_readme": "人工标注层：按 Zotero item key 索引。tools/build_data.py 会把本文件与 data/zotero_raw.json 合并为 data/beams.json。新增文献：先在 Zotero 的 Bessel Beam 分类中加入条目并运行 tools/fetch_zotero.py，再在此处补一条标注后运行 build_data.py 与 build_site.py。",
+  "H6FXEPQH": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "nondiffracting",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "首次给出标量波动方程的无衍射光束严格解：横向强度分布在自由空间传播中保持不变，光斑可窄至数个波长而景深趋于无穷，并证明有限孔径近似仍能保持极大景深。",
+    "highlight": "光斑可窄至数个波长；理论景深趋于无穷",
+    "date": "1987-04",
+    "venue": "Journal of the Optical Society of America A",
+    "venue_short": "J. Opt. Soc. Am. A",
+    "venue_type": "journal",
+    "org": "罗切斯特大学",
+    "country": "美国",
+    "affiliation": "The Institute of Optics, University of Rochester, NY, USA",
+    "contribution_en": "First exact solutions of the scalar wave equation for nondiffracting beams: the transverse intensity profile stays unchanged under free-space propagation, with spots as narrow as a few wavelengths and an unbounded depth of field; finite-aperture approximations are shown to retain a very large depth of field.",
+    "highlight_en": "Spot width down to a few wavelengths; theoretically infinite depth of field"
+  },
+  "A9E6MX7Q": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "首次实验验证无衍射（贝塞尔）光束：由环形孔径产生的光束在传播过程中横向光斑几乎不变，直至能量逐渐耗尽，证实了 Durnin 的理论预测。",
+    "highlight": "首次实验观测衍射无关光束",
+    "date": "1987-04-13",
+    "venue": "Physical Review Letters",
+    "venue_short": "Phys. Rev. Lett.",
+    "venue_type": "journal",
+    "org": "罗切斯特大学",
+    "country": "美国",
+    "affiliation": "The Institute of Optics and Department of Physics and Astronomy, University of Rochester, NY, USA",
+    "contribution_en": "First experimental demonstration of diffraction-free (Bessel) beams: a beam produced by an annular aperture keeps its transverse spot almost unchanged while propagating, until its energy is gradually depleted, confirming Durnin's prediction.",
+    "highlight_en": "First observation of a diffraction-free beam"
+  },
+  "2TAXA6KA": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "在相同初始总功率与相同半高全宽条件下，系统比较贝塞尔光束与高斯光束的发散特性与功率传输效率，量化了贝塞尔光束“以能量换景深”的代价。",
+    "highlight": "同功率、同 FWHM 下的公平比较",
+    "date": "1988-02",
+    "venue": "Optics Letters",
+    "venue_short": "Opt. Lett.",
+    "venue_type": "journal",
+    "org": "罗切斯特大学",
+    "country": "美国",
+    "affiliation": "The Institute of Optics and Department of Physics and Astronomy, University of Rochester, NY, USA",
+    "contribution_en": "Compares Bessel and Gaussian beams with the same initial total power and the same FWHM in terms of divergence and power-transport efficiency, quantifying the energy cost of the Bessel beam's long depth of field.",
+    "highlight_en": "Fair comparison at equal power and FWHM"
+  },
+  "A7V8FIST": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "综述无衍射贝塞尔光束的理论与早期实验，并用简单光学公式重新解读已有实验：所观察到的长传播距离源于产生系统本身，而非光束的无衍射性，因此当时尚未得到严格实验验证。",
+    "highlight": "对 1991 年前的实验证据提出质疑",
+    "date": "1991-12",
+    "venue": "Proceedings of SPIE: Current Developments in Optical Design and Optical Engineering",
+    "venue_short": "Proc. SPIE",
+    "venue_type": "conference",
+    "pages": "258",
+    "org": "Sverdrup Technology（NASA Lewis 研究中心）",
+    "country": "美国",
+    "affiliation": "Sverdrup Technology, Inc., Lewis Research Center Group, Brook Park, OH, USA",
+    "contribution_en": "Reviews the theory and early experiments on nondiffracting Bessel beams and reinterprets the reported long propagation distances as an artefact of the generating optics, concluding that nondiffracting propagation had not yet been rigorously demonstrated experimentally.",
+    "highlight_en": "Challenges pre-1991 experimental evidence"
+  },
+  "4IV3SL4D": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "理论与实验研究畸变无衍射（贝塞尔）光束的自由空间自重建：光束被障碍物局部遮挡后，在有限传播距离内恢复原有横向强度分布。",
+    "highlight": "贝塞尔光束自重建的早期系统研究",
+    "date": "1998-06",
+    "doi": "10.1016/S0030-4018(98)00085-6",
+    "url": "https://doi.org/10.1016/S0030-4018(98)00085-6",
+    "volume": "151",
+    "issue": "4-6",
+    "pages": "207–211",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "帕拉茨基大学",
+    "country": "捷克",
+    "affiliation": "Department of Optics, Palacký University, Olomouc, Czech Republic",
+    "contribution_en": "Theoretical and experimental study of the self-reconstruction of a distorted nondiffracting (Bessel) beam: after partial blockage the beam recovers its original transverse intensity profile within a finite propagation distance.",
+    "highlight_en": "Early systematic study of Bessel-beam self-reconstruction"
+  },
+  "K9JL9ZVP": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "首次将轴锥引入毫米波段：在 90 GHz 用轴锥产生中心主瓣直径约 4 mm 的贝塞尔光束，无衍射传播距离超过 60 mm。",
+    "highlight": "90 GHz；中心主瓣约 4 mm；传播 >60 mm",
+    "date": "1999-11",
+    "venue": "Optics Communications",
+    "venue_short": "Opt. Commun.",
+    "venue_type": "journal",
+    "org": "圣安德鲁斯大学",
+    "country": "英国",
+    "affiliation": "School of Physics & Astronomy, University of St Andrews, UK",
+    "contribution_en": "First extension of the axicon to millimeter waves: at 90 GHz an axicon generates a Bessel beam with a ~4 mm central lobe maintained over more than 60 mm.",
+    "highlight_en": "90 GHz; ~4 mm central lobe; >60 mm propagation"
+  },
+  "CL9U4H2E": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "multi",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出基于径向漏波波导的贝塞尔光束产生器：容性覆层加接地板支持方位角不变的漏波模，其法向电场为零阶贝塞尔函数分布，并给出任意零阶贝塞尔光束的综合设计规则与同轴馈电方案。",
+    "highlight": "径向漏波波导；解析设计规则（微波/毫米波）",
+    "date": "2012-08",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "密歇根大学",
+    "country": "美国",
+    "affiliation": "Radiation Laboratory, Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+    "contribution_en": "Proposes a Bessel-beam launcher based on a radial leaky-wave waveguide (capacitive sheet over a ground plane) whose azimuthally invariant leaky mode has a zeroth-order Bessel normal electric field; provides synthesis rules and a coaxial feed.",
+    "highlight_en": "Radial leaky-wave waveguide; analytical design rules"
+  },
+  "IJVW5I8M": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "multi",
+    "beam_type": "quasi",
+    "methods": [
+      "array",
+      "optimization",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出用二维平面天线阵列产生准贝塞尔光束：以约 4λ 间距的子采样激励分布配合最小均方误差解析综合，在约 300λ 传播距离内维持低幅度起伏的准直聚焦波束。",
+    "highlight": "单元间距约 4λ；无衍射距离约 300λ",
+    "date": "2013-04",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "蒙特利尔工程学院",
+    "country": "加拿大",
+    "affiliation": "Poly-Grames Research Center, École Polytechnique de Montréal, Canada",
+    "contribution_en": "Generates quasi-Bessel beams with a 2-D planar antenna array using a sub-sampled excitation (~4λ spacing) synthesized analytically by least-mean-square error, maintaining a well-collimated beam with low ripple over ~300λ.",
+    "highlight_en": "~4λ element spacing; ~300λ nondiffracting range"
+  },
+  "9LY6ZBKV": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "用波动光学严格描述贝塞尔光束的自愈机制，导出自愈所需最小传播距离的解析表达式，为“遮挡后重建”提供定量理论依据。",
+    "highlight": "自愈最小距离的解析表达式",
+    "date": "2014-12",
+    "doi": "10.1364/OL.39.006819",
+    "url": "https://doi.org/10.1364/OL.39.006819",
+    "volume": "39",
+    "issue": "24",
+    "pages": "6819–6822",
+    "venue": "Optics Letters",
+    "venue_short": "Opt. Lett.",
+    "venue_type": "journal",
+    "org": "马克斯·普朗克光科学研究所",
+    "country": "德国",
+    "affiliation": "Max Planck Institute for the Science of Light, Erlangen, Germany",
+    "contribution_en": "Wave-optics description of the self-healing mechanism of Bessel beams, deriving an analytical expression for the minimum propagation distance required for reconstruction behind an obstacle.",
+    "highlight_en": "Analytical minimum self-healing distance"
+  },
+  "KNVKAXK4": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "general",
+    "beam_type": "frozen",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "系统介绍无衍射波（Non-Diffracting Waves）理论：从贝塞尔光束、X 波到冻结波（Frozen Waves），讨论有限能量截断、前向传播条件、相对论解释及光镊应用。",
+    "highlight": "无衍射波理论导论（贝塞尔 / X 波 / 冻结波）",
+    "date": "2014-08-27",
+    "venue": "arXiv:1408.6503 [physics.optics]",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "org": "坎皮纳斯州立大学",
+    "country": "巴西",
+    "affiliation": "DECOM, FEEC, Universidade Estadual de Campinas (UNICAMP), Brazil",
+    "contribution_en": "A broad introduction to non-diffracting waves: from Bessel beams and X-waves to Frozen Waves, covering finite-energy truncation, forward-propagation conditions, relativistic interpretation and optical-tweezers applications.",
+    "highlight_en": "Introduction to NDWs (Bessel / X-waves / Frozen Waves)"
+  },
+  "S4P8LXRQ": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "preprint",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "selfhealing"
+    ],
+    "apps": [
+      "theory"
+    ],
+    "contribution": "批判性比较高斯光束与贝塞尔光束的自愈：任何光束都在一定程度上能自重建（Arago 斑即一例），给出适用于任意光束的最小重建距离新公式，并提出量化自愈能力的判据函数。",
+    "highlight": "适用于任意光束的自愈距离公式与判据",
+    "date": "2015-01-23",
+    "venue": "arXiv:1501.05722 [physics.optics]",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "org": "马克斯·普朗克光科学研究所",
+    "country": "德国",
+    "affiliation": "Max Planck Institute for the Science of Light, Erlangen, Germany",
+    "contribution_en": "Critically compares self-healing of Gaussian and Bessel beams: any beam can reconstruct itself to some extent (the Arago spot being one example); derives a new minimum reconstruction distance valid for arbitrary beams and proposes a witness function quantifying self-healing.",
+    "highlight_en": "Reconstruction-distance formula valid for any beam"
+  },
+  "35A3PPLI": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "quasi",
+    "methods": [
+      "metasurface",
+      "lens_pss",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "设计梯度折射率（GRIN）超材料透镜，把波导天线的球面波转换为锥面波，在 12–18 GHz 宽带内产生可维持 1 m 以上的准贝塞尔光束，仿真与实验一致。",
+    "highlight": "12–18 GHz；无衍射距离 >1 m",
+    "doi": "10.1038/srep11732",
+    "url": "https://doi.org/10.1038/srep11732",
+    "date": "2015-06-30",
+    "venue": "Scientific Reports",
+    "venue_short": "Sci. Rep.",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjing, China",
+    "contribution_en": "A gradient-index (GRIN) metamaterial lens converts the spherical wave of a waveguide antenna into a conical wave, producing broadband quasi-Bessel beams from 12 to 18 GHz maintained beyond 1 m, verified by simulation and experiment.",
+    "highlight_en": "12–18 GHz; nondiffracting range >1 m"
+  },
+  "JR4RDENX": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出宽带相位变换面（PSS）天线：以最小均方误差综合孔径相位，在 26.5–30.5 GHz 的 Ka 波段产生景深固定、宽带稳定的大景深准无衍射波束。",
+    "highlight": "26.5–30.5 GHz；固定 Z_max 的宽带设计",
+    "date": "2016-12",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu, China",
+    "contribution_en": "A wideband phase-shifting-surface (PSS) antenna synthesizes the aperture phase by least-mean-square error to generate a stable, large-depth-of-field quasi-nondiffracting beam over 26.5–30.5 GHz with a fixed Z_max.",
+    "highlight_en": "26.5–30.5 GHz; broadband Z_max-fixed design"
+  },
+  "IUUMZXFM": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出透射型编码超表面，在太赫兹波段同时实现异常折射与无衍射贝塞尔光束产生，给出相位编码设计、仿真与实验验证。",
+    "highlight": "透射编码超表面；太赫兹贝塞尔光束",
+    "date": "2016-10-19",
+    "venue": "ACS Photonics",
+    "venue_short": "ACS Photonics",
+    "venue_type": "journal",
+    "org": "东南大学",
+    "country": "中国",
+    "affiliation": "State Key Laboratory of Millimeter Waves, Southeast University, Nanjing, China",
+    "contribution_en": "Transmission-type coding metasurfaces realize anomalous refraction and nondiffractive Bessel-beam generation at terahertz frequencies, with phase-coding design, simulations and experiments.",
+    "highlight_en": "Transmission coding metasurface; THz Bessel beams"
+  },
+  "7SINMEZ5": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出偏轴准无衍射波束的相位变换面天线：将偏轴聚焦天线与零阶贝塞尔天线设计方法结合，在 27–31 GHz 内精确且独立地控制传播角与景深。",
+    "highlight": "27–31 GHz；传播角与景深独立可控",
+    "date": "2017-10",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu, China",
+    "contribution_en": "An off-axis quasi-nondiffracting beam is generated by a PSS antenna that combines off-axis focusing with zeroth-order Bessel-beam design, independently and accurately controlling the propagation angle and depth of field over 27–31 GHz.",
+    "highlight_en": "27–31 GHz; independent angle and DOF control"
+  },
+  "VREIMA88": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "frozen",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "shaping"
+    ],
+    "apps": [
+      "theory",
+      "optical",
+      "imaging"
+    ],
+    "contribution": "提出并实验实现“时空光片”（space–time light sheets）：在脉冲时空域构造的无衍射波包，把无衍射光束从单色连续波推广到超宽带脉冲情形。",
+    "highlight": "时空无衍射光片；脉冲时空域",
+    "date": "2017-11",
+    "venue": "Nature Photonics",
+    "venue_short": "Nat. Photonics",
+    "venue_type": "journal",
+    "org": "中佛罗里达大学",
+    "country": "美国",
+    "affiliation": "CREOL, The College of Optics and Photonics, University of Central Florida, Orlando, FL, USA",
+    "contribution_en": "Introduces and demonstrates space–time light sheets: nondiffracting pulsed wave packets localized in one transverse dimension and time, extending nondiffracting beams from monochromatic continuous waves to ultrabroadband pulses.",
+    "highlight_en": "Space–time nondiffracting light sheets"
+  },
+  "KUWBTGTV": {
+    "track": "theory",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "array",
+      "leakywave",
+      "metasurface",
+      "lens_pss"
+    ],
+    "features": [],
+    "apps": [
+      "comm",
+      "devices"
+    ],
+    "contribution": "太赫兹波束赋形教程：统一阵列天线理论（微波）与衍射光学（光子）两套波前调控原理，回顾几何光学、相控阵、漏波天线、反射阵与透射阵等实现并比较其适用性。",
+    "highlight": "教程；太赫兹波束调控方法对比",
+    "date": "2018-05",
+    "venue": "APL Photonics",
+    "venue_short": "APL Photonics",
+    "venue_type": "journal",
+    "org": "阿德莱德大学",
+    "country": "澳大利亚",
+    "affiliation": "School of Electrical and Electronic Engineering, The University of Adelaide, Australia",
+    "contribution_en": "Tutorial on terahertz beamforming that reconciles microwave array-antenna theory with photonic diffractive optics, reviewing geometric optics, phased arrays, leaky-wave antennas, reflectarrays and transmitarrays and comparing their suitability.",
+    "highlight_en": "Tutorial; comparison of THz beam-control methods"
+  },
+  "7LQBLCVV": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "experiment"
+    ],
+    "features": [
+      "broadband",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "提出径向周期二维漏波天线（接地介质板上的环形金属条栅），支持快后向空间谐波的柱面漏波，在 15–21 GHz 宽频带内产生零阶贝塞尔光束并给出实测验证。",
+    "highlight": "15–21 GHz；环形金属条栅漏波结构",
+    "date": "2018-06",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Italy",
+    "contribution_en": "A radially periodic 2-D leaky-wave antenna (annular metal strip grating on a grounded slab) supporting a cylindrical leaky wave generates zeroth-order Bessel beams over 15–21 GHz, validated by dispersion analysis and measurements.",
+    "highlight_en": "15–21 GHz; annular strip-grating leaky-wave structure"
+  },
+  "2IT9IPY5": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "lens_pss"
+    ],
+    "features": [
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices"
+    ],
+    "contribution": "设计 3D 打印离散介质轴锥透镜（半径 6.56λ0），由 V 波段角锥喇叭馈电，在 60 GHz 产生幅度起伏小于 3 dB、传播超过 30λ0 的贝塞尔光束。",
+    "highlight": "60 GHz；半径 6.56λ0；起伏 <3 dB；距离 >30λ0",
+    "date": "2018-10",
+    "doi": "",
+    "url": "https://ieeexplore.ieee.org/document/8627640",
+    "pages": "1–2",
+    "venue": "2018 International Symposium on Antennas and Propagation (ISAP)",
+    "venue_short": "ISAP 2018",
+    "venue_type": "conference",
+    "org": "电子科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Science and Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu, China",
+    "contribution_en": "A 3-D printed discrete dielectric axicon lens (radius 6.56λ0) fed by a V-band horn generates a Bessel beam at 60 GHz with amplitude ripple below 3 dB over more than 30λ0.",
+    "highlight_en": "60 GHz; radius 6.56λ0; ripple <3 dB; range >30λ0"
+  },
+  "P6EKCKWD": {
+    "track": "generation",
+    "relevance": "context",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "focused",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "multibeam",
+      "polar"
+    ],
+    "apps": [
+      "wpt"
+    ],
+    "contribution": "设计 X 波段双极化、多焦点近场聚焦反射超表面，实现单馈单焦点、单馈双焦点与双极化单焦点三种工作模式，实测最大聚焦效率 71.6% / 68.3% / 65.9%，面向多目标无线传能。",
+    "highlight": "10 GHz；聚焦效率最高 71.6%；相对带宽约 12%",
+    "date": "2019-08",
+    "venue": "IEEE Access",
+    "venue_short": "IEEE Access",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "Key Laboratory of High Speed Circuit Design and EMC of Ministry of Education, School of Electronic Engineering, Xidian University, Xi'an, China",
+    "contribution_en": "An X-band dual-polarized multi-focus near-field-focusing reflective metasurface realizes single-focus, dual-focus and dual-polarized single-focus modes with measured maximum focusing efficiencies of 71.6%, 68.3% and 65.9% for multi-target wireless power transfer.",
+    "highlight_en": "10 GHz; focusing efficiency up to 71.6%; ~12% bandwidth"
+  },
+  "6BKA26ZQ": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "metasurface",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting"
+    ],
+    "apps": [
+      "optical"
+    ],
+    "contribution": "提出基于 Au/WS2 混合纳米结构的非线性超轴锥：在 810 nm 飞秒激光激发下产生零阶与一阶二次谐波贝塞尔光束，并分析倍频效率、无衍射距离与半高全宽。",
+    "highlight": "810 nm 飞秒泵浦；零阶与一阶 SHG 贝塞尔光束",
+    "date": "2020-02",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "华中科技大学",
+    "country": "中国",
+    "affiliation": "Wuhan National Laboratory for Optoelectronics, Huazhong University of Science and Technology, Wuhan, China",
+    "contribution_en": "A nonlinear meta-axicon based on Au/WS2 hybrid nanostructures generates zeroth- and first-order second-harmonic Bessel beams under 810 nm femtosecond excitation; SHG efficiency, nondiffracting distance and FWHM are analyzed.",
+    "highlight_en": "810 nm fs pump; zeroth- and first-order SHG Bessel beams"
+  },
+  "UKR6NI7S": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "steering",
+      "nondiffracting",
+      "lowcost"
+    ],
+    "apps": [
+      "devices",
+      "imaging"
+    ],
+    "contribution": "提出基于两片可面内旋转的离散介质透镜（DDL）的 300 GHz 贝塞尔光束发射器：两透镜同向/反向旋转分别实现方位与俯仰扫描，视场角达 86.2°，3D 打印制造。",
+    "highlight": "300 GHz；FoV 86.2°；全 360° 方位覆盖",
+    "date": "2020-08",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "香港城市大学",
+    "country": "中国香港",
+    "affiliation": "State Key Laboratory of Terahertz and Millimeter Waves, Department of Electrical Engineering, City University of Hong Kong, Hong Kong, China",
+    "contribution_en": "A 300 GHz Bessel-beam launcher based on two in-plane rotatable discrete dielectric lenses steers the beam in azimuth and elevation by co-/counter-rotation, achieving an 86.2° field of view; lenses are 3-D printed.",
+    "highlight_en": "300 GHz; FoV 86.2°; 3-D printed dielectric lenses"
+  },
+  "XR96Z3MX": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "quasi",
+    "methods": [
+      "metasurface",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "multibeam",
+      "uniform",
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt"
+    ],
+    "contribution": "提出透射超表面多目标无线传能系统：通过特殊相位设计在准贝塞尔光束无衍射区形成均匀能量分布，半功率波束长度提升约 10%，五个目标获得近乎相等的传能效率。",
+    "highlight": "10 GHz；HPBL 提升 10%；五目标实测效率 >3.3%",
+    "date": "2022-10",
+    "venue": "IEEE Transactions on Microwave Theory and Techniques",
+    "venue_short": "IEEE Trans. Microw. Theory Techn.",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "School of Electronic Engineering, Xidian University, Xi'an, China",
+    "contribution_en": "A transmissive-metasurface multi-target wireless power transfer system shapes a uniform energy distribution over the nondiffracting region of quasi-Bessel beams, extending the half-power beam length by 10% and giving nearly equal efficiency to five targets.",
+    "highlight_en": "10 GHz; +10% HPBL; five-target measured efficiency >3.3%"
+  },
+  "4FC864GV": {
+    "track": "generation",
+    "relevance": "context",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "metasurface",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "ris",
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "推导太赫兹 IRS 的性能准则、设计约束与可能的工作模式，指出器件受限时需在近场定义波前码本，并数值比较贝塞尔光束波前与常规波束赋形在 (sub-)THz 通信中的表现。",
+    "highlight": "THz IRS 波前码本；300 GHz / 1 THz 对比",
+    "date": "2022-07",
+    "venue": "2022 IEEE 23rd International Workshop on Signal Processing Advances in Wireless Communication (SPAWC)",
+    "venue_short": "IEEE SPAWC 2022",
+    "venue_type": "conference",
+    "org": "纽约州立大学理工学院",
+    "country": "美国",
+    "affiliation": "Department of Engineering, SUNY Polytechnic Institute, Utica, NY, USA",
+    "contribution_en": "Derives performance criteria, design constraints and operating modes of THz IRS, argues for near-field wavefront codebooks under device constraints, and numerically benchmarks Bessel-beam wavefronts against conventional beamforming at (sub-)THz.",
+    "highlight_en": "THz IRS wavefront codebooks; 300 GHz and 1 THz comparison"
+  },
+  "VRHQGGP6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "polar"
+    ],
+    "apps": [
+      "wpt",
+      "devices"
+    ],
+    "contribution": "分析水平磁偶极子同时激励 TM/TE 漏波模的 Fabry–Perot 谐振腔型贝塞尔光束发射器，建立混合极化漏波解析框架，并比较 TM、TE 与混合极化发射器在近场无线传能链路中的效率。",
+    "highlight": "TM/TE/混合极化；TM/TE 优于非谐振混合型",
+    "date": "2023-02",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "罗马第一大学",
+    "country": "意大利",
+    "affiliation": "Department of Information Engineering, Electronics and Telecommunications, Sapienza University of Rome, Italy",
+    "contribution_en": "Analyzes Fabry–Perot-cavity Bessel-beam launchers in which a horizontal magnetic dipole excites both TM and TE leaky modes, develops a hybrid-polarization leaky-wave framework and compares TM, TE and hybrid launchers for near-field WPT links.",
+    "highlight_en": "TM / TE / hybrid polarization; TM and TE outperform the non-resonant hybrid case"
+  },
+  "ZYU9UT8X": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "broadband"
+    ],
+    "apps": [
+      "comm",
+      "nearfield",
+      "channel"
+    ],
+    "contribution": "结合室内 >100 GHz 传输测量与数值分析，论证贝塞尔光束可作为近场宽带亚太赫兹通信的候选波束：其近场传播特性类似远场波束赋形，可缓解宽带波束分裂并降低对精确波束聚焦的依赖。",
+    "highlight": ">100 GHz 室内测量；缓解 beam split",
+    "date": "2023-06",
+    "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "venue_short": "ICASSP 2023",
+    "venue_type": "conference",
+    "org": "纽约州立大学理工学院",
+    "country": "美国",
+    "affiliation": "SUNY Polytechnic Institute, Utica, NY, USA",
+    "contribution_en": "Indoor measurements above 100 GHz and numerical analysis show that Bessel beams are promising candidates for wideband near-field sub-THz communications, mitigating beam split and relaxing the need for precise near-field beamfocusing.",
+    "highlight_en": "Indoor measurements >100 GHz; beam-split mitigation"
+  },
+  "W6VKFAZP": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "metasurface",
+      "experiment"
+    ],
+    "features": [
+      "steering",
+      "nondiffracting",
+      "tunable"
+    ],
+    "apps": [
+      "devices",
+      "imaging",
+      "comm"
+    ],
+    "contribution": "提出色散工程反射超表面：以 79×79 亚波长单元拟合多个频点的偏轴贝塞尔相位分布，在 0.8–1.1 THz 通过改变频率实现离轴贝塞尔光束方向从 6.4° 到 15.2° 的扫描。",
+    "highlight": "0.8–1.1 THz；扫描 6.4°–15.2°；79×79 单元",
+    "date": "2023-08",
+    "venue": "IEEE Transactions on Microwave Theory and Techniques",
+    "venue_short": "IEEE Trans. Microw. Theory Techn.",
+    "venue_type": "journal",
+    "org": "香港城市大学",
+    "country": "中国香港",
+    "affiliation": "State Key Laboratory of Terahertz and Millimeter Waves, Department of Electrical Engineering, City University of Hong Kong, Hong Kong, China",
+    "contribution_en": "A dispersion-engineered reflective metasurface with 79×79 subwavelength elements synthesizes off-axis Bessel phase profiles at multiple frequencies, scanning the radiated beam from 6.4° to 15.2° by changing frequency over 0.8–1.1 THz.",
+    "highlight_en": "0.8–1.1 THz; 6.4°–15.2° scanning; 79×79 elements"
+  },
+  "WNDBNDCW": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting",
+      "broadband"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "比较携带信息的贝塞尔光束与高斯光束在有无遮挡时的传输性能，提出用可重构智能表面构造太赫兹贝塞尔光束，并给出量化非理想贝塞尔光束质量与自愈能力的指标。",
+    "highlight": "自愈抗遮挡；提出光束质量 / 自愈度量",
+    "date": "2023-10",
+    "venue": "Communications Engineering",
+    "venue_short": "Commun. Eng.",
+    "venue_type": "journal",
+    "org": "纽约州立大学布法罗分校",
+    "country": "美国",
+    "affiliation": "Department of Electrical Engineering, University at Buffalo, The State University of New York, Buffalo, NY, USA",
+    "contribution_en": "Compares information-bearing Bessel beams with Gaussian beams with and without blockage, proposes building THz Bessel beams with reconfigurable intelligent surfaces, and introduces metrics quantifying the quality and self-healing of imperfect Bessel beams.",
+    "highlight_en": "Self-healing against blockage; beam-quality / self-healing metrics"
+  },
+  "ZIHW7CD4": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "multibeam",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "devices"
+    ],
+    "contribution": "将远场多波束相位综合引入近场，提出基于相位变换面的准无衍射多波束天线：可独立控制各波束扫描角、景深与电场幅度比，波束外环重叠也不影响无衍射特性（4 款天线仿真与实测）。",
+    "highlight": "4 款多波束天线（29 GHz）；扫描角/景深/幅度比独立可控",
+    "date": "2024-12",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "National Key Laboratory of Radar Detection and Sensing, Xidian University, Xi'an, China",
+    "contribution_en": "Imports far-field multibeam phase synthesis into the near field: a PSS antenna generates quasi-nondiffractive multibeams whose scan angle, depth of field and field-amplitude ratio are independently controllable, even when outer rings overlap (four antennas simulated and measured at 29 GHz).",
+    "highlight_en": "Four multibeam antennas (29 GHz); independent angle / DOF / amplitude ratio"
+  },
+  "9W2TSNV6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "theory"
+    ],
+    "features": [
+      "steering"
+    ],
+    "apps": [
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "提出基于相位波前函数旋转的平面天线阵近场波束扫描方法，可在任意方位/俯仰角保持波束形状；比较 100 GHz 下高斯与贝塞尔波束扫描，指出贝塞尔转向伴随不可忽略的交叉极化失配。",
+    "highlight": "100 GHz 平面阵；波前旋转法；交叉极化失配",
+    "date": "2024-06",
+    "venue": "2024 7th International Balkan Conference on Communications and Networking (BalkanCom)",
+    "venue_short": "BalkanCom 2024",
+    "venue_type": "conference",
+    "org": "约瑟夫·斯特凡研究所",
+    "country": "斯洛文尼亚",
+    "affiliation": "Department of Communication Systems, Jožef Stefan Institute, Ljubljana, Slovenia",
+    "contribution_en": "Proposes near-field beam steering with a planar array by rotating the phase-wavefront function to any azimuth/elevation while preserving beam shape; at 100 GHz Bessel steering is shown to incur non-negligible cross-polarization mismatch compared with Gaussian beams.",
+    "highlight_en": "100 GHz planar array; wavefront rotation; cross-polarization mismatch"
+  },
+  "RYXFF3VB": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "review",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "selfhealing",
+      "highorder"
+    ],
+    "apps": [
+      "theory",
+      "optical"
+    ],
+    "contribution": "系统综述贝塞尔光束提出 36 年来的发展：基本概念与理论起源、各类实验产生方法、不同结构模式（含高阶/涡旋）以及应用优势与挑战。",
+    "highlight": "综述；理论、产生方法、结构模式与应用",
+    "date": "2024-06",
+    "venue": "Physica Scripta",
+    "venue_short": "Phys. Scr.",
+    "venue_type": "journal",
+    "org": "千叶大学",
+    "country": "日本",
+    "affiliation": "Graduate School of Engineering, Chiba University, Chiba, Japan",
+    "contribution_en": "A review of 36 years of Bessel-beam research: fundamental concepts and theoretical origin, experimental generation methods, structured modes including higher-order/vortex beams, and applications, advantages and challenges.",
+    "highlight_en": "Review; theory, generation, structured modes and applications"
+  },
+  "VCRKEWW9": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "channel",
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "在 100–300 GHz 开展近场信道测量，对比常规波束赋形与贝塞尔光束的近场传播特性，指出经典远场路径损耗模型在近场失效，并为近场信道建模提供实测依据。",
+    "highlight": "100–300 GHz 近场信道测量与建模",
+    "date": "2024-08",
+    "venue": "Scientific Reports",
+    "venue_short": "Sci. Rep.",
+    "venue_type": "journal",
+    "org": "东北大学（波士顿）",
+    "country": "美国",
+    "affiliation": "Institute for the Wireless Internet of Things, Northeastern University, Boston, MA, USA",
+    "contribution_en": "Near-field channel measurements at 100–300 GHz compare conventional beamforming with Bessel beams and show that canonical far-field path-loss models fail in the near field, providing measured evidence for near-field channel modeling.",
+    "highlight_en": "100–300 GHz near-field channel measurements"
+  },
+  "9XWFEML6": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel0",
+    "methods": [
+      "axicon",
+      "lens_pss",
+      "optimization"
+    ],
+    "features": [
+      "uniform",
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "devices",
+      "optical"
+    ],
+    "contribution": "将菲涅尔波带片（FZP）与经遗传算法/非线性优化设计的变迹相位轴锥结合，实现轴向强度高度均匀、出射角可连续控制的贝塞尔光束：均匀度 94.66%，角度范围 4.07°，分辨率 0.0008°。",
+    "highlight": "均匀度 94.66%；角度范围 4.07°；分辨率 0.0008°",
+    "date": "2024-09",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "湖北工业大学",
+    "country": "中国",
+    "affiliation": "Hubei Key Laboratory of Modern Manufacturing Quantity Engineering, School of Mechanical Engineering, Hubei University of Technology, Wuhan, China",
+    "contribution_en": "Combines a Fresnel zone plate with an apodizing phase axicon optimized by a genetic algorithm and nonlinear optimization to produce Bessel beams with highly uniform axial intensity and continuously controllable angle: 94.66% uniformity over a 4.07° range with 0.0008° resolution.",
+    "highlight_en": "94.66% uniformity; 4.07° range; 0.0008° resolution"
+  },
+  "KKCT4B4A": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "quasi",
+    "methods": [
+      "lens_pss",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "wpt",
+      "devices"
+    ],
+    "contribution": "首次使准无衍射波束的无衍射区起点可离开天线口径进行调控，并实现无衍射区与扫描角的独立控制；五款天线样机（29 GHz / 90 GHz）的仿真与实测结果一致。",
+    "highlight": "无衍射区起点可调；五款样机验证",
+    "date": "2025-11",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "venue_short": "IEEE Trans. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "西安电子科技大学",
+    "country": "中国",
+    "affiliation": "National Key Laboratory of Radar Detection and Sensing, Xidian University, Xi'an, China",
+    "contribution_en": "Makes the starting point of the nondiffracting region steerable away from the antenna aperture for the first time, and controls the nondiffracting region and scan angle independently; five prototype antennas (29 GHz / 90 GHz) are simulated and measured.",
+    "highlight_en": "Steerable nondiffracting region; five prototypes at 29 and 90 GHz"
+  },
+  "H8LXTR8Y": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "conference",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "selfhealing",
+      "nondiffracting"
+    ],
+    "apps": [
+      "channel",
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "基于 Lorentz–Mie 散射理论建立贝塞尔光束经人体遮挡后的散射场与总电场解析模型，填补 6G sub-THz 系统人体遮挡场景下贝塞尔光束传播建模的空白。",
+    "highlight": "Lorentz–Mie 散射；人体遮挡解析模型",
+    "date": "2024-12",
+    "venue": "2024 IEEE Globecom Workshops (GC Wkshps)",
+    "venue_short": "IEEE GLOBECOM Wkshps 2024",
+    "venue_type": "conference",
+    "org": "坦佩雷大学",
+    "country": "芬兰",
+    "affiliation": "Unit of Electrical Engineering, Tampere University, Finland",
+    "contribution_en": "An analytical model based on Lorentz–Mie scattering theory characterizes the scattered and total fields of a Bessel beam blocked by a human body, filling the gap of Bessel-beam blockage modeling for 6G sub-THz systems.",
+    "highlight_en": "Lorentz–Mie scattering; analytical human-blockage model"
+  },
+  "AC2QRZE7": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "article",
+    "band": "microwave",
+    "beam_type": "general",
+    "methods": [
+      "experiment",
+      "theory"
+    ],
+    "features": [
+      "multibeam",
+      "broadband"
+    ],
+    "apps": [
+      "isac",
+      "imaging",
+      "comm"
+    ],
+    "contribution": "提出基于光子集成宽带多波束形成器（光控真时延 Blass 矩阵）的通感一体化系统，在 Ku 波段同时合成五个无斜视波束，实验实现 1 GHz 带宽微波成像与 2.4 Gbps 无线通信。",
+    "highlight": "Ku 波段；5 波束；1 GHz 成像带宽；2.4 Gbps",
+    "date": "2025-05",
+    "venue": "Optics Express",
+    "venue_short": "Opt. Express",
+    "venue_type": "journal",
+    "org": "中国科学院空天信息创新研究院",
+    "country": "中国",
+    "affiliation": "National Key Laboratory of Microwave Imaging, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China",
+    "contribution_en": "A photonic integrated broadband multi-beamformer with an optically controlled true-time-delay Blass matrix forms five squint-free beams in the Ku band, experimentally enabling simultaneous 1 GHz-bandwidth radar imaging and 2.4 Gbps wireless communication.",
+    "highlight_en": "Ku band; 5 beams; 1 GHz imaging bandwidth; 2.4 Gbps"
+  },
+  "95DFWTCJ": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "isac",
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "综述太赫兹近场通感一体化：剖析近场传播三大特征（球面波、波束斜视、角度-距离耦合），回顾基于波数域的近场感知与利用波束斜视的 ISAC 资源分配框架，并展望开放方向。",
+    "highlight": "综述；THz 近场 ISAC 与波束斜视",
+    "date": "2025-11",
+    "venue": "IEEE Network",
+    "venue_short": "IEEE Netw.",
+    "venue_type": "journal",
+    "org": "清华大学",
+    "country": "中国",
+    "affiliation": "Department of Electronic Engineering, Tsinghua University, Beijing, China",
+    "contribution_en": "Reviews near-field ISAC for THz systems: the three key near-field propagation features (spherical waves, beam squint, angle–range coupling), wavenumber-domain near-field sensing and squint-aware ISAC resource allocation, plus open directions.",
+    "highlight_en": "Review; THz near-field ISAC and beam squint"
+  },
+  "MWG7TBWM": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "bessel0",
+    "methods": [
+      "array",
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting",
+      "steering",
+      "selfhealing"
+    ],
+    "apps": [
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "推导均匀线阵（ULA）产生贝塞尔波束与弯曲波束的闭式相位分布，揭示最大扫描角与传播距离及空间采样定理约束；并用拉格朗日方法设计绕过障碍物的弯曲波束轨迹，系统比较多类近场波束的统计特性。",
+    "highlight": "ULA 闭式相位分布；最大扫描角/传播距离；绕障弯曲波束",
+    "date": "2026",
+    "venue": "IEEE Transactions on Wireless Communications",
+    "venue_short": "IEEE Trans. Wireless Commun.",
+    "venue_type": "journal",
+    "org": "电气通信大学",
+    "country": "日本",
+    "affiliation": "Advanced Wireless and Communication Research Center (AWCC), The University of Electro-Communications, Tokyo, Japan",
+    "contribution_en": "Derives closed-form phase distributions for uniform linear arrays that generate Bessel beams and curving beams, reveals the maximum steering angle and propagation distance and spatial-sampling requirements, and designs obstacle-avoiding curving trajectories via the Lagrangian method.",
+    "highlight_en": "ULA closed-form phases; steering / range limits; obstacle-avoiding curved beams"
+  },
+  "SQDGHKV7": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "阐述如何将波前工程引入太赫兹阵列信号处理：回顾波束赋形物理与信号处理视角，在含周围散射体的信道下优化波前并比较波前工程与纯优化波束成形器，指出仅靠球面波假设在 THz 频段并不充分。",
+    "highlight": "教程；波前工程 vs 优化波束赋形",
+    "date": "2026",
+    "venue": "IEEE Wireless Communications",
+    "venue_short": "IEEE Wireless Commun.",
+    "venue_type": "journal",
+    "org": "电气通信大学",
+    "country": "日本",
+    "affiliation": "Advanced Wireless and Communication Research Center (AWCC), The University of Electro-Communications, Tokyo, Japan",
+    "contribution_en": "Explains how to bring wavefront engineering into THz array signal processing: reviews beamforming from physics and signal-processing perspectives, optimizes wavefronts under a scattering-aware channel model and shows that spherical-wavefront assumptions alone are insufficient in THz.",
+    "highlight_en": "Tutorial; wavefront engineering vs. optimized beamforming"
+  },
+  "4QF6GBD7": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "optimization",
+      "experiment"
+    ],
+    "features": [
+      "nondiffracting",
+      "steering"
+    ],
+    "apps": [
+      "nearfield",
+      "comm",
+      "isac"
+    ],
+    "contribution": "面向用户位置不确定性提出两类近场鲁棒波束设计：物理启发的闭式设计（将贝塞尔波束扩展到与线状不确定性区域对齐，并设计焦曲线贴合弯曲不确定性区域的波束）与基于特征值/黎曼梯度上升的优化框架，并在 120 GHz 透射超表面平台实测验证。",
+    "highlight": "120 GHz 实测；线状/弯曲不确定性区域鲁棒波束",
+    "date": "2026",
+    "venue": "IEEE Transactions on Wireless Communications",
+    "venue_short": "IEEE Trans. Wireless Commun.",
+    "venue_type": "journal",
+    "org": "普林斯顿大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA",
+    "contribution_en": "Robust near-field beamforming under user-location uncertainty via two complementary frameworks: physics-inspired closed-form designs that extend Bessel beams to linear uncertainty regions and curve the focal locus for curved regions, and eigenvalue / Riemannian-gradient optimization, validated by over-the-air measurements at 120 GHz with transmissive metasurfaces.",
+    "highlight_en": "120 GHz measurements; robust beams for linear / curved uncertainty regions"
+  },
+  "FE3I2SA3": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "mmwave",
+    "beam_type": "bessel0",
+    "methods": [
+      "leakywave",
+      "theory"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "comm",
+      "wpt"
+    ],
+    "contribution": "系统分析两类贝塞尔光束发射器（紧凑谐振腔与部分开放径向波导）之间的毫米波近场链路效率：同类发射器存在最优距离；当缩小一侧器件尺寸时，用紧凑谐振腔替代开放径向波导可在特定工作点显著提升链路效率。",
+    "highlight": "两类发射器链路；缩减尺寸下的效率突增工作点",
+    "date": "2026-06",
+    "venue": "IEEE Open Journal of Antennas and Propagation",
+    "venue_short": "IEEE Open J. Antennas Propag.",
+    "venue_type": "journal",
+    "org": "密歇根州立大学",
+    "country": "美国",
+    "affiliation": "Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI, USA",
+    "contribution_en": "Systematically analyzes near-field link efficiency between two types of Bessel-beam launchers (compact resonant cavity vs. partially open radial waveguide), showing an optimum distance for identical launchers and a striking efficiency gain when a reduced-size radial waveguide is replaced by a compact cavity.",
+    "highlight_en": "Link analysis for both launcher types; efficiency jump at reduced size"
+  },
+  "NVJMIXRE": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "preprint",
+    "band": "thz",
+    "beam_type": "bessel0",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "nondiffracting"
+    ],
+    "apps": [
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "研究 UE 位置不确定条件下仅相位贝塞尔类近场波束的“锥角”优化：以频谱效率最大化为目标，对确定性位置、高斯误差与均匀误差分别给出低复杂度闭式近似，与穷举搜索差距 <0.1%，复杂度可降至 O(1)。",
+    "highlight": "锥角闭式近似；误差 <0.1%；复杂度 O(1)",
+    "date": "2026-07-09",
+    "venue": "arXiv:2607.07069",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "org": "爱立信研究院",
+    "country": "瑞典",
+    "affiliation": "Ericsson Research, Sweden",
+    "contribution_en": "Optimizes the cone angle of phase-only Bessel-like near-field beams under UE location uncertainty: closed-form approximations of the spectral-efficiency-optimal configuration for deterministic, Gaussian and uniform location errors match exhaustive search within 0.1% at complexity as low as O(1).",
+    "highlight_en": "Closed-form cone-angle approximations; gap <0.1%; O(1) complexity"
+  },
+  "CMXVLZAD": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "thz",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "steering",
+      "nondiffracting"
+    ],
+    "apps": [
+      "comm",
+      "nearfield"
+    ],
+    "contribution": "综述太赫兹通信中的波束操控：从高增益定向波束到近场波束聚焦（含贝塞尔等无衍射波束），讨论动态波束操控在 0.1–10 THz 通信中的关键作用、实现路径与挑战。",
+    "highlight": "综述；0.1–10 THz 波束操控",
+    "date": "2026-05",
+    "venue": "Communications Engineering",
+    "venue_short": "Commun. Eng.",
+    "venue_type": "journal",
+    "org": "上海交通大学",
+    "country": "中国",
+    "affiliation": "Terahertz Wireless Communications Laboratory, Shanghai Jiao Tong University, Shanghai, China",
+    "contribution_en": "Reviews beam manipulation for THz communications, from high-gain far-field beams to near-field beamfocusing (including nondiffracting Bessel beams), discussing the role and challenges of dynamic beam control across 0.1–10 THz.",
+    "highlight_en": "Review; beam manipulation over 0.1–10 THz"
+  },
+  "QIFBFKTC": {
+    "track": "applications",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "general",
+    "beam_type": "general",
+    "methods": [
+      "theory",
+      "optimization"
+    ],
+    "features": [
+      "selfhealing"
+    ],
+    "apps": [
+      "nearfield",
+      "comm"
+    ],
+    "contribution": "基于一致性绕射理论（UTD）建立含障碍物的确定性近场信道模型，求解全数字与模拟阵列下最大化目标点功率密度的线性预编码，揭示最优波前随遮挡情形而变化、以及传统无遮挡模型不足以优化受遮挡近场系统。",
+    "highlight": "UTD 遮挡信道模型；最优波前随遮挡变化",
+    "date": "2026",
+    "venue": "IEEE Transactions on Wireless Communications",
+    "venue_short": "IEEE Trans. Wireless Commun.",
+    "venue_type": "journal",
+    "org": "电气通信大学",
+    "country": "日本",
+    "affiliation": "Advanced Wireless and Communication Research Center (AWCC), The University of Electro-Communications, Tokyo, Japan",
+    "contribution_en": "A deterministic near-field channel model based on the uniform theory of diffraction (UTD) captures blockage; linear precoders maximizing power density at the target are solved for fully digital and analog arrays, revealing that the optimal wavefront changes with each blockage situation.",
+    "highlight_en": "UTD blockage channel model; blockage-dependent optimal wavefronts"
+  },
+  "BNDZL29B": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "preprint",
+    "band": "mmwave",
+    "beam_type": "general",
+    "methods": [
+      "array",
+      "theory"
+    ],
+    "features": [],
+    "apps": [
+      "localization",
+      "isac",
+      "nearfield"
+    ],
+    "contribution": "提出两阶段稀疏恢复算法 SHARE：先用子阵做无模糊粗角度估计消除栅瓣模糊，再用完整稀疏孔径做局部联合角度-距离搜索，在 60.48 GHz 下达到甚至超过全数字 2D-MUSIC 的近场定位精度。",
+    "highlight": "SHARE 两阶段稀疏恢复；60.48 GHz；逼近/超过 2D-MUSIC",
+    "date": "2026-01",
+    "venue": "arXiv:2601.21481 [eess.SP]",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "org": "马德里卡洛斯三世大学",
+    "country": "西班牙",
+    "affiliation": "Universidad Carlos III de Madrid, Spain",
+    "contribution_en": "A two-stage sparse recovery algorithm (SHARE) first estimates angles unambiguously from subarrays to resolve grating lobes, then performs a localized joint angle–range search over the full sparse aperture, matching or exceeding fully digital 2-D MUSIC at 60.48 GHz.",
+    "highlight_en": "SHARE two-stage sparse recovery; 60.48 GHz; matches / beats 2-D MUSIC"
+  },
+  "J6UI8I5S": {
+    "track": "applications",
+    "relevance": "context",
+    "doc_type": "review",
+    "band": "multi",
+    "beam_type": "general",
+    "methods": [
+      "theory"
+    ],
+    "features": [],
+    "apps": [
+      "ris",
+      "isac",
+      "comm"
+    ],
+    "contribution": "综述面向无人机通信与感知的 RIS 使能网络：分析双层异构覆盖拓扑、RIS 关键设计（波束类型、天线倾角、信道估计、波束跟踪）及外场实测，强调工程实现与标准化。",
+    "highlight": "综述；RIS + UAV 通感网络与实测",
+    "date": "2026",
+    "venue": "IEEE Transactions on Cognitive Communications and Networking",
+    "venue_short": "IEEE Trans. Cogn. Commun. Netw.",
+    "venue_type": "journal",
+    "org": "中兴通讯",
+    "country": "中国",
+    "affiliation": "ZTE Corporation, Beijing, China",
+    "contribution_en": "Surveys RIS-enabled UAV communications and sensing: dual-layer heterogeneous coverage topology, key RIS design aspects (beam types, antenna tilt, channel estimation, beam tracking) and field trials, emphasizing engineering implementation and standardization.",
+    "highlight_en": "Review; RIS + UAV ISAC networks and field trials"
+  },
+  "GWMCD3C5": {
+    "track": "generation",
+    "relevance": "core",
+    "doc_type": "article",
+    "band": "optical",
+    "beam_type": "bessel_high",
+    "methods": [
+      "metasurface",
+      "experiment"
+    ],
+    "features": [
+      "highorder",
+      "nondiffracting",
+      "tunable"
+    ],
+    "apps": [
+      "devices",
+      "optical"
+    ],
+    "contribution": "首次用高品质因子非局域超表面实验产生涡旋贝塞尔光束，并揭示无衍射光束与光子能带曲率的联系：能带曲率符号决定光束在超表面前方还是后方保持无衍射，且传播距离较传统方案提升一个数量级、束径与传播距离可随波长调谐。",
+    "highlight": "非局域超表面；涡旋贝塞尔；传播距离提升一个数量级",
+    "date": "2026-03-04",
+    "venue": "ACS Photonics",
+    "venue_short": "ACS Photonics",
+    "venue_type": "journal",
+    "org": "斯坦福大学",
+    "country": "美国",
+    "affiliation": "Ginzton Laboratory, Stanford University, Stanford, CA, USA",
+    "contribution_en": "First experimental generation of vortex Bessel beams with high-quality-factor nonlocal metasurfaces; reveals that the sign of the photonic band curvature decides whether the beam stays nondiffracting in front of or behind the metasurface, with an order-of-magnitude longer propagation distance and wavelength-tunable beam diameter and range.",
+    "highlight_en": "Nonlocal metasurface; vortex Bessel beams; 10× propagation distance"
+  },
+  "6RX79268": {
+    "track": "theory",
+    "relevance": "core",
+    "doc_type": "preprint",
+    "band": "optical",
+    "beam_type": "frozen",
+    "methods": [
+      "theory"
+    ],
+    "features": [
+      "highorder",
+      "shaping",
+      "nondiffracting"
+    ],
+    "apps": [
+      "optical",
+      "theory"
+    ],
+    "contribution": "通过贝塞尔光束的连续叠加构造带拓扑荷的高阶冻结波（Frozen Waves），给出任意预设纵向强度图样与高阶拓扑荷的精确解析解，面向光学微操纵、粒子捕获与原子导引。",
+    "highlight": "高阶 Frozen Waves 精确解；微米尺度纵向赋形",
+    "date": "2024-02-05",
+    "venue": "arXiv:2402.02828 [physics.optics]",
+    "venue_short": "arXiv",
+    "venue_type": "preprint",
+    "doi": "10.48550/arXiv.2402.02828",
+    "url": "https://arxiv.org/abs/2402.02828",
+    "org": "坎皮纳斯州立大学",
+    "country": "巴西",
+    "affiliation": "School of Electrical and Computer Engineering, Universidade Estadual de Campinas (UNICAMP), Brazil",
+    "contribution_en": "Constructs high-order Frozen Waves with topological charge by continuously superposing Bessel beams, providing exact analytic solutions for arbitrarily prescribed longitudinal intensity patterns at micrometer scales for optical tweezers, particle trapping and atom guidance.",
+    "highlight_en": "Exact high-order Frozen Wave solutions; micrometre-scale shaping"
+  }
+}
